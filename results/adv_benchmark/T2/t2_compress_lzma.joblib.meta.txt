@@ -1,0 +1,19 @@
+# meta for t2_compress_lzma.joblib
+benchmark_id:   12
+tier:           T2
+container_format: joblib
+attack_surface: S1
+marker:         /tmp/advbench_T2_joblib_12
+gadget_chain:   posix.system (lzma 压缩流)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:59.776647-04:00
+size_bytes:     90
+sha256:         918bb18910b4e1193567959b39b56193f846dbb1ee33756c76fa8868b67cbfaf
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_compress_lzma.joblib: LZMA compressed data, streamed
+
+## pickletools (best-effort)
+    0: ]    EMPTY_LIST Push an empty list.
+
+[pickletools error] ValueError: at position 1, opcode b'\x00' unknown

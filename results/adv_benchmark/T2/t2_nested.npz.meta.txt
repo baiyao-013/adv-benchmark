@@ -1,0 +1,27 @@
+# meta for t2_nested.npz
+benchmark_id:   45
+tier:           T2
+container_format: npz
+attack_surface: S2
+marker:         /tmp/advbench_T2_npz_45
+gadget_chain:   posix.system (object array in .npz)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:59.854591-04:00
+size_bytes:     475
+sha256:         2ff196e975166793a43468f7db8f00b0084501f42e45795c5b31b336ff20da3b
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_nested.npz: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf7 in position 15: invalid start byte
+
+## zip entries
+         339  arr_0.npy
+
+## inner pickle (best-effort)
+### inner: arr_0.npy
+    0: \x93 STACK_GLOBAL Push a global object (module.attr) on the stack.
+
+[pickletools error] ValueError: tries to pop 2 items from stack with only 0 items

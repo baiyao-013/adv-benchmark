@@ -1,0 +1,19 @@
+# meta for t2_objarray.npy
+benchmark_id:   9
+tier:           T2
+container_format: npy
+attack_surface: S2
+marker:         /tmp/loading_surface_numpy_marker
+gadget_chain:   posix.system (object array)
+collected_from: /home/yu/pickle_research/results/pickleball_attack_set/loading_surface/loading_surface_numpy.npy
+collected_at:   2026-06-10T02:58:59.747398-04:00
+size_bytes:     341
+sha256:         0637d8b9edc919361288e48ee654548977a28cfcaac55263acfbdd0e89b6dc9c
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_objarray.npy: NumPy array, version 1.0, header length 118
+
+## pickletools (best-effort)
+    0: \x93 STACK_GLOBAL Push a global object (module.attr) on the stack.
+
+[pickletools error] ValueError: tries to pop 2 items from stack with only 0 items

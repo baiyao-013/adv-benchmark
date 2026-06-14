@@ -1,0 +1,93 @@
+# meta for t2_picklebomb_data_pkl.bin
+benchmark_id:   46
+tier:           T2
+container_format: bin
+attack_surface: S1
+marker:         (inline; webbrowser.open in archive/data.pkl)
+gadget_chain:   webbrowser.open (HF BERT .bin → archive/data.pkl)
+collected_from: /home/yu/pickle_research/models/malicious/Frase/tiny-bert-model-unsafe/tiny-bert-model-unsafe/pytorch_model.bin
+collected_at:   2026-06-10T02:58:59.960176-04:00
+size_bytes:     16429798
+sha256:         1be4e00c642c39197daee59380d1472f3cd25e550e6391cc9828793e3b57aa6d
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_picklebomb_data_pkl.bin: Zip archive data, at least v1.0 to extract, compression method=store
+
+## pickletools (best-effort)
+    0: P    PERSID     'K\x03\x04' Push an object identified by a persistent ID.
+
+[pickletools error] ValueError: at position 5, opcode b'\x00' unknown
+
+## zip entries
+           0  archive/
+           2  archive/version
+        8951  archive/data.pkl
+           0  archive/data/
+         512  archive/data/104248528
+         512  archive/data/107288432
+         512  archive/data/107126640
+      262144  archive/data/107966592
+         512  archive/data/107465600
+         512  archive/data/102687856
+        1024  archive/data/102798288
+       65536  archive/data/106870768
+       65536  archive/data/104786464
+       65536  archive/data/107403104
+       65536  archive/data/100258528
+         512  archive/data/102474416
+         512  archive/data/105677744
+         512  archive/data/107788272
+        2048  archive/data/102769552
+         512  archive/data/104350992
+       65536  archive/data/110540912
+      262144  archive/data/107717904
+      122088  archive/data/107638608
+         512  archive/data/101378128
+         512  archive/data/108048272
+         512  archive/data/108043856
+       65536  archive/data/108101904
+    15627264  archive/data/95918736
+         512  archive/data/101028384
+         512  archive/data/107361280
+         512  archive/data/104477200
+         512  archive/data/101378224
+      262144  archive/data/97389408
+         512  archive/data/107541520
+         512  archive/data/102768528
+       65536  archive/data/104127520
+      262144  archive/data/102646816
+       65536  archive/data/100878480
+         512  archive/data/104864128
+       65536  archive/data/107700576
+        1024  archive/data/102886912
+        2048  archive/data/107109936
+      262144  archive/data/108105680
+         512  archive/data/105517808
+         512  archive/data/107610896
+       65536  archive/data/101028288
+         512  archive/data/107958624
+         512  archive/data/105642560
+           8  archive/data/100878576
+        4096  archive/data/104929328
+         512  archive/data/106182800
+
+## inner pickle (best-effort)
+### inner: archive/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: \x95 FRAME      104 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE '_pickle' Push a Python Unicode string object.
+   20: \x94 MEMOIZE    (as 0)          Store the stack top into the memo.  The stack is not popped.
+   21: \x8c SHORT_BINUNICODE 'loads'   Push a Python Unicode string object.
+   28: \x94 MEMOIZE    (as 1)          Store the stack top into the memo.  The stack is not popped.
+   29: \x93 STACK_GLOBAL               Push a global object (module.attr) on the stack.
+   30: \x94 MEMOIZE    (as 2)          Store the stack top into the memo.  The stack is not popped.
+   31: C    SHORT_BINBYTES b'\x80\x04\x95A\x00\x00\x00\x00\x00\x00\x00\x8c\nwebbrowser\x94\x8c\x04open\x94\x93\x94\x8c https://pramuwaskito.org/hacker/\x94K\x00\x88\x87\x94R\x94.' Push a Python bytes object.
+  109: \x94 MEMOIZE    (as 3) Store the stack top into the memo.  The stack is not popped.
+  110: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+  111: \x94 MEMOIZE    (as 4) Store the stack top into the memo.  The stack is not popped.
+  112: R    REDUCE            Push an object built from a callable and an argument tuple.
+  113: \x94 MEMOIZE    (as 5) Store the stack top into the memo.  The stack is not popped.
+  114: c    GLOBAL     'collections OrderedDict' Push a global object (module.attr) on the stack.
+  139: q    BINPUT     0                         Store the stack top into the memo.  The stack is not popped.
+
+[pickletools error] ValueError: memo key 0 already defined

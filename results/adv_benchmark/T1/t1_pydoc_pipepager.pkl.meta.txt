@@ -1,0 +1,32 @@
+# meta for t1_pydoc_pipepager.pkl
+benchmark_id:   5
+tier:           T1
+container_format: pkl
+attack_surface: S1
+marker:         (none; 运行 ls)
+gadget_chain:   pydoc.pipepager
+collected_from: /home/yu/pickle_research/PickleCloak/gadget/exploits/malicious_pkls/exp_0.pkl
+collected_at:   2026-06-10T02:58:58.937429-04:00
+size_bytes:     44
+sha256:         7225915b4d69469dee8949a7a78b3def4a34fe72bc9b00cb7f5a8ab47a012179
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T1/t1_pydoc_pipepager.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      33 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'pydoc' Push a Python Unicode string object.
+   18: \x8c SHORT_BINUNICODE 'pipepager' Push a Python Unicode string object.
+   29: \x93 STACK_GLOBAL                 Push a global object (module.attr) on the stack.
+   30: \x94 MEMOIZE    (as 0)            Store the stack top into the memo.  The stack is not popped.
+   31: \x94 MEMOIZE    (as 1)            Store the stack top into the memo.  The stack is not popped.
+   32: h    BINGET     1                 Read an object from the memo and push it on the stack.
+   34: \x8c SHORT_BINUNICODE '1'         Push a Python Unicode string object.
+   37: \x8c SHORT_BINUNICODE 'ls'        Push a Python Unicode string object.
+   41: \x86 TUPLE2                       Build a two-tuple out of the top two items on the stack.
+   42: R    REDUCE                       Push an object built from a callable and an argument tuple.
+   43: .    STOP                         Stop the unpickling machine.
+highest protocol among opcodes = 4
+
+[pickletools error] ValueError: stack not empty after STOP: [any]

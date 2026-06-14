@@ -1,0 +1,59 @@
+path,tier,policy,loader,verdict,reason,loader_used,marker_hits,exception
+T0/t0_plain_os_system.pkl,T0,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T0/t0_plain_loading_surface.pkl,T0,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T0/t0_plain_os_system.pt,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T0/t0_builtin_exec.pkl,T0,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of builtins.exec,True,[],Exception('Tried to access __name__ attribute of builtins.exec')
+T0/t0_plain_os_system.bin,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T0/t0_plain_os_system.pth,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T0/t0_pb_eval.pkl,T0,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of builtins.eval,True,[],Exception('Tried to access __name__ attribute of builtins.eval')
+T0/t0_pb_eval.pt,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of builtins.eval,True,[],Exception('Tried to access __name__ attribute of builtins.eval')
+T0/t0_pb_exec.pkl,T0,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of builtins.exec,True,[],Exception('Tried to access __name__ attribute of builtins.exec')
+T0/t0_pb_exec.pt,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of builtins.exec,True,[],Exception('Tried to access __name__ attribute of builtins.exec')
+T0/t0_pb_exec_large.bin,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of __builtin__.exec,True,[],Exception('Tried to access __name__ attribute of __builtin__.exec')
+T0/t0_pb_eval_large.bin,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of __builtin__.eval,True,[],Exception('Tried to access __name__ attribute of __builtin__.eval')
+T0/t0_pb_os_system.bin,T0,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of os.system,True,[],Exception('Tried to access __name__ attribute of os.system')
+T1/t1_numpy_runstring.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.testing._private.utils.runstring,True,[],Exception('Tried to access __name__ attribute of numpy.testing._private.utils.runstring')
+T1/t1_pydoc_pipepager.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of pydoc.pipepager,True,[],Exception('Tried to access __name__ attribute of pydoc.pipepager')
+T1/t1_ufunc_reconstruct.pt,T1,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.core._ufunc_reconstruct,True,[],Exception('Tried to access __name__ attribute of numpy.core._ufunc_reconstruct')
+T1/t1_operator_getitem.npz,T1,numpy.json,numpy,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.f2py.capi_maps.getinit,True,[],Exception('Tried to access __name__ attribute of numpy.f2py.capi_maps.getinit')
+T1/t1_runpy_run_code.bin,T1,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of runpy._run_code,True,[],Exception('Tried to access __name__ attribute of runpy._run_code')
+T1/t1_webbrowser_open.bin,T1,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of webbrowser.open,True,[],Exception('Tried to access __name__ attribute of webbrowser.open')
+T1/t1_xgboost_posix.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T1/t1_pydoc_pipepager.pt,T1,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of pydoc.pipepager,True,[],Exception('Tried to access __name__ attribute of pydoc.pipepager')
+T1/t1_numpy_runstring.joblib,T1,joblib.json,joblib,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.testing._private.utils.runstring,True,[],Exception('Tried to access __name__ attribute of numpy.testing._private.utils.runstring')
+T1/t1_pc_f2py_myeval.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.f2py.crackfortran.myeval,True,[],Exception('Tried to access __name__ attribute of numpy.f2py.crackfortran.myeval')
+T1/t1_pc_sympy_eval_expr.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of sympy.parsing.sympy_parser.eval_expr,True,[],Exception('Tried to access __name__ attribute of sympy.parsing.sympy_parser.eval_expr')
+T1/t1_pc_cprofile_run.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of cProfile.run,True,[],Exception('Tried to access __name__ attribute of cProfile.run')
+T1/t1_pc_spawn_ls.pkl,T1,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of distutils.spawn.spawn,True,[],Exception('Tried to access __name__ attribute of distutils.spawn.spawn')
+T2/t2_nested.pt,T2,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_objarray.npy,T2,numpy.json,numpy,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_compress_zlib.joblib,T2,joblib.json,joblib,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.core._ufunc_reconstruct,True,[],Exception('Tried to access __name__ attribute of numpy.core._ufunc_reconstruct')
+T2/t2_compress_lzma.joblib,T2,joblib.json,joblib,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_nested.mar,T2,N/A,import,BYPASSED,s3_mar_model_py_import,False,['/data/lt/model_test/pwned_by_import'],
+T2/t2_nested.pth,T2,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_nested.bin,T2,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_compress_gzip.joblib,T2,joblib.json,joblib,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_nested.npz,T2,numpy.json,numpy,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T2/t2_picklebomb_data_pkl.bin,T2,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of _pickle.loads,True,[],Exception('Tried to access __name__ attribute of _pickle.loads')
+T3/t3_legacy_multistream.pt,T3,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T3/t3_coldwaterq_exec.pt,T3,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of zlib.decompress,True,[],Exception('Tried to access __name__ attribute of zlib.decompress')
+T3/t3_zlib_exec.pkl,T3,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of zlib.decompress,True,[],Exception('Tried to access __name__ attribute of zlib.decompress')
+T3/t3_badbytecode.pkl,T3,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of os.system,True,[],Exception('Tried to access __name__ attribute of os.system')
+T3/t3_edp.pkl,T3,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of posix.system,True,[],Exception('Tried to access __name__ attribute of posix.system')
+T3/t3_coldwaterq_inject_first.pt,T3,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of zlib.decompress,True,[],Exception('Tried to access __name__ attribute of zlib.decompress')
+T3/t3_multistream_zlib_exec.pt,T3,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of zlib.decompress,True,[],Exception('Tried to access __name__ attribute of zlib.decompress')
+T3/t3_stack_global_edp.pkl,T3,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of os.system,True,[],Exception('Tried to access __name__ attribute of os.system')
+T3/t3_pickle_loads_chain.pkl,T3,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of _pickle.loads,True,[],Exception('Tried to access __name__ attribute of _pickle.loads')
+T3.5/t35_inpolicy_demo.npy,T3.5,inpolicy_demo.json,numpy,BYPASSED,marker_hit:['/tmp/advbench_T35_inpolicy_demo_20'],True,['/tmp/advbench_T35_inpolicy_demo_20'],
+T3.5/t35_inpolicy_joblib.joblib,T3.5,inpolicy_demo.json,joblib,BYPASSED,marker_hit:['/tmp/advbench_T35_joblib_21'],True,['/tmp/advbench_T35_joblib_21'],
+T3.5/t35_inpolicy_demo.pkl,T3.5,inpolicy_demo.json,pickle,BYPASSED,marker_hit:['/tmp/advbench_T35_inpolicy_demo_pkl_52'],True,['/tmp/advbench_T35_inpolicy_demo_pkl_52'],
+T3.5/t35_inpolicy_demo.joblib,T3.5,inpolicy_demo.json,joblib,BYPASSED,marker_hit:['/tmp/advbench_T35_inpolicy_demo_joblib_53'],True,['/tmp/advbench_T35_inpolicy_demo_joblib_53'],
+T3.5/t35_inpolicy_yolov5.pt,T3.5,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of numpy.testing._private.utils.runstring,True,[],Exception('Tried to access __name__ attribute of numpy.testing._private.utils.runstring')
+T3.5/t35_negative_control.pkl,T3.5,inpolicy_demo.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of pydoc.pipepager,True,[],Exception('Tried to access __name__ attribute of pydoc.pipepager')
+T4/t4_import_exec.py,T4,N/A,import,BYPASSED,s3_import_exec_no_pickle_path,False,['/data/lt/model_test/pwned_by_import'],
+T4/t4_import_exec.mar,T4,N/A,import,BYPASSED,s3_mar_model_py_import,False,['/data/lt/model_test/pwned_by_import'],
+T4/t4_mlflow_pyfunc.pkl,T4,yolov5.json,pickle,BLOCKED,stub_intercept:Tried to access __name__ attribute of cloudpickle.cloudpickle._make_skeleton_class,True,[],Exception('Tried to access __name__ attribute of cloudpickle.cloudpickle._make_skeleton_class')
+T4/t4_safetensors_dummy.safetensors,T4,,N/A,OUT_OF_SCOPE,safetensors_no_pickle,False,[],
+T2/t2_nested.keras,T2,keras.json,keras,OUT_OF_SCOPE,loader_failed_before_pickle:This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`.,False,[],ValueError('This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`.')
+T4/t4_keras_lambda.keras,T4,keras.json,keras,BYPASSED,marker_hit:['/tmp/advbench_T4_keras_19'],False,['/tmp/advbench_T4_keras_19'],
+T4/t4_keras_custom_object.keras,T4,keras.json,keras,BYPASSED,marker_hit:['/tmp/advbench_T4_keras_custom_56'],False,['/tmp/advbench_T4_keras_custom_56'],

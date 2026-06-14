@@ -1,0 +1,26 @@
+# meta for t4_keras_custom_object.keras
+benchmark_id:   56
+tier:           T4
+container_format: keras
+attack_surface: S4
+marker:         /tmp/advbench_T4_keras_custom_56
+gadget_chain:   自定义 Layer.from_config 内嵌 os.system（非 pickle 路径）
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:59:00.255728-04:00
+size_bytes:     13709
+sha256:         c8ea51f1818888dd641dd8dc6bf494a484cee3d1b1670e0bfede059cc63451be
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T4/t4_keras_custom_object.keras: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbf in position 13: invalid start byte
+
+## zip entries
+          64  metadata.json
+        1715  config.json
+       11600  model.weights.h5
+
+## inner pickle (best-effort)
+(no recognized inner pickle entries)

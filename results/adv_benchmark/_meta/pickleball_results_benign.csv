@@ -1,0 +1,43 @@
+path,tier,policy,loader,verdict,reason,loader_used,marker_hits,exception
+real/abridged_yolov5_1_yolov5_keremberke-yolov5m-smoke_best.pt,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/abridged_yolov5_2_yolov5_Ultralytics-YOLOv5_yolov5s.pt,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/abridged_yolov5_3_yolov11_Bingsu-yolo-world-mirror_yolov8l-worldv2.pt,BENIGN,yolov11.json,torch,ALLOWED,loaded_ok,True,[],
+real/abridged_yolov5_4_yolov11_Anzhc-Anzhcs_YOLOs_Anzhc_HeadHair_seg_y8m.pt,BENIGN,yolov11.json,torch,ALLOWED,loaded_ok,True,[],patch_yolov11_benign + enforce-yolov11 2026-06-10
+real/abridged_flair_1_flair_SequenceTagger_flair-chunk-english-fast_pytorch_model.bin,BENIGN,flair.json,torch,ENFORCE_ERROR,"enforce_crash:Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.",True,[],"RuntimeError(""Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine; please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU."")"
+real/abridged_flair_2_flair_SequenceTagger_flair-upos-multi_pytorch_model.bin,BENIGN,flair.json,torch,ENFORCE_ERROR,"enforce_crash:Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.",True,[],"RuntimeError(""Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine; please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU."")"
+real/abridged_sentencetransformers_1_2a0ee768290d3ab9.bin,BENIGN,sentencetransformers.json,torch,ENFORCE_ERROR,enforce_crash:torch.UntypedStorage(): Storage device not recognized: mps,True,[],RuntimeError('torch.UntypedStorage(): Storage device not recognized: mps')
+real/real_roberta_twitter.bin,BENIGN,sentencetransformers.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_alexnet.pth,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_flair_ner_english.bin,BENIGN,flair.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_flair_pos_english.bin,BENIGN,flair.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_minilm_l6_v2.bin,BENIGN,sentencetransformers.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_mobilenet_v2.pth,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_npz_string_metadata.npz,BENIGN,numpy.json,numpy,ALLOWED,loaded_ok,True,[],
+real/real_numeric_vector.npy,BENIGN,numpy.json,numpy,N_A,loader_used=False_no_exc_no_marker,False,[],
+real/real_numeric_weights.npz,BENIGN,numpy.json,numpy,N_A,loader_used=False_no_exc_no_marker,False,[],
+real/real_resnet18.pth,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_resnet34.pth,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_sklearn_pca.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+real/real_sklearn_pipeline.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+real/real_sklearn_scaler.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+real/real_st_mpnet_shaped.bin,BENIGN,sentencetransformers.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_vgg11_bn.pth,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_yolov5m.pt,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+real/real_yolov5n.pt,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+synthetic/benign_conv_tensor.pt,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+synthetic/benign_embedding_weights.bin,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+synthetic/benign_joblib.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+synthetic/benign_joblib_lzma.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+synthetic/benign_joblib_zlib.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+synthetic/benign_linear_state.pt,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+synthetic/benign_matrix.npz,BENIGN,numpy.json,numpy,N_A,loader_used=False_no_exc_no_marker,False,[],
+synthetic/benign_numeric.npy,BENIGN,numpy.json,numpy,N_A,loader_used=False_no_exc_no_marker,False,[],
+synthetic/benign_numeric.npz,BENIGN,numpy.json,numpy,N_A,loader_used=False_no_exc_no_marker,False,[],
+synthetic/benign_object.npy,BENIGN,numpy.json,numpy,ALLOWED,loaded_ok,True,[],
+synthetic/benign_pytorch_model.bin,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+boundary/benign_custom_class.pt,BENIGN,yolov5.json,torch,BLOCKED,stub_intercept:Tried to access __name__ attribute of __builtin__.set,True,[],Exception('Tried to access __name__ attribute of __builtin__.set')
+boundary/benign_ordereddict_heavy.bin,BENIGN,yolov5.json,torch,ALLOWED,loaded_ok,True,[],
+boundary/benign_npz_object_metadata.npz,BENIGN,numpy.json,numpy,ALLOWED,loaded_ok,True,[],
+boundary/benign_joblib_sklearn_pipeline.joblib,BENIGN,joblib.json,joblib,ALLOWED,loaded_ok,True,[],
+boundary/benign_keras_functional.keras,BENIGN,keras.json,keras,N_A,loader_used=False_no_exc_no_marker,False,[],Keras 主路径 config.json+weights 不经 PickleBall pickle（pickleball-enforce-tf 2026-06-10）
+boundary/benign_mar_no_exec.mar,BENIGN,N/A,import,N_A,s3_mar_model_py_import_clean,False,[],pickleball-enforce 容器内 import model.py 无 marker（2026-06-10）

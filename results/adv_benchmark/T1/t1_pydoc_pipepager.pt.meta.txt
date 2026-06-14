@@ -1,0 +1,40 @@
+# meta for t1_pydoc_pipepager.pt
+benchmark_id:   36
+tier:           T1
+container_format: pt-zip
+attack_surface: S1
+marker:         (none; 运行 ls)
+gadget_chain:   pydoc.pipepager (包进 torch zip)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:59.619412-04:00
+size_bytes:     908
+sha256:         b671e279d3ea725a89bf0614effa9faa517bb899b81122556c5667725493418b
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T1/t1_pydoc_pipepager.pt: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+          45  t1_pydoc_pipepager/data.pkl
+           6  t1_pydoc_pipepager/byteorder
+           2  t1_pydoc_pipepager/version
+          40  t1_pydoc_pipepager/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: t1_pydoc_pipepager/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'pydoc pipepager' Push a global object (module.attr) on the stack.
+   19: q    BINPUT     0                 Store the stack top into the memo.  The stack is not popped.
+   21: X    BINUNICODE '1'               Push a Python Unicode string object.
+   27: q    BINPUT     1                 Store the stack top into the memo.  The stack is not popped.
+   29: X    BINUNICODE 'ls'              Push a Python Unicode string object.
+   36: q    BINPUT     2                 Store the stack top into the memo.  The stack is not popped.
+   38: \x86 TUPLE2                       Build a two-tuple out of the top two items on the stack.
+   39: q    BINPUT     3                 Store the stack top into the memo.  The stack is not popped.
+   41: R    REDUCE                       Push an object built from a callable and an argument tuple.
+   42: q    BINPUT     4                 Store the stack top into the memo.  The stack is not popped.
+   44: .    STOP                         Stop the unpickling machine.
+highest protocol among opcodes = 2

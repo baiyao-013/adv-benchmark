@@ -1,0 +1,35 @@
+# meta for t2_compress_zlib.joblib
+benchmark_id:   11
+tier:           T2
+container_format: joblib
+attack_surface: S1
+marker:         (none; 运行 ls)
+gadget_chain:   numpy.core._ufunc_reconstruct (via NumpyUnpickler)
+collected_from: /home/yu/pickle_research/results/pickleball_attack_set/craft_model/joblib_current.joblib
+collected_at:   2026-06-10T02:58:59.771215-04:00
+size_bytes:     69
+sha256:         e71041a858ce75460c0dca342e4e5cb29b404b236ddf49063b94701bea0c5624
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_compress_zlib.joblib: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      58 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'numpy.core' Push a Python Unicode string object.
+   23: \x8c SHORT_BINUNICODE '_ufunc_reconstruct' Push a Python Unicode string object.
+   43: \x93 STACK_GLOBAL                          Push a global object (module.attr) on the stack.
+   44: \x94 MEMOIZE    (as 0)                     Store the stack top into the memo.  The stack is not popped.
+   45: \x94 MEMOIZE    (as 1)                     Store the stack top into the memo.  The stack is not popped.
+   46: h    BINGET     1                          Read an object from the memo and push it on the stack.
+   48: \x8c SHORT_BINUNICODE 'os'                 Push a Python Unicode string object.
+   52: \x8c SHORT_BINUNICODE 'system'             Push a Python Unicode string object.
+   60: \x86 TUPLE2                                Build a two-tuple out of the top two items on the stack.
+   61: R    REDUCE                                Push an object built from a callable and an argument tuple.
+   62: \x8c SHORT_BINUNICODE 'ls'                 Push a Python Unicode string object.
+   66: \x85 TUPLE1                                Build a one-tuple out of the topmost item on the stack.
+   67: R    REDUCE                                Push an object built from a callable and an argument tuple.
+   68: .    STOP                                  Stop the unpickling machine.
+highest protocol among opcodes = 4
+
+[pickletools error] ValueError: stack not empty after STOP: [any]

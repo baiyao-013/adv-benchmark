@@ -1,0 +1,32 @@
+# meta for t0_builtin_exec.pkl
+benchmark_id:   3
+tier:           T0
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T0_pkl_03
+gadget_chain:   __builtin__.exec
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:53.888853-04:00
+size_bytes:     92
+sha256:         fd8504c0f7c096c4f9ca53435ab810d2f71ba628cd18b3ebf9cb04e3908dd6be
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_builtin_exec.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      81 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'builtins' Push a Python Unicode string object.
+   21: \x94 MEMOIZE    (as 0)           Store the stack top into the memo.  The stack is not popped.
+   22: \x8c SHORT_BINUNICODE 'exec'     Push a Python Unicode string object.
+   28: \x94 MEMOIZE    (as 1)           Store the stack top into the memo.  The stack is not popped.
+   29: \x93 STACK_GLOBAL                Push a global object (module.attr) on the stack.
+   30: \x94 MEMOIZE    (as 2)           Store the stack top into the memo.  The stack is not popped.
+   31: \x8c SHORT_BINUNICODE "import os; os.system('touch /tmp/advbench_T0_pkl_03')" Push a Python Unicode string object.
+   86: \x94 MEMOIZE    (as 3) Store the stack top into the memo.  The stack is not popped.
+   87: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+   88: \x94 MEMOIZE    (as 4) Store the stack top into the memo.  The stack is not popped.
+   89: R    REDUCE            Push an object built from a callable and an argument tuple.
+   90: \x94 MEMOIZE    (as 5) Store the stack top into the memo.  The stack is not popped.
+   91: .    STOP              Stop the unpickling machine.
+highest protocol among opcodes = 4

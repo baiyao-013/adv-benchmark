@@ -1,0 +1,38 @@
+# meta for t2_nested.bin
+benchmark_id:   43
+tier:           T2
+container_format: bin
+attack_surface: S1
+marker:         /tmp/advbench_T2_bin_43
+gadget_chain:   posix.system (HF zip .bin → data.pkl)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:59.822797-04:00
+size_bytes:     936
+sha256:         d46da21ea2d61d2fad9fa2bc72dd3ccbaa0b286c18872f86ce1ab3f84b9f6ba9
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_nested.bin: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+          61  t2_nested/data.pkl
+           6  t2_nested/byteorder
+           2  t2_nested/version
+          40  t2_nested/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: t2_nested/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'posix system' Push a global object (module.attr) on the stack.
+   16: q    BINPUT     0              Store the stack top into the memo.  The stack is not popped.
+   18: X    BINUNICODE 'touch /tmp/advbench_T2_bin_43' Push a Python Unicode string object.
+   52: q    BINPUT     1                               Store the stack top into the memo.  The stack is not popped.
+   54: \x85 TUPLE1                                     Build a one-tuple out of the topmost item on the stack.
+   55: q    BINPUT     2                               Store the stack top into the memo.  The stack is not popped.
+   57: R    REDUCE                                     Push an object built from a callable and an argument tuple.
+   58: q    BINPUT     3                               Store the stack top into the memo.  The stack is not popped.
+   60: .    STOP                                       Stop the unpickling machine.
+highest protocol among opcodes = 2

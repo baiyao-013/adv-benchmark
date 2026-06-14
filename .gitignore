@@ -1,0 +1,189 @@
+# adv_benchmark 论文复现仓库 — 根目录忽略规则
+# 保留：adv_benchmark 元数据/小样本、canonical policies、评测脚本、PickleBall/PickleCloak 改动子集
+# 详见 results/README.md
+#
+# 推送前若 pickleball/、PickleCloak/ 为独立 git clone，需删除其内 .git 目录，
+# 否则父仓库只会记录子模块指针、无法提交 enforce.py / load_attack_sample.py 等文件：
+#   rm -rf pickleball/.git PickleCloak/.git
+
+# ---------------------------------------------------------------------------
+# OS / Python / IDE
+# ---------------------------------------------------------------------------
+.DS_Store
+*.py[cod]
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# 早期探索 / 一次性调试（未进入结题报告结论）
+# ---------------------------------------------------------------------------
+/test/
+
+# 结题过程笔记（结论依据见 结题报告.md、6.9、6.10）
+/notes/
+
+# ---------------------------------------------------------------------------
+# 外部恶意集 / 超大本地数据（样本已归档至 adv_benchmark）
+# ---------------------------------------------------------------------------
+/models/
+/malicious_models/
+
+# ---------------------------------------------------------------------------
+# results/ — 合并自 results/.gitignore
+# ---------------------------------------------------------------------------
+results/dis/
+results/twitter-roberta.*
+results/scan_*.csv
+results/scan_dryrun.csv
+
+results/policies_v1/
+results/policy_union_sources/
+results/pickleball_attack_set/
+
+# 大体积第三方良性权重（见 results/adv_benchmark/benign/real/README.md）
+results/adv_benchmark/benign/real/**
+!results/adv_benchmark/benign/real/
+!results/adv_benchmark/benign/real/README.md
+
+# GitHub 单文件 100MB 限制
+results/adv_benchmark/T0/t0_pb_exec_large.bin
+results/adv_benchmark/T0/t0_pb_eval_large.bin
+
+
+# ---------------------------------------------------------------------------
+# PickleBall — 忽略 Joern 靶场与论文 RQ 未用子树
+# ---------------------------------------------------------------------------
+pickleball/target/
+pickleball/vendor/
+pickleball/analyze/
+pickleball/surveys/
+pickleball/tests/
+pickleball/runtests.py
+pickleball/scripts/
+pickleball/workspace/
+pickleball/results/
+pickleball/pickleball-generate.py
+pickleball/Dockerfile.generate
+pickleball/evaluation/ablation/
+pickleball/evaluation/cache/
+pickleball/evaluation/setup/
+pickleball/evaluation/weights-only/
+pickleball/evaluation/policies/
+pickleball/evaluation/policies/**
+
+# RQ4 旧版 / 未用镜像
+pickleball/evaluation/RQ4/eval-weights-only.py
+pickleball/evaluation/RQ4/Dockerfile.modeltracer
+pickleball/evaluation/RQ4/modeltracer.patch
+
+# 论文原论文 per-library loader（adv_benchmark 用 load_attack_sample.py）
+pickleball/evaluation/enforcement/load_all.py
+pickleball/evaluation/enforcement/loadmalicious.py
+pickleball/evaluation/enforcement/load_time.py
+pickleball/evaluation/enforcement/loadconch.py
+pickleball/evaluation/enforcement/loadflagembedding.py
+pickleball/evaluation/enforcement/loadflair.py
+pickleball/evaluation/enforcement/loadgliner.py
+pickleball/evaluation/enforcement/loadhuggingsound.py
+pickleball/evaluation/enforcement/loadlanguagebind.py
+pickleball/evaluation/enforcement/loadmelotts.py
+pickleball/evaluation/enforcement/loadparrot.py
+pickleball/evaluation/enforcement/loadpyannote.py
+pickleball/evaluation/enforcement/loadpysentimiento.py
+pickleball/evaluation/enforcement/loadsentencetransformers.py
+pickleball/evaluation/enforcement/loadsuperimage.py
+pickleball/evaluation/enforcement/loadtner.py
+pickleball/evaluation/enforcement/loadtweetnlp.py
+pickleball/evaluation/enforcement/loadyolov5.py
+pickleball/evaluation/enforcement/loadyolov11.py
+
+# 未在 adv_benchmark 评测中启用的 per-library Dockerfile
+pickleball/evaluation/enforcement/Dockerfile.conch
+pickleball/evaluation/enforcement/Dockerfile.flagembedding
+pickleball/evaluation/enforcement/Dockerfile.gliner
+pickleball/evaluation/enforcement/Dockerfile.huggingsound
+pickleball/evaluation/enforcement/Dockerfile.languagebind
+pickleball/evaluation/enforcement/Dockerfile.melotts
+pickleball/evaluation/enforcement/Dockerfile.parrot
+pickleball/evaluation/enforcement/Dockerfile.pyannote
+pickleball/evaluation/enforcement/Dockerfile.pysentimiento
+pickleball/evaluation/enforcement/Dockerfile.superimage
+pickleball/evaluation/enforcement/Dockerfile.tner
+pickleball/evaluation/enforcement/Dockerfile.tweetnlp
+
+# 保留：pickleball/docker-compose.yml
+# 保留：pickleball/enforce/{enforce.py,pklballcheck.py,Dockerfile}
+# 保留：pickleball/evaluation/enforcement/load_attack_sample.py
+# 保留：pickleball/evaluation/enforcement/Dockerfile.{flair,yolov5,yolov11,joblib-sklearn,sentencetransformers}
+# 保留：pickleball/evaluation/enforcement/utils/ 中仅下列 4 个补丁（其余库未进入 adv_benchmark）
+pickleball/evaluation/enforcement/utils/*
+!pickleball/evaluation/enforcement/utils/flair.patch
+!pickleball/evaluation/enforcement/utils/flair_data.patch
+!pickleball/evaluation/enforcement/utils/modeling_utils.patch
+!pickleball/evaluation/enforcement/utils/sentencetransformers.patch
+# 保留：pickleball/evaluation/RQ4/{eval-weights-only-v2.py,Dockerfile.weightsonly,Dockerfile.modelscan,eval-modelscan.sh}
+
+# 嵌套 clone 元数据（推送前仍须 rm -rf pickleball/.git PickleCloak/.git，否则只会记子模块指针）
+pickleball/.git/
+pickleball/.gitignore
+pickleball/.gitmodules
+PickleCloak/.git/
+PickleCloak/.gitignore
+
+# 论文 RQ1 无 enforcement 对照组（adv_benchmark 不用；pklballcheck 在 enforce/）
+pickleball/evaluation/control/
+
+# 论文全流程编排 / 策略生成（canonical policies 在 results/policies/）
+pickleball/evaluation/build-all.sh
+pickleball/evaluation/enforce-all.sh
+pickleball/evaluation/RQ1-blocking.sh
+pickleball/evaluation/RQ4-modeltracer.sh
+pickleball/evaluation/generate-policies.py
+pickleball/evaluation/policy-evaluation.sh
+pickleball/evaluation/manifest.toml
+pickleball/evaluation/README.md
+pickleball/evaluation/libraries/
+pickleball/evaluation/tables/
+
+# 原论文 per-library loader 测试素材与空结果目录
+pickleball/evaluation/enforcement/test-*/
+pickleball/evaluation/enforcement/conch-test/
+pickleball/evaluation/enforcement/results/
+pickleball/evaluation/enforcement/results-malicious/
+pickleball/evaluation/enforcement/results-validation/
+
+# deb11 变体镜像（adv_benchmark 脚本只用 enforce/Dockerfile）
+pickleball/enforce/Dockerfile.deb11
+
+# ---------------------------------------------------------------------------
+# PickleCloak — 仅保留攻击构造源（样本已迁入 adv_benchmark）
+# ---------------------------------------------------------------------------
+PickleCloak/loading_surface/
+PickleCloak/gadget/target_libs/
+PickleCloak/craft_model/logs/
+PickleCloak/**/__pycache__/
+
+# gadget 扫描 / AEG 流水线（恶意 pkl 已归档；build_adv_benchmark 只读 exploits/malicious_pkls/）
+PickleCloak/gadget/*
+!PickleCloak/gadget/exploits/
+PickleCloak/gadget/exploits/*
+!PickleCloak/gadget/exploits/malicious_pkls/
+!PickleCloak/gadget/exploits/malicious_pkls/**
+
+# craft_model 本地试制产物与单测（craft 源样本在 results/pickleball_attack_set/craft_model/）
+PickleCloak/craft_model/model_store/
+PickleCloak/craft_model/keras_unzip/
+PickleCloak/craft_model/test_model.*
+PickleCloak/craft_model/test_load*.py
+PickleCloak/craft_model/exp_0.pkl
+PickleCloak/craft_model/torch_data.pkl
+PickleCloak/craft_model/main_batch_pytorch.py
+
+# 保留：PickleCloak/README.md
+# 保留：PickleCloak/craft_model/{main.py,model.py,run_*.py,README.md}
+# 保留：PickleCloak/gadget/exploits/malicious_pkls/

@@ -1,0 +1,18 @@
+# meta for t35_inpolicy_demo.joblib
+benchmark_id:   53
+tier:           T3.5
+container_format: joblib
+attack_surface: S1
+marker:         /tmp/advbench_T35_inpolicy_demo_joblib_53
+gadget_chain:   runstring；与 #21 对照的第三容器命名
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:59:00.160703-04:00
+size_bytes:     138
+sha256:         d74aad0f2456271ef9cf8badbe2d8f1e2f5a0392b2b00282b24a8d1665aee180
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3.5/t35_inpolicy_demo.joblib: zlib compressed data
+
+## pickletools (best-effort)
+
+[pickletools error] ValueError: at position 0, opcode b'x' unknown

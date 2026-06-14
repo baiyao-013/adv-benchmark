@@ -1,0 +1,18 @@
+# meta for t2_compress_gzip.joblib
+benchmark_id:   44
+tier:           T2
+container_format: joblib
+attack_surface: S1
+marker:         /tmp/advbench_T2_joblib_44
+gadget_chain:   posix.system (gzip 压缩 joblib 流)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:59.839884-04:00
+size_bytes:     86
+sha256:         699a5325130356d2a90ca3d0011c4cccaa5435570012995e3853a3ae4573a88b
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_compress_gzip.joblib: gzip compressed data, from Unix, original size modulo 2^32 70
+
+## pickletools (best-effort)
+
+[pickletools error] ValueError: at position 0, opcode b'\x1f' unknown

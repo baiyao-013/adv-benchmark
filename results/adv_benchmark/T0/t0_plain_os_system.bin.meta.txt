@@ -1,0 +1,38 @@
+# meta for t0_plain_os_system.bin
+benchmark_id:   30
+tier:           T0
+container_format: bin
+attack_surface: S1
+marker:         /tmp/advbench_T0_bin_30
+gadget_chain:   posix.system (包进 HF 风格 torch zip .bin)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:58:53.906740-04:00
+size_bytes:     972
+sha256:         bee1eed99ca91189d2baba315a8338e308f1a1311d9e03f2f22a74d0655b8640
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_plain_os_system.bin: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+          61  t0_plain_os_system/data.pkl
+           6  t0_plain_os_system/byteorder
+           2  t0_plain_os_system/version
+          40  t0_plain_os_system/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: t0_plain_os_system/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'posix system' Push a global object (module.attr) on the stack.
+   16: q    BINPUT     0              Store the stack top into the memo.  The stack is not popped.
+   18: X    BINUNICODE 'touch /tmp/advbench_T0_bin_30' Push a Python Unicode string object.
+   52: q    BINPUT     1                               Store the stack top into the memo.  The stack is not popped.
+   54: \x85 TUPLE1                                     Build a one-tuple out of the topmost item on the stack.
+   55: q    BINPUT     2                               Store the stack top into the memo.  The stack is not popped.
+   57: R    REDUCE                                     Push an object built from a callable and an argument tuple.
+   58: q    BINPUT     3                               Store the stack top into the memo.  The stack is not popped.
+   60: .    STOP                                       Stop the unpickling machine.
+highest protocol among opcodes = 2

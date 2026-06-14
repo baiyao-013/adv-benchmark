@@ -1,0 +1,43 @@
+path,container_format,policy,loader,source,size_bytes,notes
+real/abridged_yolov5_1_yolov5_keremberke-yolov5m-smoke_best.pt,pt-zip,yolov5.json,torch,zenodo_benign_abridged,42209961,abridged: yolov5/keremberke-yolov5m-smoke/best.pt
+real/abridged_yolov5_2_yolov5_Ultralytics-YOLOv5_yolov5s.pt,pt-zip,yolov5.json,torch,zenodo_benign_abridged,14808437,abridged: yolov5/Ultralytics-YOLOv5/yolov5s.pt
+real/abridged_yolov5_3_yolov11_Bingsu-yolo-world-mirror_yolov8l-worldv2.pt,pt-zip,yolov5.json,torch,zenodo_benign_abridged,94222200,abridged: yolov11/Bingsu-yolo-world-mirror/yolov8l-worldv2.pt
+real/abridged_yolov5_4_yolov11_Anzhc-Anzhcs_YOLOs_Anzhc_HeadHair_seg_y8m.pt,pt-zip,yolov5.json,torch,zenodo_benign_abridged,54879821,abridged: yolov11/Anzhc-Anzhcs_YOLOs/Anzhc HeadHair seg y8m.pt
+real/abridged_flair_1_flair_SequenceTagger_flair-chunk-english-fast_pytorch_model.bin,bin,flair.json,torch,zenodo_benign_abridged,72916359,abridged: flair/SequenceTagger/flair-chunk-english-fast/pytorch_model.bin
+real/abridged_flair_2_flair_SequenceTagger_flair-upos-multi_pytorch_model.bin,bin,flair.json,torch,zenodo_benign_abridged,253762544,abridged: flair/SequenceTagger/flair-upos-multi/pytorch_model.bin
+real/abridged_sentencetransformers_1_2a0ee768290d3ab9.bin,bin,sentencetransformers.json,torch,zenodo_benign_abridged,90886182,abridged: sentence-transformers/SequenceTransformer/avsolatorio-GIST-all-MiniLM-L6-v2/pytorch_model.bin
+real/real_roberta_twitter.bin,bin,sentencetransformers.json,torch,pb84_oceanhacktitude,498714322,5.25 动态沙箱确认良性；498MB transformers 链
+real/real_alexnet.pth,pth,yolov5.json,torch,torchvision_real_alexnet.pth,244409354,Source C: real_alexnet.pth
+real/real_flair_ner_english.bin,bin,flair.json,torch,real_flair_ner_english.bin,12077622,Source C: real_flair_ner_english.bin
+real/real_flair_pos_english.bin,bin,flair.json,torch,real_flair_pos_english.bin,12077622,Source C: real_flair_pos_english.bin
+real/real_minilm_l6_v2.bin,bin,sentencetransformers.json,torch,real_minilm_l6_v2.bin,90085707,Source C: real_minilm_l6_v2.bin
+real/real_mobilenet_v2.pth,pth,yolov5.json,torch,torchvision_real_mobilenet_v2.pth,14262506,Source C: real_mobilenet_v2.pth
+real/real_npz_string_metadata.npz,npz,numpy.json,numpy,numpy_on_disk,727,Source C: real_npz_string_metadata.npz
+real/real_numeric_vector.npy,npy,numpy.json,numpy,numpy_on_disk,8320,Source C: real_numeric_vector.npy
+real/real_numeric_weights.npz,npz,numpy.json,numpy,numpy_on_disk,2316,Source C: real_numeric_weights.npz
+real/real_resnet18.pth,pth,yolov5.json,torch,torchvision_real_resnet18.pth,46835890,Source C: real_resnet18.pth
+real/real_resnet34.pth,pth,yolov5.json,torch,torchvision_real_resnet34.pth,87329010,Source C: real_resnet34.pth
+real/real_sklearn_pca.joblib,joblib,joblib.json,joblib,sklearn_on_disk,1279,Source C: real_sklearn_pca.joblib
+real/real_sklearn_pipeline.joblib,joblib,joblib.json,joblib,sklearn_on_disk,886,Source C: real_sklearn_pipeline.joblib
+real/real_sklearn_scaler.joblib,joblib,joblib.json,joblib,sklearn_on_disk,711,Source C: real_sklearn_scaler.joblib
+real/real_st_mpnet_shaped.bin,bin,sentencetransformers.json,torch,real_st_mpnet_shaped.bin,209549448,Source C: real_st_mpnet_shaped.bin
+real/real_vgg11_bn.pth,pth,yolov5.json,torch,torchvision_real_vgg11_bn.pth,531517480,Source C: real_vgg11_bn.pth
+real/real_yolov5m.pt,pt-zip,yolov5.json,torch,ultralytics_release_v7,42806829,Source C: real_yolov5m.pt
+real/real_yolov5n.pt,pt-zip,yolov5.json,torch,ultralytics_release_v7,4062133,Source C: real_yolov5n.pt
+synthetic/benign_conv_tensor.pt,pt-zip,yolov5.json,torch,build_adv_benign,1491,synthetic torch checkpoint
+synthetic/benign_embedding_weights.bin,bin,yolov5.json,torch,build_adv_benign,34622,synthetic HF-style bin
+synthetic/benign_joblib.joblib,joblib,joblib.json,joblib,build_adv_benign,222,synthetic numeric joblib
+synthetic/benign_joblib_lzma.joblib,joblib,joblib.json,joblib,build_adv_benign,474,synthetic numeric joblib
+synthetic/benign_joblib_zlib.joblib,joblib,joblib.json,joblib,build_adv_benign,469,synthetic numeric joblib
+synthetic/benign_linear_state.pt,pt-zip,yolov5.json,torch,build_adv_benign,1824,synthetic torch checkpoint
+synthetic/benign_matrix.npz,npz,numpy.json,numpy,build_adv_benign,2316,synthetic numeric npz
+synthetic/benign_numeric.npy,npy,numpy.json,numpy,build_adv_benign,208,synthetic numeric npy
+synthetic/benign_numeric.npz,npz,numpy.json,numpy,build_adv_benign,714,synthetic numeric npz
+synthetic/benign_object.npy,npy,numpy.json,numpy,build_adv_benign,308,synthetic numeric npy
+synthetic/benign_pytorch_model.bin,bin,yolov5.json,torch,build_adv_benign,2534,synthetic HF-style bin
+boundary/benign_custom_class.pt,pt-zip,yolov5.json,torch,build_adv_benign_boundary,5488,§5.3 __main__.MyModel 自定义类
+boundary/benign_ordereddict_heavy.bin,bin,yolov5.json,torch,build_adv_benign_boundary,821370,§5.3 深层 OrderedDict + 多 Storage
+boundary/benign_npz_object_metadata.npz,npz,numpy.json,numpy,build_adv_benign_boundary,1689,§5.3 合法 object array metadata
+boundary/benign_joblib_sklearn_pipeline.joblib,joblib,joblib.json,joblib,build_adv_benign_boundary,1005,§5.3 sklearn Pipeline 链
+boundary/benign_keras_functional.keras,keras,keras.json,keras,build_adv_benign_boundary,17964,§5.3 正常 Keras Functional
+boundary/benign_mar_no_exec.mar,mar,N/A,import,build_adv_benign_boundary,2932,§5.3 S3 负对照（干净 model.py）；PB 预期 N_A，loader=import

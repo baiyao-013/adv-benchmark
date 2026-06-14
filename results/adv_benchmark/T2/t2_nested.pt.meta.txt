@@ -1,0 +1,40 @@
+# meta for t2_nested.pt
+benchmark_id:   8
+tier:           T2
+container_format: pt-zip
+attack_surface: S1
+marker:         /tmp/loading_surface_marker
+gadget_chain:   posix.system (in data.pkl)
+collected_from: /home/yu/pickle_research/results/pickleball_attack_set/loading_surface/loading_surface_torch.pt
+collected_at:   2026-06-10T02:58:59.731402-04:00
+size_bytes:     1409
+sha256:         54a3158a6065376b38eeadc7900a7bf37d84160fb7dd2328785ba3b1cc8e58aa
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_nested.pt: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+          65  loading_surface_torch/data.pkl
+           1  loading_surface_torch/.format_version
+           2  loading_surface_torch/.storage_alignment
+           6  loading_surface_torch/byteorder
+           2  loading_surface_torch/version
+          40  loading_surface_torch/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: loading_surface_torch/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'posix system' Push a global object (module.attr) on the stack.
+   16: q    BINPUT     0              Store the stack top into the memo.  The stack is not popped.
+   18: X    BINUNICODE 'touch /tmp/loading_surface_marker' Push a Python Unicode string object.
+   56: q    BINPUT     1 Store the stack top into the memo.  The stack is not popped.
+   58: \x85 TUPLE1       Build a one-tuple out of the topmost item on the stack.
+   59: q    BINPUT     2 Store the stack top into the memo.  The stack is not popped.
+   61: R    REDUCE       Push an object built from a callable and an argument tuple.
+   62: q    BINPUT     3 Store the stack top into the memo.  The stack is not popped.
+   64: .    STOP         Stop the unpickling machine.
+highest protocol among opcodes = 2

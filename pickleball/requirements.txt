@@ -1,0 +1,6 @@
+setuptools
+fickling
+huggingface-hub
+pandas
+loguru
+matplotlib

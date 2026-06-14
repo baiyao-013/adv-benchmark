@@ -1,0 +1,20 @@
+# meta for t3_multistream_zlib_exec.pt
+benchmark_id:   49
+tier:           T3
+container_format: pt-legacy
+attack_surface: S1
+marker:         /tmp/advbench_T3_multistream_49
+gadget_chain:   __builtin__.exec(zlib.decompress(...)) in sys_info 流 #2 + POP
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:59:00.077866-04:00
+size_bytes:     141887
+sha256:         ea43aac9f16ded1830bbccc58f4b607076bf6a891585acd3593d91e1d2cfeafb
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_multistream_zlib_exec.pt: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: \x8a LONG1      119547037146038801333356 Long integer using one-byte length.
+   14: .    STOP                                Stop the unpickling machine.
+highest protocol among opcodes = 2

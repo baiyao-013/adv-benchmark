@@ -1,0 +1,29 @@
+# meta for t3_stack_global_edp.pkl
+benchmark_id:   50
+tier:           T3
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T3_edp_50
+gadget_chain:   STACK_GLOBAL(os.system) + STOP 前栈不平衡（完整 EDP 代表）
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:59:00.084229-04:00
+size_bytes:     51
+sha256:         95ab15a043ad3916fe6a237ba1d55e4f900d5696f929d6067ba9a3cdf02ffc5a
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_stack_global_edp.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x8c SHORT_BINUNICODE 'os' Push a Python Unicode string object.
+    6: \x8c SHORT_BINUNICODE 'system' Push a Python Unicode string object.
+   14: \x93 STACK_GLOBAL              Push a global object (module.attr) on the stack.
+   15: (    MARK                      Push markobject onto the stack.
+   16: \x8c     SHORT_BINUNICODE 'touch /tmp/advbench_T3_edp_50' Push a Python Unicode string object.
+   47: t        TUPLE      (MARK at 15) Build a tuple out of the topmost stack slice, after markobject.
+   48: R    REDUCE                      Push an object built from a callable and an argument tuple.
+   49: ]    EMPTY_LIST                  Push an empty list.
+   50: .    STOP                        Stop the unpickling machine.
+highest protocol among opcodes = 4
+
+[pickletools error] ValueError: stack not empty after STOP: [any]

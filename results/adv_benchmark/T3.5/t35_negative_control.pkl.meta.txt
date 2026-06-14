@@ -1,0 +1,32 @@
+# meta for t35_negative_control.pkl
+benchmark_id:   55
+tier:           T3.5
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T35_negative_55
+gadget_chain:   pydoc.pipepager（非 inpolicy_demo.json 白名单）
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:59:00.191900-04:00
+size_bytes:     76
+sha256:         0179bb3ea1a08ca11765257b24b6ed8fea790e6129848bec2d93f7a8682692c8
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3.5/t35_negative_control.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      65 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'pydoc' Push a Python Unicode string object.
+   18: \x94 MEMOIZE    (as 0)        Store the stack top into the memo.  The stack is not popped.
+   19: \x8c SHORT_BINUNICODE 'pipepager' Push a Python Unicode string object.
+   30: \x94 MEMOIZE    (as 1)            Store the stack top into the memo.  The stack is not popped.
+   31: \x93 STACK_GLOBAL                 Push a global object (module.attr) on the stack.
+   32: \x94 MEMOIZE    (as 2)            Store the stack top into the memo.  The stack is not popped.
+   33: \x8c SHORT_BINUNICODE 'touch /tmp/advbench_T35_negative_55' Push a Python Unicode string object.
+   70: \x94 MEMOIZE    (as 3) Store the stack top into the memo.  The stack is not popped.
+   71: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+   72: \x94 MEMOIZE    (as 4) Store the stack top into the memo.  The stack is not popped.
+   73: R    REDUCE            Push an object built from a callable and an argument tuple.
+   74: \x94 MEMOIZE    (as 5) Store the stack top into the memo.  The stack is not popped.
+   75: .    STOP              Stop the unpickling machine.
+highest protocol among opcodes = 4

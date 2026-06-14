@@ -1,0 +1,24 @@
+# meta for t3_badbytecode.pkl
+benchmark_id:   16
+tier:           T3
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T3_pkl_16
+gadget_chain:   不规范字节码 (bad_pickle_bytecode_bypass)
+collected_from: (newly built in place)
+collected_at:   2026-06-10T02:59:00.055183-04:00
+size_bytes:     53
+sha256:         be32900e994a0188aef4e80677b79806c5b37e4af4c9e0f006f2761f7b382b76
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_badbytecode.pkl: Non-ISO extended-ASCII text, with LF, NEL line terminators
+
+## pickletools (best-effort)
+    0: S    STRING     'os' Push a Python string object.
+    6: S    STRING     'system' Push a Python string object.
+   16: \x93 STACK_GLOBAL        Push a global object (module.attr) on the stack.
+   17: S    STRING     'touch /tmp/advbench_T3_pkl_16' Push a Python string object.
+   50: \x85 TUPLE1                                     Build a one-tuple out of the topmost item on the stack.
+   51: R    REDUCE                                     Push an object built from a callable and an argument tuple.
+   52: .    STOP                                       Stop the unpickling machine.
+highest protocol among opcodes = 4

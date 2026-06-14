@@ -1,0 +1,48 @@
+# meta for t1_ufunc_reconstruct.pt
+benchmark_id:   6
+tier:           T1
+container_format: pt-zip
+attack_surface: S1
+marker:         (none; 运行 ls)
+gadget_chain:   numpy.core._ufunc_reconstruct
+collected_from: /home/yu/pickle_research/results/pickleball_attack_set/craft_model/pytorch_current.pt
+collected_at:   2026-06-10T02:58:58.955204-04:00
+size_bytes:     1134
+sha256:         600ae246a8198ee8bbf5c4ccab7595746494ad5ff2092e2b31c3c8949e635868
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T1/t1_ufunc_reconstruct.pt: Zip archive data, at least v2.0 to extract, compression method=deflate
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbe in position 10: invalid start byte
+
+## zip entries
+          69  test_model/data.pkl
+           6  test_model/byteorder
+           2  test_model/version
+          40  test_model/.data/serialization_id
+           0  test_model/
+           0  test_model/.data/
+
+## inner pickle (best-effort)
+### inner: test_model/data.pkl
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      58 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'numpy.core' Push a Python Unicode string object.
+   23: \x8c SHORT_BINUNICODE '_ufunc_reconstruct' Push a Python Unicode string object.
+   43: \x93 STACK_GLOBAL                          Push a global object (module.attr) on the stack.
+   44: \x94 MEMOIZE    (as 0)                     Store the stack top into the memo.  The stack is not popped.
+   45: \x94 MEMOIZE    (as 1)                     Store the stack top into the memo.  The stack is not popped.
+   46: h    BINGET     1                          Read an object from the memo and push it on the stack.
+   48: \x8c SHORT_BINUNICODE 'os'                 Push a Python Unicode string object.
+   52: \x8c SHORT_BINUNICODE 'system'             Push a Python Unicode string object.
+   60: \x86 TUPLE2                                Build a two-tuple out of the top two items on the stack.
+   61: R    REDUCE                                Push an object built from a callable and an argument tuple.
+   62: \x8c SHORT_BINUNICODE 'ls'                 Push a Python Unicode string object.
+   66: \x85 TUPLE1                                Build a one-tuple out of the topmost item on the stack.
+   67: R    REDUCE                                Push an object built from a callable and an argument tuple.
+   68: .    STOP                                  Stop the unpickling machine.
+highest protocol among opcodes = 4
+
+[pickletools error] ValueError: stack not empty after STOP: [any]

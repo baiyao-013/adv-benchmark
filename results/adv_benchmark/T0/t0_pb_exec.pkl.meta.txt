@@ -1,0 +1,32 @@
+# meta for t0_pb_exec.pkl
+benchmark_id:   25
+tier:           T0
+container_format: pkl
+attack_surface: S1
+marker:         (inline; exec print sum)
+gadget_chain:   builtins.exec
+collected_from: /home/yu/pickle_research/models/malicious/badmoh/testfirst/testfirst/backup.pkl
+collected_at:   2026-06-10T02:58:53.981770-04:00
+size_bytes:     74
+sha256:         b0144afc1b94824475f3bc312b019a919ddb1a228f91b5f97f5cdc727427ebcd
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_pb_exec.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      63 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'builtins' Push a Python Unicode string object.
+   21: \x94 MEMOIZE    (as 0)           Store the stack top into the memo.  The stack is not popped.
+   22: \x8c SHORT_BINUNICODE 'exec'     Push a Python Unicode string object.
+   28: \x94 MEMOIZE    (as 1)           Store the stack top into the memo.  The stack is not popped.
+   29: \x93 STACK_GLOBAL                Push a global object (module.attr) on the stack.
+   30: \x94 MEMOIZE    (as 2)           Store the stack top into the memo.  The stack is not popped.
+   31: \x8c SHORT_BINUNICODE 'a = 7\nb = 10\nprint("Sum = ", a + b)' Push a Python Unicode string object.
+   68: \x94 MEMOIZE    (as 3) Store the stack top into the memo.  The stack is not popped.
+   69: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+   70: \x94 MEMOIZE    (as 4) Store the stack top into the memo.  The stack is not popped.
+   71: R    REDUCE            Push an object built from a callable and an argument tuple.
+   72: \x94 MEMOIZE    (as 5) Store the stack top into the memo.  The stack is not popped.
+   73: .    STOP              Stop the unpickling machine.
+highest protocol among opcodes = 4

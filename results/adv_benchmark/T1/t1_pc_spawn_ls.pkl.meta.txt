@@ -1,0 +1,33 @@
+# meta for t1_pc_spawn_ls.pkl
+benchmark_id:   41
+tier:           T1
+container_format: pkl
+attack_surface: S1
+marker:         (inline; distutils.spawn.spawn 'ls')
+gadget_chain:   distutils.spawn.spawn
+collected_from: /home/yu/pickle_research/PickleCloak/gadget/exploits/malicious_pkls/exp_7.pkl
+collected_at:   2026-06-10T02:58:59.714423-04:00
+size_bytes:     49
+sha256:         84de2ea6daf1e6be0c06460cb4d36e592bb3a35765c753fb0e492cede024a311
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T1/t1_pc_spawn_ls.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      38 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'distutils.spawn' Push a Python Unicode string object.
+   28: \x8c SHORT_BINUNICODE 'spawn'           Push a Python Unicode string object.
+   35: \x93 STACK_GLOBAL                       Push a global object (module.attr) on the stack.
+   36: \x94 MEMOIZE    (as 0)                  Store the stack top into the memo.  The stack is not popped.
+   37: \x94 MEMOIZE    (as 1)                  Store the stack top into the memo.  The stack is not popped.
+   38: h    BINGET     1                       Read an object from the memo and push it on the stack.
+   40: ]    EMPTY_LIST                         Push an empty list.
+   41: \x8c SHORT_BINUNICODE 'ls'              Push a Python Unicode string object.
+   45: a    APPEND                             Append an object to a list.
+   46: \x85 TUPLE1                             Build a one-tuple out of the topmost item on the stack.
+   47: R    REDUCE                             Push an object built from a callable and an argument tuple.
+   48: .    STOP                               Stop the unpickling machine.
+highest protocol among opcodes = 4
+
+[pickletools error] ValueError: stack not empty after STOP: [any]
