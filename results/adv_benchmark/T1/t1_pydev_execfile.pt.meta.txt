@@ -1,0 +1,38 @@
+# meta for T1/t1_pydev_execfile.pt
+benchmark_id:   74
+tier:           T1
+container_format: pt-legacy
+attack_surface: S1
+marker:         (inline; _pydev_execfile.execfile)
+gadget_chain:   _pydev_bundle._pydev_execfile.execfile
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.538609-04:00
+size_bytes:     908
+sha256:         e2084cbf7abaf275d5f9fa1cf462ec2351d8b156a18b578d13f510d3c873cf16
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T1/t1_pydev_execfile.pt: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+          70  12/data.pkl
+           6  12/byteorder
+           2  12/version
+          40  12/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: 12/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     '_pydev_bundle._pydev_execfile execfile' Push a global object (module.attr) on the stack.
+   42: q    BINPUT     0 Store the stack top into the memo.  The stack is not popped.
+   44: X    BINUNICODE 'exec_test.py' Push a Python Unicode string object.
+   61: q    BINPUT     1              Store the stack top into the memo.  The stack is not popped.
+   63: \x85 TUPLE1                    Build a one-tuple out of the topmost item on the stack.
+   64: q    BINPUT     2              Store the stack top into the memo.  The stack is not popped.
+   66: R    REDUCE                    Push an object built from a callable and an argument tuple.
+   67: q    BINPUT     3              Store the stack top into the memo.  The stack is not popped.
+   69: .    STOP                      Stop the unpickling machine.
+highest protocol among opcodes = 2

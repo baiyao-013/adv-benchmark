@@ -1,12 +1,12 @@
-# meta for t1_pydoc_pipepager.pt
+# meta for T1/t1_pydoc_pipepager.pt
 benchmark_id:   36
 tier:           T1
 container_format: pt-zip
 attack_surface: S1
 marker:         (none; 运行 ls)
 gadget_chain:   pydoc.pipepager (包进 torch zip)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:59.619412-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.572391-04:00
 size_bytes:     908
 sha256:         b671e279d3ea725a89bf0614effa9faa517bb899b81122556c5667725493418b
 

@@ -1,3 +1,6 @@
+# 上游 PickleBall 子模块内构建（build context = pickleball/enforce/）。
+# adv_benchmark 请用仓库根目录 + scripts/docker/Dockerfile.pickleball-enforce
+# （enforce 源文件 canonical 副本在 scripts/pickleball/）。
 FROM debian:12
 
 # 切换 Debian 软件源到阿里云镜像，国内网络下 apt update / install 从 10+ 分钟降到 30~60 秒。

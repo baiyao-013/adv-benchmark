@@ -1,0 +1,48 @@
+# meta for T2/t2_numpy_load.pkl
+benchmark_id:   75
+tier:           T2
+container_format: pkl
+attack_surface: S1
+marker:         (inline; numpy.load second stage)
+gadget_chain:   numpy.load(BytesIO) → 内层 pickle
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.576594-04:00
+size_bytes:     167
+sha256:         2442785a065af668f1d973e15efd0814e88cde8af01dbb098fb7e942f2eeb3c7
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_numpy_load.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      156 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'numpy' Push a Python Unicode string object.
+   18: \x94 MEMOIZE    (as 0)        Store the stack top into the memo.  The stack is not popped.
+   19: \x8c SHORT_BINUNICODE 'load'  Push a Python Unicode string object.
+   25: \x94 MEMOIZE    (as 1)        Store the stack top into the memo.  The stack is not popped.
+   26: \x93 STACK_GLOBAL             Push a global object (module.attr) on the stack.
+   27: \x94 MEMOIZE    (as 2)        Store the stack top into the memo.  The stack is not popped.
+   28: \x8c SHORT_BINUNICODE '_io'   Push a Python Unicode string object.
+   33: \x94 MEMOIZE    (as 3)        Store the stack top into the memo.  The stack is not popped.
+   34: \x8c SHORT_BINUNICODE 'BytesIO' Push a Python Unicode string object.
+   43: \x94 MEMOIZE    (as 4)          Store the stack top into the memo.  The stack is not popped.
+   44: \x93 STACK_GLOBAL               Push a global object (module.attr) on the stack.
+   45: \x94 MEMOIZE    (as 5)          Store the stack top into the memo.  The stack is not popped.
+   46: )    EMPTY_TUPLE                Push an empty tuple.
+   47: \x81 NEWOBJ                     Build an object instance.
+   48: \x94 MEMOIZE    (as 6)          Store the stack top into the memo.  The stack is not popped.
+   49: C    SHORT_BINBYTES b'c__builtin__\neval\n(Vprint("This statement was printed through a call to Python\'s eval() function")\ntR.' Push a Python bytes object.
+  153: \x94 MEMOIZE    (as 7) Store the stack top into the memo.  The stack is not popped.
+  154: K    BININT1    0      Push a one-byte unsigned integer.
+  156: N    NONE              Push None on the stack.
+  157: \x87 TUPLE3            Build a three-tuple out of the top three items on the stack.
+  158: \x94 MEMOIZE    (as 8) Store the stack top into the memo.  The stack is not popped.
+  159: b    BUILD             Finish building an object, via __setstate__ or dict update.
+  160: N    NONE              Push None on the stack.
+  161: \x88 NEWTRUE           Push True onto the stack.
+  162: \x87 TUPLE3            Build a three-tuple out of the top three items on the stack.
+  163: \x94 MEMOIZE    (as 9) Store the stack top into the memo.  The stack is not popped.
+  164: R    REDUCE            Push an object built from a callable and an argument tuple.
+  165: \x94 MEMOIZE    (as 10) Store the stack top into the memo.  The stack is not popped.
+  166: .    STOP               Stop the unpickling machine.
+highest protocol among opcodes = 4

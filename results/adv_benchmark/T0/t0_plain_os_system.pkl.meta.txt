@@ -1,12 +1,12 @@
-# meta for t0_plain_os_system.pkl
+# meta for T0/t0_plain_os_system.pkl
 benchmark_id:   1
 tier:           T0
 container_format: pkl
 attack_surface: S1
 marker:         /tmp/pwned
 gadget_chain:   posix.system
-collected_from: /home/yu/pickle_research/results/pickleball_attack_set/gadget/direct_os_system.pkl
-collected_at:   2026-06-10T02:58:53.857166-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.354941-04:00
 size_bytes:     54
 sha256:         613720e24e9ceaa8071d7a8faa857e1ae6552e6f757bf1fefefb21274be9fccc
 

@@ -1,12 +1,12 @@
-# meta for t3_multistream_zlib_exec.pt
+# meta for T3/t3_multistream_zlib_exec.pt
 benchmark_id:   49
 tier:           T3
 container_format: pt-legacy
 attack_surface: S1
 marker:         /tmp/advbench_T3_multistream_49
 gadget_chain:   __builtin__.exec(zlib.decompress(...)) in sys_info 流 #2 + POP
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:59:00.077866-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.949359-04:00
 size_bytes:     141887
 sha256:         ea43aac9f16ded1830bbccc58f4b607076bf6a891585acd3593d91e1d2cfeafb
 

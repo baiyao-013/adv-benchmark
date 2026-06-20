@@ -1,0 +1,17 @@
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.9.13
+    streamable: false
+mlflow_version: 3.1.4
+model_id: null
+model_size_bytes: 1730
+model_uuid: 0b7b1c056f7f4dea82cc3ea46184e49c
+prompts: null
+utc_time_created: '2026-06-19 16:14:02.127996'

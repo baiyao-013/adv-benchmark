@@ -1,0 +1,4 @@
+# 良性 PB：policy=joblib.json 且含 sklearn 对象（real_sklearn_* 等）。
+FROM pickleball-enforce:latest
+
+RUN pip3 install --no-cache-dir scikit-learn

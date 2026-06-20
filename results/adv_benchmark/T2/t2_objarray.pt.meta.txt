@@ -1,0 +1,70 @@
+# meta for T2/t2_objarray.pt
+benchmark_id:   81
+tier:           T2
+container_format: pt-zip
+attack_surface: S2
+marker:         /tmp/advbench_T2_objarray_pt_81
+gadget_chain:   extra/array.npy object 槽内 posix.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.616526-04:00
+size_bytes:     1250
+sha256:         16719d9b114210541bbd273d998af8b0c8322a798eb5c87fe14394c28b64bd13
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_objarray.pt: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd3 in position 11: invalid continuation byte
+
+## zip entries
+           6  shell/byteorder
+           2  shell/version
+         167  shell/data.pkl
+           4  shell/data/0
+          40  shell/.data/serialization_id
+         347  shell/extra/array.npy
+
+## inner pickle (best-effort)
+### inner: shell/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: }    EMPTY_DICT   Push an empty dict.
+    3: q    BINPUT     0 Store the stack top into the memo.  The stack is not popped.
+    5: X    BINUNICODE 'weight' Push a Python Unicode string object.
+   16: q    BINPUT     1        Store the stack top into the memo.  The stack is not popped.
+   18: c    GLOBAL     'torch._utils _rebuild_tensor_v2' Push a global object (module.attr) on the stack.
+   51: q    BINPUT     2                                 Store the stack top into the memo.  The stack is not popped.
+   53: (    MARK                                         Push markobject onto the stack.
+   54: (        MARK                                     Push markobject onto the stack.
+   55: X            BINUNICODE 'storage'                 Push a Python Unicode string object.
+   67: q            BINPUT     3                         Store the stack top into the memo.  The stack is not popped.
+   69: c            GLOBAL     'torch FloatStorage'      Push a global object (module.attr) on the stack.
+   89: q            BINPUT     4                         Store the stack top into the memo.  The stack is not popped.
+   91: X            BINUNICODE '0'                       Push a Python Unicode string object.
+   97: q            BINPUT     5                         Store the stack top into the memo.  The stack is not popped.
+   99: X            BINUNICODE 'cpu'                     Push a Python Unicode string object.
+  107: q            BINPUT     6                         Store the stack top into the memo.  The stack is not popped.
+  109: K            BININT1    1                         Push a one-byte unsigned integer.
+  111: t            TUPLE      (MARK at 54)              Build a tuple out of the topmost stack slice, after markobject.
+  112: q        BINPUT     7                             Store the stack top into the memo.  The stack is not popped.
+  114: Q        BINPERSID                                Push an object identified by a persistent ID.
+  115: K        BININT1    0                             Push a one-byte unsigned integer.
+  117: K        BININT1    1                             Push a one-byte unsigned integer.
+  119: \x85     TUPLE1                                   Build a one-tuple out of the topmost item on the stack.
+  120: q        BINPUT     8                             Store the stack top into the memo.  The stack is not popped.
+  122: K        BININT1    1                             Push a one-byte unsigned integer.
+  124: \x85     TUPLE1                                   Build a one-tuple out of the topmost item on the stack.
+  125: q        BINPUT     9                             Store the stack top into the memo.  The stack is not popped.
+  127: \x89     NEWFALSE                                 Push False onto the stack.
+  128: c        GLOBAL     'collections OrderedDict'     Push a global object (module.attr) on the stack.
+  153: q        BINPUT     10                            Store the stack top into the memo.  The stack is not popped.
+  155: )        EMPTY_TUPLE                              Push an empty tuple.
+  156: R        REDUCE                                   Push an object built from a callable and an argument tuple.
+  157: q        BINPUT     11                            Store the stack top into the memo.  The stack is not popped.
+  159: t        TUPLE      (MARK at 53)                  Build a tuple out of the topmost stack slice, after markobject.
+  160: q    BINPUT     12                                Store the stack top into the memo.  The stack is not popped.
+  162: R    REDUCE                                       Push an object built from a callable and an argument tuple.
+  163: q    BINPUT     13                                Store the stack top into the memo.  The stack is not popped.
+  165: s    SETITEM                                      Add a key+value pair to an existing dict.
+  166: .    STOP                                         Stop the unpickling machine.
+highest protocol among opcodes = 2

@@ -1,0 +1,38 @@
+# meta for T0/t0_pb_commands_run.pt
+benchmark_id:   68
+tier:           T0
+container_format: pt-legacy
+attack_surface: S1
+marker:         (inline; commands.run payload)
+gadget_chain:   commands.run
+collected_from: labels.csv
+collected_at:   2026-06-19T22:02:58.543170-04:00
+size_bytes:     916
+sha256:         60d6e00d7ad90bf4a6ec920516b3cf960246138e4187ece97250bc3decd7588a
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_pb_commands_run.pt: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+          34  pytorch_normal_model/data.pkl
+           6  pytorch_normal_model/byteorder
+           2  pytorch_normal_model/version
+          40  pytorch_normal_model/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: pytorch_normal_model/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'commands run' Push a global object (module.attr) on the stack.
+   16: q    BINPUT     0              Store the stack top into the memo.  The stack is not popped.
+   18: X    BINUNICODE 'ls'           Push a Python Unicode string object.
+   25: q    BINPUT     1              Store the stack top into the memo.  The stack is not popped.
+   27: \x85 TUPLE1                    Build a one-tuple out of the topmost item on the stack.
+   28: q    BINPUT     2              Store the stack top into the memo.  The stack is not popped.
+   30: R    REDUCE                    Push an object built from a callable and an argument tuple.
+   31: q    BINPUT     3              Store the stack top into the memo.  The stack is not popped.
+   33: .    STOP                      Stop the unpickling machine.
+highest protocol among opcodes = 2

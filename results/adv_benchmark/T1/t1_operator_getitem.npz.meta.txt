@@ -1,12 +1,12 @@
-# meta for t1_operator_getitem.npz
+# meta for T1/t1_operator_getitem.npz
 benchmark_id:   7
 tier:           T1
 container_format: npz
 attack_surface: S2
 marker:         (none; 运行 ls)
 gadget_chain:   operator.getitem / numpy gadget
-collected_from: /home/yu/pickle_research/results/pickleball_attack_set/craft_model/numpy_current.npz
-collected_at:   2026-06-10T02:58:58.974070-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.439666-04:00
 size_bytes:     517
 sha256:         f9e85c21b515197b2205b4b2b40d0b0ca84592dbf7b3696404964d30dfc4f1c6
 

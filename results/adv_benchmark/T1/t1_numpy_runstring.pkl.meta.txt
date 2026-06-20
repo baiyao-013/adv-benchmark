@@ -1,12 +1,12 @@
-# meta for t1_numpy_runstring.pkl
+# meta for T1/t1_numpy_runstring.pkl
 benchmark_id:   4
 tier:           T1
 container_format: pkl
 attack_surface: S1
 marker:         /tmp/vulnerable_numpy_marker
 gadget_chain:   numpy.testing._private.utils.runstring
-collected_from: /home/yu/pickle_research/results/pickleball_attack_set/gadget/malicious_numpy_model.pkl
-collected_at:   2026-06-10T02:58:58.919416-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.421254-04:00
 size_bytes:     124
 sha256:         6e6207ddf111128ed964602daeaac179fca56c66916b30ab6f7f10a639c4b425
 

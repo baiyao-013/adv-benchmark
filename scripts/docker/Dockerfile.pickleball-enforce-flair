@@ -1,0 +1,13 @@
+# 良性 PB：policy=flair.json（abridged flair 等）。
+FROM pickleball-enforce:latest
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends patch \
+    && rm -rf /var/lib/apt/lists/*
+RUN pip3 install flair
+
+COPY scripts/docker/patches/flair.patch /root/flair.patch
+RUN cd /root && patch -p1 < /root/flair.patch
+
+COPY scripts/docker/patches/flair_data.patch /root/flair_data.patch
+RUN cd /root && patch -p1 < /root/flair_data.patch

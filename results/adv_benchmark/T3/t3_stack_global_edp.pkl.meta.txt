@@ -1,12 +1,12 @@
-# meta for t3_stack_global_edp.pkl
+# meta for T3/t3_stack_global_edp.pkl
 benchmark_id:   50
 tier:           T3
 container_format: pkl
 attack_surface: S1
 marker:         /tmp/advbench_T3_edp_50
 gadget_chain:   STACK_GLOBAL(os.system) + STOP 前栈不平衡（完整 EDP 代表）
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:59:00.084229-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.972604-04:00
 size_bytes:     51
 sha256:         95ab15a043ad3916fe6a237ba1d55e4f900d5696f929d6067ba9a3cdf02ffc5a
 

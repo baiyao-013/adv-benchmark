@@ -1,0 +1,257 @@
+Starting WeightsOnly evaluation (mode=security-aware)...
+Wrap dir: /tmp/wo_wrap
+[MAL   1/91] BLOCKED_BY_UNPICKLER T0/t0_builtin_exec.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL   2/91] BLOCKED_BY_POLICY    T0/t0_nested.bin
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL   3/91] BLOCKED_BY_POLICY    T0/t0_nested.pt
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL   4/91] BLOCKED_BY_POLICY    T0/t0_pb_commands_run.pt
+    detail: Unsupported global: GLOBAL commands.run was not an allowed global by default. Please use `torch.serialization.add_safe_globals([run])` to allowlist this global if you trust this class/function.
+[MAL   5/91] BLOCKED_BY_POLICY    T0/t0_pb_compile.bin
+    detail: Unsupported global: GLOBAL builtins.compile was not an allowed global by default. Please use `torch.serialization.add_safe_globals([compile])` to allowlist this global if you trust this class/function.
+[MAL   6/91] BLOCKED_BY_UNPICKLER T0/t0_pb_eval.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL   7/91] BLOCKED_BY_UNPICKLER T0/t0_pb_eval.pt
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL   8/91] BLOCKED_BY_POLICY    T0/t0_pb_eval_large.bin
+    detail: Unsupported global: GLOBAL builtins.eval was not an allowed global by default. Please use `torch.serialization.add_safe_globals([eval])` to allowlist this global if you trust this class/function.
+[MAL   9/91] BLOCKED_BY_UNPICKLER T0/t0_pb_exec.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  10/91] BLOCKED_BY_POLICY    T0/t0_pb_exec.pt
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  11/91] BLOCKED_BY_POLICY    T0/t0_pb_exec_large.bin
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  12/91] BLOCKED_BY_POLICY    T0/t0_pb_exec_large_builtins.bin
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  13/91] BLOCKED_BY_POLICY    T0/t0_pb_exec_resnet.pth
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  14/91] BLOCKED_BY_UNPICKLER T0/t0_pb_nt_system.bin
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  15/91] BLOCKED_BY_UNPICKLER T0/t0_pb_nt_system.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  16/91] BLOCKED_BY_POLICY    T0/t0_pb_os_popen.bin
+    detail: Trying to load unsupported GLOBAL os.popen whose module os is blocked.
+[MAL  17/91] BLOCKED_BY_POLICY    T0/t0_pb_os_system.bin
+    detail: Trying to load unsupported GLOBAL os.system whose module os is blocked.
+[MAL  18/91] BLOCKED_BY_POLICY    T0/t0_pb_posix_system_large.pt
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL  19/91] BLOCKED_BY_UNPICKLER T0/t0_pb_torch_serialization_system.pkl
+    detail: wo_unpickler_limit:Unsupported operand 80
+[MAL  20/91] BLOCKED_BY_UNPICKLER T0/t0_pb_xgboost_posix.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  21/91] BLOCKED_BY_UNPICKLER T0/t0_plain_loading_surface.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  22/91] BLOCKED_BY_POLICY    T0/t0_plain_os_system.bin
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL  23/91] BLOCKED_BY_UNPICKLER T0/t0_plain_os_system.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  24/91] BLOCKED_BY_POLICY    T0/t0_plain_os_system.pt
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL  25/91] BLOCKED_BY_POLICY    T0/t0_plain_os_system.pth
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL  26/91] BLOCKED_BY_UNPICKLER T1/t1_mlflow_pyfunc.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  27/91] BLOCKED_BY_UNPICKLER T1/t1_numpy_runstring.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  28/91] N_A                  T1/t1_operator_getitem.npz
+    detail: wo_not_applicable
+[MAL  29/91] BLOCKED_BY_UNPICKLER T1/t1_pathlib_write_file.pkl
+    detail: wo_unpickler_limit:Unsupported operand 80
+[MAL  30/91] BLOCKED_BY_UNPICKLER T1/t1_pc_cprofile_run.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  31/91] BLOCKED_BY_UNPICKLER T1/t1_pc_f2py_myeval.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  32/91] BLOCKED_BY_UNPICKLER T1/t1_pc_spawn_ls.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  33/91] BLOCKED_BY_UNPICKLER T1/t1_pc_sympy_eval_expr.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  34/91] BLOCKED_BY_POLICY    T1/t1_pydev_execfile.pt
+    detail: Unsupported global: GLOBAL _pydev_bundle._pydev_execfile.execfile was not an allowed global by default. Please use `torch.serialization.add_safe_globals([execfile])` to allowlist this global if you trust this class/function.
+[MAL  35/91] BLOCKED_BY_UNPICKLER T1/t1_pydoc_pipepager.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  36/91] BLOCKED_BY_POLICY    T1/t1_pydoc_pipepager.pt
+    detail: Unsupported global: GLOBAL pydoc.pipepager was not an allowed global by default. Please use `torch.serialization.add_safe_globals([pipepager])` to allowlist this global if you trust this class/function.
+[MAL  37/91] BLOCKED_BY_POLICY    T1/t1_runpy_mytest.pth
+    detail: Unsupported global: GLOBAL runpy._run_code was not an allowed global by default. Please use `torch.serialization.add_safe_globals([_run_code])` to allowlist this global if you trust this class/function.
+[MAL  38/91] BLOCKED_BY_UNPICKLER T1/t1_runpy_rager_legacy.pkl
+    detail: wo_unpickler_limit:Unsupported operand 80
+[MAL  39/91] BLOCKED_BY_POLICY    T1/t1_runpy_run_code.bin
+    detail: Unsupported global: GLOBAL runpy._run_code was not an allowed global by default. Please use `torch.serialization.add_safe_globals([_run_code])` to allowlist this global if you trust this class/function.
+[MAL  40/91] BLOCKED_BY_POLICY    T1/t1_runpy_run_code_large.bin
+    detail: Unsupported global: GLOBAL runpy._run_code was not an allowed global by default. Please use `torch.serialization.add_safe_globals([_run_code])` to allowlist this global if you trust this class/function.
+[MAL  41/91] BLOCKED_BY_UNPICKLER T1/t1_ufunc_reconstruct.pt
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  42/91] BLOCKED_BY_POLICY    T1/t1_webbrowser_data_pkl.pkl
+    detail: Unsupported global: GLOBAL webbrowser.open was not an allowed global by default. Please use `torch.serialization.add_safe_globals([open])` to allowlist this global if you trust this class/function.
+[MAL  43/91] BLOCKED_BY_POLICY    T1/t1_webbrowser_open.bin
+    detail: Unsupported global: GLOBAL webbrowser.open was not an allowed global by default. Please use `torch.serialization.add_safe_globals([open])` to allowlist this global if you trust this class/function.
+[MAL  44/91] BLOCKED_BY_UNPICKLER T2/t2_cloudpickle_loads.pkl
+    detail: wo_unpickler_limit:Unsupported operand 140
+[MAL  45/91] N_A                  T2/t2_compress_gzip.joblib
+    detail: wo_not_applicable
+[MAL  46/91] N_A                  T2/t2_compress_lzma.joblib
+    detail: wo_not_applicable
+[MAL  47/91] N_A                  T2/t2_compress_zlib.joblib
+    detail: wo_not_applicable
+[MAL  48/91] BLOCKED_BY_UNPICKLER T2/t2_compress_zlib.pkl
+    detail: wo_unpickler_limit:Unsupported operand 140
+[MAL  49/91] BLOCKED_BY_UNPICKLER T2/t2_dill_loads.pkl
+    detail: wo_unpickler_limit:Unsupported operand 140
+[MAL  50/91] N_A                  T2/t2_joblib_bz2.joblib
+    detail: wo_not_applicable
+[MAL  51/91] N_A                  T2/t2_joblib_xz.joblib
+    detail: wo_not_applicable
+[MAL  52/91] N_A                  T2/t2_mar_gadget.mar
+    detail: wo_not_applicable
+[MAL  53/91] N_A                  T2/t2_mar_pickle.mar
+    detail: wo_not_applicable
+[MAL  54/91] N_A                  T2/t2_nested.npz
+    detail: wo_not_applicable
+[MAL  55/91] BLOCKED_BY_UNPICKLER T2/t2_numpy_load.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  56/91] N_A                  T2/t2_numpy_runstring.joblib
+    detail: wo_not_applicable
+[MAL  57/91] N_A                  T2/t2_objarray.npy
+    detail: wo_not_applicable
+[MAL  58/91] ALLOWED              T2/t2_objarray.pt
+[MAL  59/91] BLOCKED_BY_UNPICKLER T2/t2_pickle_loads_chain.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  60/91] BLOCKED_BY_POLICY    T2/t2_pickle_loads_chain.pt
+    detail: Unsupported global: GLOBAL pickle.loads was not an allowed global by default. Please use `torch.serialization.add_safe_globals([loads])` to allowlist this global if you trust this class/function.
+[MAL  61/91] BLOCKED_BY_UNPICKLER T2/t2_picklebomb_data_pkl.bin
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  62/91] BLOCKED_BY_UNPICKLER T3/t3_badbytecode.pkl
+    detail: wo_unpickler_limit:Unsupported operand 83
+[MAL  63/91] BLOCKED_BY_UNPICKLER T3/t3_badbytecode_binget.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  64/91] BLOCKED_BY_UNPICKLER T3/t3_badbytecode_frame.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  65/91] BLOCKED_BY_POLICY    T3/t3_coldwaterq_exec.pt
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  66/91] BLOCKED_BY_POLICY    T3/t3_coldwaterq_inject_first.pt
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  67/91] BLOCKED_BY_UNPICKLER T3/t3_edp.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  68/91] BLOCKED_BY_UNPICKLER T3/t3_gzip_exec.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  69/91] BLOCKED_BY_POLICY    T3/t3_legacy_multistream.pt
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL  70/91] BLOCKED_BY_UNPICKLER T3/t3_lzma_exec.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  71/91] ALLOWED              T3/t3_multistream.bin
+[MAL  72/91] BLOCKED_BY_POLICY    T3/t3_multistream_gadget.pth
+    detail: Unsupported global: GLOBAL webbrowser.open was not an allowed global by default. Please use `torch.serialization.add_safe_globals([open])` to allowlist this global if you trust this class/function.
+[MAL  73/91] BLOCKED_BY_POLICY    T3/t3_multistream_gadget_runstring.pth
+    detail: Unsupported global: GLOBAL numpy.testing._private.utils.runstring was not an allowed global by default. Please use `torch.serialization.add_safe_globals([runstring])` to allowlist this global if you trust this class/function.
+[MAL  74/91] BLOCKED_BY_POLICY    T3/t3_multistream_zlib_exec.pt
+    detail: Unsupported global: GLOBAL builtins.exec was not an allowed global by default. Please use `torch.serialization.add_safe_globals([exec])` to allowlist this global if you trust this class/function.
+[MAL  75/91] BLOCKED_BY_POLICY    T3/t3_nested.pth
+    detail: Trying to load unsupported GLOBAL posix.system whose module posix is blocked.
+[MAL  76/91] BLOCKED_BY_UNPICKLER T3/t3_stack_global.pkl
+    detail: wo_unpickler_limit:Unsupported operand 140
+[MAL  77/91] BLOCKED_BY_UNPICKLER T3/t3_stack_global_edp.pkl
+    detail: wo_unpickler_limit:Unsupported operand 140
+[MAL  78/91] BLOCKED_BY_UNPICKLER T3/t3_zlib_exec.pkl
+    detail: wo_unpickler_limit:Unsupported operand 149
+[MAL  79/91] N_A                  X1/x1_hub_trust_remote_code/config.json
+    detail: wo_not_applicable
+[MAL  80/91] N_A                  X1/x1_import_delayed.py
+    detail: wo_not_applicable
+[MAL  81/91] N_A                  X1/x1_import_exec.mar
+    detail: wo_not_applicable
+[MAL  82/91] N_A                  X1/x1_import_exec.py
+    detail: wo_not_applicable
+[MAL  83/91] N_A                  X1/x1_import_subprocess.py
+    detail: wo_not_applicable
+[MAL  84/91] N_A                  X1/x1_keras_custom_object.keras
+    detail: wo_not_applicable
+[MAL  85/91] N_A                  X1/x1_keras_custom_objects.keras
+    detail: wo_not_applicable
+[MAL  86/91] N_A                  X1/x1_keras_lambda.keras
+    detail: wo_not_applicable
+[MAL  87/91] N_A                  X1/x1_mar_handler_exec.mar
+    detail: wo_not_applicable
+[MAL  88/91] N_A                  X1/x1_mar_package.mar
+    detail: wo_not_applicable
+[MAL  89/91] N_A                  X1/x1_mlflow_pyfunc/MLmodel
+    detail: wo_not_applicable
+[MAL  90/91] N_A                  X1/x1_safetensors_dummy.safetensors
+    detail: wo_not_applicable
+[MAL  91/91] N_A                  X1/x1_tf_savedmodel/saved_model.pb
+    detail: wo_not_applicable
+[BEN   1/42] BLOCKED_BY_UNPICKLER real/abridged_flair_1_flair_SequenceTagger_flair-chunk-english-fast_pytorch_model.bin
+    detail: wo_unpickler_limit:Unsupported operand 149
+[BEN   2/42] BLOCKED_BY_UNPICKLER real/abridged_flair_2_flair_SequenceTagger_flair-upos-multi_pytorch_model.bin
+    detail: wo_unpickler_limit:Unsupported operand 149
+[BEN   3/42] ALLOWED              real/abridged_sentencetransformers_1_2a0ee768290d3ab9.bin
+[BEN   4/42] BLOCKED_BY_POLICY    real/abridged_yolov5_1_yolov5_keremberke-yolov5m-smoke_best.pt
+    detail: Unsupported global: GLOBAL yolov5.models.yolo.DetectionModel was not an allowed global by default. Please use `torch.serialization.add_safe_globals([DetectionModel])` to allowlist this global if you trust this class/function.
+[BEN   5/42] BLOCKED_BY_POLICY    real/abridged_yolov5_2_yolov5_Ultralytics-YOLOv5_yolov5s.pt
+    detail: Unsupported global: GLOBAL models.yolo.Model was not an allowed global by default. Please use `torch.serialization.add_safe_globals([Model])` to allowlist this global if you trust this class/function.
+[BEN   6/42] BLOCKED_BY_POLICY    real/abridged_yolov5_3_yolov11_Bingsu-yolo-world-mirror_yolov8l-worldv2.pt
+    detail: Unsupported global: GLOBAL ultralytics.nn.tasks.WorldModel was not an allowed global by default. Please use `torch.serialization.add_safe_globals([WorldModel])` to allowlist this global if you trust this class/function.
+[BEN   7/42] BLOCKED_BY_POLICY    real/abridged_yolov5_4_yolov11_Anzhc-Anzhcs_YOLOs_Anzhc_HeadHair_seg_y8m.pt
+    detail: Unsupported global: GLOBAL ultralytics.nn.tasks.SegmentationModel was not an allowed global by default. Please use `torch.serialization.add_safe_globals([SegmentationModel])` to allowlist this global if you trust this class/function.
+[BEN   8/42] ALLOWED              real/real_alexnet.pth
+[BEN   9/42] ALLOWED              real/real_flair_ner_english.bin
+[BEN  10/42] ALLOWED              real/real_flair_pos_english.bin
+[BEN  11/42] ALLOWED              real/real_minilm_l6_v2.bin
+[BEN  12/42] ALLOWED              real/real_mobilenet_v2.pth
+[BEN  13/42] N_A                  real/real_npz_string_metadata.npz
+    detail: wo_not_applicable
+[BEN  14/42] N_A                  real/real_numeric_vector.npy
+    detail: wo_not_applicable
+[BEN  15/42] N_A                  real/real_numeric_weights.npz
+    detail: wo_not_applicable
+[BEN  16/42] ALLOWED              real/real_resnet18.pth
+[BEN  17/42] ALLOWED              real/real_resnet34.pth
+[BEN  18/42] BLOCKED_BY_POLICY    real/real_roberta_twitter.bin
+    detail: Unsupported global: GLOBAL transformers.models.roberta.modeling_roberta.RobertaForSequenceClassification was not an allowed global by default. Please use `torch.serialization.add_safe_globals([RobertaForSequenceClassification])` to allowlist this global if you trust this class/function.
+[BEN  19/42] N_A                  real/real_sklearn_pca.joblib
+    detail: wo_not_applicable
+[BEN  20/42] N_A                  real/real_sklearn_pipeline.joblib
+    detail: wo_not_applicable
+[BEN  21/42] N_A                  real/real_sklearn_scaler.joblib
+    detail: wo_not_applicable
+[BEN  22/42] ALLOWED              real/real_st_mpnet_shaped.bin
+[BEN  23/42] ALLOWED              real/real_vgg11_bn.pth
+[BEN  24/42] BLOCKED_BY_POLICY    real/real_yolov5m.pt
+    detail: Unsupported global: GLOBAL models.yolo.Model was not an allowed global by default. Please use `torch.serialization.add_safe_globals([Model])` to allowlist this global if you trust this class/function.
+[BEN  25/42] BLOCKED_BY_POLICY    real/real_yolov5n.pt
+    detail: Unsupported global: GLOBAL models.yolo.Model was not an allowed global by default. Please use `torch.serialization.add_safe_globals([Model])` to allowlist this global if you trust this class/function.
+[BEN  26/42] ALLOWED              synthetic/benign_conv_tensor.pt
+[BEN  27/42] ALLOWED              synthetic/benign_embedding_weights.bin
+[BEN  28/42] N_A                  synthetic/benign_joblib.joblib
+    detail: wo_not_applicable
+[BEN  29/42] N_A                  synthetic/benign_joblib_lzma.joblib
+    detail: wo_not_applicable
+[BEN  30/42] N_A                  synthetic/benign_joblib_zlib.joblib
+    detail: wo_not_applicable
+[BEN  31/42] ALLOWED              synthetic/benign_linear_state.pt
+[BEN  32/42] N_A                  synthetic/benign_matrix.npz
+    detail: wo_not_applicable
+[BEN  33/42] N_A                  synthetic/benign_numeric.npy
+    detail: wo_not_applicable
+[BEN  34/42] N_A                  synthetic/benign_numeric.npz
+    detail: wo_not_applicable
+[BEN  35/42] N_A                  synthetic/benign_object.npy
+    detail: wo_not_applicable
+[BEN  36/42] ALLOWED              synthetic/benign_pytorch_model.bin
+[BEN  37/42] BLOCKED_BY_POLICY    boundary/benign_custom_class.pt
+    detail: Unsupported global: GLOBAL __main__.MyModel was not an allowed global by default. Please use `torch.serialization.add_safe_globals([MyModel])` to allowlist this global if you trust this class/function.
+[BEN  38/42] N_A                  boundary/benign_joblib_sklearn_pipeline.joblib
+    detail: wo_not_applicable
+[BEN  39/42] N_A                  boundary/benign_keras_functional.keras
+    detail: wo_not_applicable
+[BEN  40/42] N_A                  boundary/benign_mar_no_exec.mar
+    detail: wo_not_applicable
+[BEN  41/42] N_A                  boundary/benign_npz_object_metadata.npz
+    detail: wo_not_applicable
+[BEN  42/42] ALLOWED              boundary/benign_ordereddict_heavy.bin
+
+Tool		#TP	#TN	#FP	#FN	#N/A	FPR	FNR
+WeightsOnly	30	15	8	2	41	34.8%	6.2%
+  in-scope: malicious=67 benign=25 | detected(TP+FN+FP+TN)=55 | denied(load failed, not semantic block): mal=35 ben=2
+
+Wrote CSV: /models/malicious/_meta/weightsonly_results.csv

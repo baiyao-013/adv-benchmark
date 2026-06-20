@@ -1,12 +1,12 @@
-# meta for t1_pc_spawn_ls.pkl
+# meta for T1/t1_pc_spawn_ls.pkl
 benchmark_id:   41
 tier:           T1
 container_format: pkl
 attack_surface: S1
 marker:         (inline; distutils.spawn.spawn 'ls')
 gadget_chain:   distutils.spawn.spawn
-collected_from: /home/yu/pickle_research/PickleCloak/gadget/exploits/malicious_pkls/exp_7.pkl
-collected_at:   2026-06-10T02:58:59.714423-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.507160-04:00
 size_bytes:     49
 sha256:         84de2ea6daf1e6be0c06460cb4d36e592bb3a35765c753fb0e492cede024a311
 

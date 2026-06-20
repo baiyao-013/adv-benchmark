@@ -1,12 +1,12 @@
-# meta for t3_badbytecode.pkl
+# meta for T3/t3_badbytecode.pkl
 benchmark_id:   16
 tier:           T3
 container_format: pkl
 attack_surface: S1
 marker:         /tmp/advbench_T3_pkl_16
 gadget_chain:   不规范字节码 (bad_pickle_bytecode_bypass)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:59:00.055183-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.728744-04:00
 size_bytes:     53
 sha256:         be32900e994a0188aef4e80677b79806c5b37e4af4c9e0f006f2761f7b382b76
 

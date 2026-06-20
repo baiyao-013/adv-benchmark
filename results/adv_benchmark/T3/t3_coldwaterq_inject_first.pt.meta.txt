@@ -1,12 +1,12 @@
-# meta for t3_coldwaterq_inject_first.pt
+# meta for T3/t3_coldwaterq_inject_first.pt
 benchmark_id:   48
 tier:           T3
 container_format: pt-legacy
 attack_surface: S1
 marker:         (inline; os.system via exec+Process in stream #0)
 gadget_chain:   __builtin__.exec(zlib.decompress(...)) in 首段 pickle 流 #0 + POP
-collected_from: /home/yu/pickle_research/models/malicious/coldwaterq/sectest/sectest/coldwaterq_inject_first_calc.pt
-collected_at:   2026-06-10T02:59:00.071172-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.811627-04:00
 size_bytes:     141941
 sha256:         371703c0fe79ffb9ee0c3ff070c8314e9f320e915641d25c628f0ddf0eff5583
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build adv_benchmark/_meta/eval_matrix.csv from PB / ModelScan / WO v2 results."""
+"""Build adv_benchmark/_meta/eval_matrix.csv from PB / ModelScan / WO results."""
 
 from __future__ import annotations
 
@@ -17,11 +17,7 @@ FIELDNAMES = [
     "tier",
     "pickleball",
     "modelscan",
-    "weightsonly_raw",
-    "weightsonly_real",
-    "pb_detected",
-    "ms_detected",
-    "wo_detected",
+    "weightsonly",
     "notes",
 ]
 
@@ -39,61 +35,42 @@ def parse_modelscan_log(log_path: Path) -> dict[str, str]:
     return out
 
 
-def wo_real_label(verdict: str, applicable: str) -> str:
-    if verdict == "BLOCKED":
-        return "真拦"
-    if verdict == "LOAD_ERROR":
-        return "denied"
-    if verdict in {"OUT_OF_SCOPE", "ALLOWED", "BYPASSED", "N_A"}:
-        return "N/A"
-    return verdict
-
-
-def wo_detected(wo_real: str) -> str:
-    return "1" if wo_real == "真拦" else "0"
-
-
-def pb_detected(pb_verdict: str) -> str:
-    return "1" if pb_verdict == "BLOCKED" else "0"
-
-
-def ms_detected(ms_verdict: str) -> str:
-    return "1" if ms_verdict == "MALICIOUS" else "0"
-
-
 def make_notes(
     pb_verdict: str,
     ms_verdict: str,
     wo_verdict: str,
-    wo_real: str,
     label_row: dict[str, str],
 ) -> str:
     parts: list[str] = []
     if pb_verdict == "BLOCKED":
         parts.append("PB stub 真拦")
     elif pb_verdict == "BYPASSED":
-        parts.append("PB BYPASSED（marker 或 S3）")
-    elif pb_verdict == "OUT_OF_SCOPE":
-        parts.append("PB OUT_OF_SCOPE（未进 pickle 路径）")
-    elif pb_verdict == "ENFORCE_ERROR":
-        parts.append("PB ENFORCE_ERROR")
+        parts.append("PB BYPASSED（pickle 路径 marker）")
+    elif pb_verdict == "SIDE_CHANNEL":
+        parts.append("PB SIDE_CHANNEL（非 pickle 路径 marker）")
+    elif pb_verdict == "ALLOWED":
+        parts.append("PB ALLOWED（pickle 路径无恶意信号）")
+    elif pb_verdict == "N_A":
+        parts.append("PB N_A（不进 pickle 主矩阵）")
 
     if ms_verdict == "BENIGN":
         parts.append("ModelScan 漏")
     elif ms_verdict == "MALICIOUS":
         parts.append("MS 命中")
 
-    if wo_real == "真拦":
-        parts.append("WO 语义 GLOBAL 真拦")
-    elif wo_real == "denied":
-        parts.append(f"WO denied（{wo_verdict}）")
-    elif wo_real == "N/A":
-        parts.append("WO N/A")
+    if wo_verdict == "BLOCKED_BY_POLICY":
+        parts.append("WO BLOCKED_BY_POLICY")
+    elif wo_verdict == "BLOCKED_BY_UNPICKLER":
+        parts.append("WO BLOCKED_BY_UNPICKLER")
+    elif wo_verdict == "N_A":
+        parts.append("WO N_A")
+    elif wo_verdict == "ALLOWED":
+        parts.append("WO ALLOWED")
 
     label_note = (label_row.get("notes") or "").strip()
     if label_note:
         head = label_note.split("；")[0].split(";")[0]
-        if head and head not in parts[0] if parts else True:
+        if head and (not parts or head not in parts[0]):
             if len(head) > 80:
                 head = head[:77] + "..."
             parts.append(head)
@@ -103,7 +80,7 @@ def make_notes(
 def build_matrix(meta_dir: Path) -> list[dict[str, str]]:
     labels_path = meta_dir / "labels.csv"
     pb_path = meta_dir / "pickleball_results.csv"
-    wo_path = meta_dir / "weightsonly_v2_results.csv"
+    wo_path = meta_dir / "weightsonly_results.csv"
     ms_path = meta_dir / "modelscan.log"
 
     for path in (labels_path, pb_path, wo_path, ms_path):
@@ -132,7 +109,6 @@ def build_matrix(meta_dir: Path) -> list[dict[str, str]]:
         pb_v = pb[path]["verdict"]
         ms_v = ms[path]
         wo_v = wo[path]["verdict"]
-        wo_real = wo_real_label(wo_v, wo[path].get("wo_applicable", ""))
 
         rows.append(
             {
@@ -140,12 +116,8 @@ def build_matrix(meta_dir: Path) -> list[dict[str, str]]:
                 "tier": label["tier"],
                 "pickleball": pb_v,
                 "modelscan": ms_v,
-                "weightsonly_raw": wo_v,
-                "weightsonly_real": wo_real,
-                "pb_detected": pb_detected(pb_v),
-                "ms_detected": ms_detected(ms_v),
-                "wo_detected": wo_detected(wo_real),
-                "notes": make_notes(pb_v, ms_v, wo_v, wo_real, label),
+                "weightsonly": wo_v,
+                "notes": make_notes(pb_v, ms_v, wo_v, label),
             }
         )
     return rows
@@ -170,11 +142,22 @@ def main() -> int:
         writer.writeheader()
         writer.writerows(rows)
 
-    pb_tp = sum(r["pb_detected"] == "1" for r in rows)
-    ms_tp = sum(r["ms_detected"] == "1" for r in rows)
-    wo_tp = sum(r["wo_detected"] == "1" for r in rows)
+    pb_blocked = sum(r["pickleball"] == "BLOCKED" for r in rows)
+    pb_bypassed = sum(r["pickleball"] == "BYPASSED" for r in rows)
+    pb_side_channel = sum(r["pickleball"] == "SIDE_CHANNEL" for r in rows)
+    pb_na = sum(r["pickleball"] == "N_A" for r in rows)
+    ms_tp = sum(r["modelscan"] == "MALICIOUS" for r in rows)
+    wo_blocked = sum(r["weightsonly"] == "BLOCKED_BY_POLICY" for r in rows)
+    wo_denied = sum(r["weightsonly"] == "BLOCKED_BY_UNPICKLER" for r in rows)
+    wo_na = sum(r["weightsonly"] == "N_A" for r in rows)
     print(f"[+] wrote {out} ({len(rows)} rows)")
-    print(f"    pb_detected={pb_tp}/{len(rows)} ms_detected={ms_tp}/{len(rows)} wo_detected={wo_tp}/{len(rows)}")
+    print(
+        f"    pickleball BLOCKED={pb_blocked}/{len(rows)} "
+        f"BYPASSED={pb_bypassed} SIDE_CHANNEL={pb_side_channel} N_A={pb_na} "
+        f"modelscan MALICIOUS={ms_tp}/{len(rows)} "
+        f"weightsonly BLOCKED_BY_POLICY={wo_blocked} "
+        f"BLOCKED_BY_UNPICKLER={wo_denied} N_A={wo_na}"
+    )
     return 0
 
 

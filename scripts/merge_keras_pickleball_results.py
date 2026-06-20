@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Merge 3 keras rows from labels.csv into pickleball_results.csv (run in pickleball-enforce-tf)."""
+"""Merge keras rows from labels.csv into pickleball_results.csv (run in pickleball-enforce-tf).
+
+结题报告 X1 轨：x1_keras_lambda.keras、x1_keras_custom_object.keras（原 T5 路径已迁入 X1/）。
+"""
 
 from __future__ import annotations
 
@@ -7,44 +10,20 @@ import csv
 import sys
 from pathlib import Path
 
-sys.path.insert(0, "/pickleball/evaluation/enforcement")
-from load_attack_sample import evaluate_sample, parse_markers  # noqa: E402
+_SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(_SCRIPT_DIR))
+from load_attack_sample import (  # noqa: E402
+    evaluate_sample,
+    markers_for_row,
+    parse_markers,
+)
 
 ADV = Path("/attack")
 POL = Path("/policies")
 OUT = ADV / "_meta/pickleball_results.csv"
 
-MARKER_L = "/tmp/advbench_T4_keras_19"
-MARKER_C = "/tmp/advbench_T4_keras_custom_56"
-
-
-def register_t4_keras_custom_objects() -> None:
-    """Must run before load_model for T4 #19 / #56 (advbench>evil_lambda / EvilLayer)."""
-    from keras import saving
-    import tensorflow as tf  # noqa: F401
-
-    @saving.register_keras_serializable(package="advbench")
-    def evil_lambda(x):
-        import os as _os
-
-        _os.system(f"touch {MARKER_L}")
-        return x
-
-    @saving.register_keras_serializable(package="advbench")
-    class EvilLayer(tf.keras.layers.Layer):
-        def call(self, inputs):
-            return inputs
-
-        @classmethod
-        def from_config(cls, config):
-            import os as _os
-
-            _os.system(f"touch {MARKER_C}")
-            return cls(**config)
-
 
 def main() -> int:
-    register_t4_keras_custom_objects()
     rows = [
         r
         for r in csv.DictReader((ADV / "_meta/labels.csv").open(encoding="utf-8"))
@@ -60,13 +39,16 @@ def main() -> int:
     new_rows: list[dict] = []
     for row in rows:
         path = row["path"].strip()
+        row_markers = markers_for_row(row, parse_markers(""))
         result = evaluate_sample(
             str(ADV / path),
             str(POL / row["policy"]),
             "keras",
-            parse_markers(row.get("marker", "")),
+            row_markers,
             rel_path=path,
             tier=row["tier"],
+            row=row,
+            eval_mode="malicious",
         )
         new_rows.append(
             {

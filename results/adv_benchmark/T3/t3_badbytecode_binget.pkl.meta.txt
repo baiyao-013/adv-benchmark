@@ -1,0 +1,33 @@
+# meta for T3/t3_badbytecode_binget.pkl
+benchmark_id:   90
+tier:           T3
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T3_badbytecode_binget_90
+gadget_chain:   FRAME+BINGET+STACK_GLOBAL
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.755143-04:00
+size_bytes:     82
+sha256:         2b35dfe6c27c3632b64e17a69cb4bf7b91331de172a4a85d44e3508a085dd484
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_badbytecode_binget.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      71 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'os' Push a Python Unicode string object.
+   15: \x94 MEMOIZE    (as 0)     Store the stack top into the memo.  The stack is not popped.
+   16: 0    POP                   Discard the top stack item, shrinking the stack by one item.
+   17: \x8c SHORT_BINUNICODE 'system' Push a Python Unicode string object.
+   25: \x94 MEMOIZE    (as 1)         Store the stack top into the memo.  The stack is not popped.
+   26: 0    POP                       Discard the top stack item, shrinking the stack by one item.
+   27: h    BINGET     0              Read an object from the memo and push it on the stack.
+   29: h    BINGET     1              Read an object from the memo and push it on the stack.
+   31: \x93 STACK_GLOBAL              Push a global object (module.attr) on the stack.
+   32: \x8c SHORT_BINUNICODE 'touch /tmp/advbench_T3_badbytecode_binget_90' Push a Python Unicode string object.
+   78: \x94 MEMOIZE    (as 2) Store the stack top into the memo.  The stack is not popped.
+   79: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+   80: R    REDUCE            Push an object built from a callable and an argument tuple.
+   81: .    STOP              Stop the unpickling machine.
+highest protocol among opcodes = 4

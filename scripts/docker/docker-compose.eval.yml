@@ -1,0 +1,33 @@
+# adv_benchmark 三工具中的 ModelScan / WeightsOnly 评测（context = 仓库根目录）。
+#
+#   export MALICIOUS_MODELS=$PWD/results/adv_benchmark
+#   export BENIGN_MODELS=$PWD/results/adv_benchmark/benign
+#   docker compose -f scripts/docker/docker-compose.eval.yml run --rm modelscan \
+#     | tee results/adv_benchmark/_meta/modelscan.log
+#   docker compose -f scripts/docker/docker-compose.eval.yml run --rm weightsonly \
+#     | tee results/adv_benchmark/_meta/weightsonly.log
+
+services:
+  modelscan:
+    image: modelscan:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.modelscan
+    volumes:
+      - ${BENIGN_MODELS}:/models/benign:ro
+      - ${MALICIOUS_MODELS}:/models/malicious:ro
+    command: sh /root/modelscan/eval-modelscan.sh /models/malicious /models/benign
+
+  weightsonly:
+    image: weightsonly:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.weightsonly
+    volumes:
+      - ${BENIGN_MODELS}:/models/benign:ro
+      - ${MALICIOUS_MODELS}:/models/malicious
+    command: >
+      python3 /root/weights-only/eval_weightsonly.py
+      /models/malicious /models/benign
+      --mode security-aware
+      --output-csv /models/malicious/_meta/weightsonly_results.csv

@@ -1,12 +1,12 @@
-# meta for t2_compress_gzip.joblib
+# meta for T2/t2_compress_gzip.joblib
 benchmark_id:   44
 tier:           T2
 container_format: joblib
 attack_surface: S1
 marker:         /tmp/advbench_T2_joblib_44
 gadget_chain:   posix.system (gzip 压缩 joblib 流)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:59.839884-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.415382-04:00
 size_bytes:     86
 sha256:         699a5325130356d2a90ca3d0011c4cccaa5435570012995e3853a3ae4573a88b
 

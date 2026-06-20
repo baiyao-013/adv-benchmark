@@ -1,0 +1,70 @@
+# adv_benchmark 镜像构建（context = 仓库根目录）。
+#   docker compose -f scripts/docker/docker-compose.build.yml build
+#   docker compose -f scripts/docker/docker-compose.build.yml build pickleball-enforce
+
+services:
+  pickleball-enforce:
+    image: pickleball-enforce:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce
+
+  pickleball-enforce-tf:
+    image: pickleball-enforce-tf:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce-tf
+    depends_on:
+      - pickleball-enforce
+
+  pickleball-enforce-flair:
+    image: pickleball-enforce-flair:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce-flair
+    depends_on:
+      - pickleball-enforce
+
+  pickleball-enforce-yolov5:
+    image: pickleball-enforce-yolov5:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce-yolov5
+    depends_on:
+      - pickleball-enforce
+
+  pickleball-enforce-yolov11:
+    image: pickleball-enforce-yolov11:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce-yolov11
+    depends_on:
+      - pickleball-enforce
+
+  pickleball-enforce-joblib-sklearn:
+    image: pickleball-enforce-joblib-sklearn:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce-joblib-sklearn
+    depends_on:
+      - pickleball-enforce
+
+  pickleball-enforce-sentencetransformers:
+    image: pickleball-enforce-sentencetransformers:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.pickleball-enforce-sentencetransformers
+    depends_on:
+      - pickleball-enforce
+
+  modelscan:
+    image: modelscan:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.modelscan
+
+  weightsonly:
+    image: weightsonly:latest
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.weightsonly

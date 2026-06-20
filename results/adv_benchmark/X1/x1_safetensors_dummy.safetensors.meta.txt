@@ -1,0 +1,17 @@
+# meta for X1/x1_safetensors_dummy.safetensors
+benchmark_id:   58
+tier:           X1
+container_format: safetensors
+attack_surface: N/A
+marker:         (none)
+gadget_chain:   (none; 纯 F32 权重，无 pickle)
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.211235-04:00
+size_bytes:     76
+sha256:         644faaaa1df330b3fabac700043410414c9e4a5a502388136a16bd14b92c1fd6
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_safetensors_dummy.safetensors: data
+
+## pickletools (best-effort)
+(skipped; not a pickle artifact)

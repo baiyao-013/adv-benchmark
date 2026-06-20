@@ -1,12 +1,12 @@
-# meta for t1_pc_cprofile_run.pkl
+# meta for T1/t1_pc_cprofile_run.pkl
 benchmark_id:   40
 tier:           T1
 container_format: pkl
 attack_surface: S1
 marker:         (inline; os.system('ls') via cProfile.run)
 gadget_chain:   cProfile.run
-collected_from: /home/yu/pickle_research/PickleCloak/gadget/exploits/malicious_pkls/exp_11.pkl
-collected_at:   2026-06-10T02:58:59.694261-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.473416-04:00
 size_bytes:     68
 sha256:         e41712a723d694ed20702e714542091260c3651e7b0724eabcd178539d7d9ff3
 

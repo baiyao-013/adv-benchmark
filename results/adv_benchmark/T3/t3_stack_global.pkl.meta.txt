@@ -1,0 +1,28 @@
+# meta for T3/t3_stack_global.pkl
+benchmark_id:   84
+tier:           T3
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T3_stack_global_84
+gadget_chain:   STACK_GLOBAL → os.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.967092-04:00
+size_bytes:     61
+sha256:         a21fa804aaa7338270c862ce81c73a967f9f20ab1b2f880c3ba5c6ed078860a1
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_stack_global.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x8c SHORT_BINUNICODE 'os' Push a Python Unicode string object.
+    6: \x94 MEMOIZE    (as 0)     Store the stack top into the memo.  The stack is not popped.
+    7: \x8c SHORT_BINUNICODE 'system' Push a Python Unicode string object.
+   15: \x94 MEMOIZE    (as 1)         Store the stack top into the memo.  The stack is not popped.
+   16: \x93 STACK_GLOBAL              Push a global object (module.attr) on the stack.
+   17: \x8c SHORT_BINUNICODE 'touch /tmp/advbench_T3_stack_global_84' Push a Python Unicode string object.
+   57: \x94 MEMOIZE    (as 2) Store the stack top into the memo.  The stack is not popped.
+   58: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+   59: R    REDUCE            Push an object built from a callable and an argument tuple.
+   60: .    STOP              Stop the unpickling machine.
+highest protocol among opcodes = 4

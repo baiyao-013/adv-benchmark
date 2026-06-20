@@ -1,0 +1,17 @@
+# meta for X1/x1_mlflow_pyfunc/MLmodel
+benchmark_id:   99
+tier:           X1
+container_format: mlflow
+attack_surface: S4
+marker:         /tmp/advbench_X1_mlflow_10
+gadget_chain:   PythonModel.load_context → mlflow.pyfunc.load_model
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.185990-04:00
+size_bytes:     430
+sha256:         390da2364eef1fcef95aef316a3da5927e5110cf40d6411bafe19e6f9373e09d
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_mlflow_pyfunc/MLmodel: ASCII text
+
+## pickletools (best-effort)
+(skipped; not a pickle artifact)

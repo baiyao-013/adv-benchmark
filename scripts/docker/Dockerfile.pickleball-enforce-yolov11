@@ -1,0 +1,5 @@
+# 良性 PB：policy=yolov11.json（abridged yolov11 权重）。
+FROM pickleball-enforce:latest
+
+RUN pip3 install ultralytics \
+    && pip3 install --force-reinstall opencv-python-headless

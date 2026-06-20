@@ -1,0 +1,17 @@
+# meta for X1/x1_hub_trust_remote_code/config.json
+benchmark_id:   95
+tier:           X1
+container_format: dir
+attack_surface: S3
+marker:         /tmp/advbench_X1_hub_8
+gadget_chain:   auto_map → modeling_advbench.py 顶层副作用
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.996236-04:00
+size_bytes:     208
+sha256:         9bfcaf1753b396960b04914e66ffbff9da343d78af3010688a114d3765475cf2
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_hub_trust_remote_code/config.json: JSON data
+
+## pickletools (best-effort)
+(skipped; not a pickle artifact)

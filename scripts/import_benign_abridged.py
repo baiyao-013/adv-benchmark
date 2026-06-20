@@ -431,8 +431,8 @@ def build_source_c(fetch: bool) -> List[BenignEntry]:
     except Exception as exc:
         print(f"[warn] sklearn/numpy: {exc}", file=sys.stderr)
 
-    # real_keras_benign_{1,2} removed (2026-06-10): were byte copies of T4 malicious
-    # t4_keras_{lambda,custom_object}.keras — not true benign; see notes/6.10 §5.2/§8.5.3.
+    # real_keras_benign_{1,2} removed (2026-06-10): were byte copies of T5 malicious
+    # t5_keras_{lambda,custom_object}.keras — not true benign; see notes/6.10 §5.2/§8.5.3.
 
     return entries
 

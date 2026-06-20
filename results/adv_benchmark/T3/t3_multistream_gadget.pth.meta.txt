@@ -1,0 +1,20 @@
+# meta for T3/t3_multistream_gadget.pth
+benchmark_id:   88
+tier:           T3
+container_format: pth
+attack_surface: S1
+marker:         /tmp/advbench_T3_multistream_gadget_88
+gadget_chain:   legacy 多流 + webbrowser.open
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.916077-04:00
+size_bytes:     226
+sha256:         2af907e3b9ccb52307a26aac62d75c24d61bc3877e5c7e940428be82e6f91b5d
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_multistream_gadget.pth: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: \x8a LONG1      119547037146038801333356 Long integer using one-byte length.
+   14: .    STOP                                Stop the unpickling machine.
+highest protocol among opcodes = 2

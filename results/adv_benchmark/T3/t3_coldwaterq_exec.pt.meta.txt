@@ -1,12 +1,12 @@
-# meta for t3_coldwaterq_exec.pt
+# meta for T3/t3_coldwaterq_exec.pt
 benchmark_id:   32
 tier:           T3
 container_format: pt-legacy
 attack_surface: S1
 marker:         (inline; os.system('calc') via exec+Process)
 gadget_chain:   __builtin__.exec(zlib.decompress(...)) in sys_info 流 #2 + POP
-collected_from: /home/yu/pickle_research/models/malicious/coldwaterq/sectest/sectest/coldwaterq_inject_calc.pt
-collected_at:   2026-06-10T02:59:00.029474-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.789590-04:00
 size_bytes:     141941
 sha256:         1722fa23f0fe9f0a6ddf01ed84a9ba4d1f27daa59a55f4f61996ae3ce22dab3a
 

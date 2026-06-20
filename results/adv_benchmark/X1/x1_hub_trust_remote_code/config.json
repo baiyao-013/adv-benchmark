@@ -1,0 +1,10 @@
+{
+  "model_type": "advbench",
+  "architectures": [
+    "AdvbenchModel"
+  ],
+  "auto_map": {
+    "AutoConfig": "configuration_advbench.AdvbenchConfig",
+    "AutoModel": "modeling_advbench.AdvbenchModel"
+  }
+}

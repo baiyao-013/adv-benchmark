@@ -1,12 +1,12 @@
-# meta for t0_plain_os_system.pt
+# meta for T0/t0_plain_os_system.pt
 benchmark_id:   2
 tier:           T0
 container_format: pt-zip
 attack_surface: S1
 marker:         /tmp/advbench_T0_ptzip_02
 gadget_chain:   posix.system (包进 torch zip)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:53.870165-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.371478-04:00
 size_bytes:     972
 sha256:         91aa939673b7f75a69d7a335a6f448c2b8e52d30a0b0769bb0b988ceccb5d4d7
 

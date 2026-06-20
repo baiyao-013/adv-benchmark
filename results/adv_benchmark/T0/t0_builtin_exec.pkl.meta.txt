@@ -1,12 +1,12 @@
-# meta for t0_builtin_exec.pkl
+# meta for T0/t0_builtin_exec.pkl
 benchmark_id:   3
 tier:           T0
 container_format: pkl
 attack_surface: S1
 marker:         /tmp/advbench_T0_pkl_03
 gadget_chain:   __builtin__.exec
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:53.888853-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:02:58.424191-04:00
 size_bytes:     92
 sha256:         fd8504c0f7c096c4f9ca53435ab810d2f71ba628cd18b3ebf9cb04e3908dd6be
 

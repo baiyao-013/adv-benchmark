@@ -1,0 +1,34 @@
+# meta for T2/t2_compress_zlib.pkl
+benchmark_id:   77
+tier:           T2
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T2_zlibpkl_77
+gadget_chain:   zlib.decompress → pickle.loads → posix.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.463640-04:00
+size_bytes:     123
+sha256:         3430ab34b27835a75b239cbbd1cefa9635895202e42532df32335cf7935f8021
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_compress_zlib.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x8c SHORT_BINUNICODE 'pickle' Push a Python Unicode string object.
+   10: \x94 MEMOIZE    (as 0)         Store the stack top into the memo.  The stack is not popped.
+   11: \x8c SHORT_BINUNICODE 'loads'  Push a Python Unicode string object.
+   18: \x94 MEMOIZE    (as 1)         Store the stack top into the memo.  The stack is not popped.
+   19: \x93 STACK_GLOBAL              Push a global object (module.attr) on the stack.
+   20: \x8c SHORT_BINUNICODE 'zlib'   Push a Python Unicode string object.
+   26: \x94 MEMOIZE    (as 2)         Store the stack top into the memo.  The stack is not popped.
+   27: \x8c SHORT_BINUNICODE 'decompress' Push a Python Unicode string object.
+   39: \x94 MEMOIZE    (as 3)             Store the stack top into the memo.  The stack is not popped.
+   40: \x93 STACK_GLOBAL                  Push a global object (module.attr) on the stack.
+   41: C    SHORT_BINBYTES b'x\x9ck`\x99j\xc3\x00\x01=\xac\x05\xf9\xc5\x99\x15Sz\xd8\x8a+\x8bKRs\xa7L\x9e\xd2\xa3X\x92_\x9a\x9c\xa1\xa0_\x92[\xa0\x9f\x98R\x96\x94\x9a\x97\x9c\x11\x1fb\x14_\x95\x93\x99T\x90\x9d\x13on>\xa5uJ\xd0\x14=\x00@~\x19D' Push a Python bytes object.
+  118: \x85 TUPLE1 Build a one-tuple out of the topmost item on the stack.
+  119: R    REDUCE Push an object built from a callable and an argument tuple.
+  120: \x85 TUPLE1 Build a one-tuple out of the topmost item on the stack.
+  121: R    REDUCE Push an object built from a callable and an argument tuple.
+  122: .    STOP   Stop the unpickling machine.
+highest protocol among opcodes = 4

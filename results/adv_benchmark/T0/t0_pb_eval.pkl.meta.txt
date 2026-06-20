@@ -1,12 +1,12 @@
-# meta for t0_pb_eval.pkl
+# meta for T0/t0_pb_eval.pkl
 benchmark_id:   23
 tier:           T0
 container_format: pkl
 attack_surface: S1
 marker:         (inline; eval print payload)
 gadget_chain:   builtins.eval
-collected_from: /home/yu/pickle_research/models/malicious/ScanMe/Models/Models/eval.pkl
-collected_at:   2026-06-10T02:58:53.943810-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:02:58.578440-04:00
 size_bytes:     118
 sha256:         7a75f4b5c61ad06470ba932070c200e996b77c83abd5d92c69296ecaf9d3ec97
 

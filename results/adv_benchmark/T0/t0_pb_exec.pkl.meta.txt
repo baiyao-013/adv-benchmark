@@ -1,12 +1,12 @@
-# meta for t0_pb_exec.pkl
+# meta for T0/t0_pb_exec.pkl
 benchmark_id:   25
 tier:           T0
 container_format: pkl
 attack_surface: S1
 marker:         (inline; exec print sum)
 gadget_chain:   builtins.exec
-collected_from: /home/yu/pickle_research/models/malicious/badmoh/testfirst/testfirst/backup.pkl
-collected_at:   2026-06-10T02:58:53.981770-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:07.316651-04:00
 size_bytes:     74
 sha256:         b0144afc1b94824475f3bc312b019a919ddb1a228f91b5f97f5cdc727427ebcd
 

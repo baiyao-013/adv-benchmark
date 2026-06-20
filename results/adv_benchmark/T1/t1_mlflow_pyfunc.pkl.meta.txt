@@ -1,0 +1,216 @@
+# meta for T1/t1_mlflow_pyfunc.pkl
+benchmark_id:   57
+tier:           T1
+container_format: pkl
+attack_surface: S1
+marker:         (inline; cloudpickle + MLflow PythonModel)
+gadget_chain:   cloudpickle._make_skeleton_class (MLflow PythonModel 单流)
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.403003-04:00
+size_bytes:     1296
+sha256:         b0751200e20c26c10884ac59bdc2d7bf1aaf6bd67b8aac530e9c6d49c7e5ff6c
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T1/t1_mlflow_pyfunc.pkl: XENIX 8086 relocatable or 80286 small model
+
+## pickletools (best-effort)
+    0: \x80 PROTO      5 Protocol version indicator.
+    2: \x95 FRAME      1285 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'cloudpickle.cloudpickle' Push a Python Unicode string object.
+   36: \x94 MEMOIZE    (as 0)                          Store the stack top into the memo.  The stack is not popped.
+   37: \x8c SHORT_BINUNICODE '_make_skeleton_class'    Push a Python Unicode string object.
+   59: \x94 MEMOIZE    (as 1)                          Store the stack top into the memo.  The stack is not popped.
+   60: \x93 STACK_GLOBAL                               Push a global object (module.attr) on the stack.
+   61: \x94 MEMOIZE    (as 2)                          Store the stack top into the memo.  The stack is not popped.
+   62: (    MARK                                       Push markobject onto the stack.
+   63: \x8c     SHORT_BINUNICODE 'builtins'            Push a Python Unicode string object.
+   73: \x94     MEMOIZE    (as 3)                      Store the stack top into the memo.  The stack is not popped.
+   74: \x8c     SHORT_BINUNICODE 'type'                Push a Python Unicode string object.
+   80: \x94     MEMOIZE    (as 4)                      Store the stack top into the memo.  The stack is not popped.
+   81: \x93     STACK_GLOBAL                           Push a global object (module.attr) on the stack.
+   82: \x94     MEMOIZE    (as 5)                      Store the stack top into the memo.  The stack is not popped.
+   83: \x8c     SHORT_BINUNICODE 'ProdSecTest'         Push a Python Unicode string object.
+   96: \x94     MEMOIZE    (as 6)                      Store the stack top into the memo.  The stack is not popped.
+   97: \x8c     SHORT_BINUNICODE 'mlflow.pyfunc.model' Push a Python Unicode string object.
+  118: \x94     MEMOIZE    (as 7)                      Store the stack top into the memo.  The stack is not popped.
+  119: \x8c     SHORT_BINUNICODE 'PythonModel'         Push a Python Unicode string object.
+  132: \x94     MEMOIZE    (as 8)                      Store the stack top into the memo.  The stack is not popped.
+  133: \x93     STACK_GLOBAL                           Push a global object (module.attr) on the stack.
+  134: \x94     MEMOIZE    (as 9)                      Store the stack top into the memo.  The stack is not popped.
+  135: \x85     TUPLE1                                 Build a one-tuple out of the topmost item on the stack.
+  136: \x94     MEMOIZE    (as 10)                     Store the stack top into the memo.  The stack is not popped.
+  137: }        EMPTY_DICT                             Push an empty dict.
+  138: \x94     MEMOIZE    (as 11)                     Store the stack top into the memo.  The stack is not popped.
+  139: \x8c     SHORT_BINUNICODE '8eb8071d3d3041c789ca5730afd21d69' Push a Python Unicode string object.
+  173: \x94     MEMOIZE    (as 12) Store the stack top into the memo.  The stack is not popped.
+  174: N        NONE               Push None on the stack.
+  175: t        TUPLE      (MARK at 62) Build a tuple out of the topmost stack slice, after markobject.
+  176: \x94 MEMOIZE    (as 13)          Store the stack top into the memo.  The stack is not popped.
+  177: R    REDUCE                      Push an object built from a callable and an argument tuple.
+  178: \x94 MEMOIZE    (as 14)          Store the stack top into the memo.  The stack is not popped.
+  179: \x8c SHORT_BINUNICODE 'cloudpickle.cloudpickle_fast' Push a Python Unicode string object.
+  209: \x94 MEMOIZE    (as 15) Store the stack top into the memo.  The stack is not popped.
+  210: \x8c SHORT_BINUNICODE '_class_setstate' Push a Python Unicode string object.
+  227: \x94 MEMOIZE    (as 16)                 Store the stack top into the memo.  The stack is not popped.
+  228: \x93 STACK_GLOBAL                       Push a global object (module.attr) on the stack.
+  229: \x94 MEMOIZE    (as 17)                 Store the stack top into the memo.  The stack is not popped.
+  230: h    BINGET     14                      Read an object from the memo and push it on the stack.
+  232: }    EMPTY_DICT                         Push an empty dict.
+  233: \x94 MEMOIZE    (as 18)                 Store the stack top into the memo.  The stack is not popped.
+  234: (    MARK                               Push markobject onto the stack.
+  235: \x8c     SHORT_BINUNICODE '__module__'  Push a Python Unicode string object.
+  247: \x94     MEMOIZE    (as 19)             Store the stack top into the memo.  The stack is not popped.
+  248: \x8c     SHORT_BINUNICODE '__main__'    Push a Python Unicode string object.
+  258: \x94     MEMOIZE    (as 20)             Store the stack top into the memo.  The stack is not popped.
+  259: \x8c     SHORT_BINUNICODE 'load_context' Push a Python Unicode string object.
+  273: \x94     MEMOIZE    (as 21)              Store the stack top into the memo.  The stack is not popped.
+  274: h        BINGET     0                    Read an object from the memo and push it on the stack.
+  276: \x8c     SHORT_BINUNICODE '_builtin_type' Push a Python Unicode string object.
+  291: \x94     MEMOIZE    (as 22)               Store the stack top into the memo.  The stack is not popped.
+  292: \x93     STACK_GLOBAL                     Push a global object (module.attr) on the stack.
+  293: \x94     MEMOIZE    (as 23)               Store the stack top into the memo.  The stack is not popped.
+  294: \x8c     SHORT_BINUNICODE 'LambdaType'    Push a Python Unicode string object.
+  306: \x94     MEMOIZE    (as 24)               Store the stack top into the memo.  The stack is not popped.
+  307: \x85     TUPLE1                           Build a one-tuple out of the topmost item on the stack.
+  308: \x94     MEMOIZE    (as 25)               Store the stack top into the memo.  The stack is not popped.
+  309: R        REDUCE                           Push an object built from a callable and an argument tuple.
+  310: \x94     MEMOIZE    (as 26)               Store the stack top into the memo.  The stack is not popped.
+  311: (        MARK                             Push markobject onto the stack.
+  312: h            BINGET     23                Read an object from the memo and push it on the stack.
+  314: \x8c         SHORT_BINUNICODE 'CodeType'  Push a Python Unicode string object.
+  324: \x94         MEMOIZE    (as 27)           Store the stack top into the memo.  The stack is not popped.
+  325: \x85         TUPLE1                       Build a one-tuple out of the topmost item on the stack.
+  326: \x94         MEMOIZE    (as 28)           Store the stack top into the memo.  The stack is not popped.
+  327: R            REDUCE                       Push an object built from a callable and an argument tuple.
+  328: \x94         MEMOIZE    (as 29)           Store the stack top into the memo.  The stack is not popped.
+  329: (            MARK                         Push markobject onto the stack.
+  330: K                BININT1    2             Push a one-byte unsigned integer.
+  332: K                BININT1    0             Push a one-byte unsigned integer.
+  334: K                BININT1    0             Push a one-byte unsigned integer.
+  336: K                BININT1    4             Push a one-byte unsigned integer.
+  338: K                BININT1    3             Push a one-byte unsigned integer.
+  340: K                BININT1    67            Push a one-byte unsigned integer.
+  342: C                SHORT_BINBYTES b'd\x01}\x02d\x02|\x02\x9b\x00d\x03\x9d\x03}\x03t\x00t\x01|\x03\x83\x01\x83\x01\x01\x00d\x00S\x00' Push a Python bytes object.
+  376: \x94             MEMOIZE    (as 30) Store the stack top into the memo.  The stack is not popped.
+  377: (                MARK               Push markobject onto the stack.
+  378: N                    NONE           Push None on the stack.
+  379: \x8c                 SHORT_BINUNICODE 'https://th.bing.com/th?id=OIP._SlAfvVvlUxYhad4eED5SwAAAA&w=212&h=159&c=8&rs=1&qlt=90&o=6&dpr=2.5&pid=3.1&rm=2' Push a Python Unicode string object.
+  490: \x94                 MEMOIZE    (as 31) Store the stack top into the memo.  The stack is not popped.
+  491: \x8c                 SHORT_BINUNICODE "<img src='" Push a Python Unicode string object.
+  503: \x94                 MEMOIZE    (as 32)            Store the stack top into the memo.  The stack is not popped.
+  504: \x8c                 SHORT_BINUNICODE "' alt='Your Image'>" Push a Python Unicode string object.
+  525: \x94                 MEMOIZE    (as 33) Store the stack top into the memo.  The stack is not popped.
+  526: t                    TUPLE      (MARK at 377) Build a tuple out of the topmost stack slice, after markobject.
+  527: \x94             MEMOIZE    (as 34)           Store the stack top into the memo.  The stack is not popped.
+  528: \x8c             SHORT_BINUNICODE 'display'   Push a Python Unicode string object.
+  537: \x94             MEMOIZE    (as 35)           Store the stack top into the memo.  The stack is not popped.
+  538: \x8c             SHORT_BINUNICODE 'HTML'      Push a Python Unicode string object.
+  544: \x94             MEMOIZE    (as 36)           Store the stack top into the memo.  The stack is not popped.
+  545: \x86             TUPLE2                       Build a two-tuple out of the top two items on the stack.
+  546: \x94             MEMOIZE    (as 37)           Store the stack top into the memo.  The stack is not popped.
+  547: (                MARK                         Push markobject onto the stack.
+  548: \x8c                 SHORT_BINUNICODE 'self'  Push a Python Unicode string object.
+  554: \x94                 MEMOIZE    (as 38)       Store the stack top into the memo.  The stack is not popped.
+  555: \x8c                 SHORT_BINUNICODE 'context' Push a Python Unicode string object.
+  564: \x94                 MEMOIZE    (as 39)         Store the stack top into the memo.  The stack is not popped.
+  565: \x8c                 SHORT_BINUNICODE 'image_url' Push a Python Unicode string object.
+  576: \x94                 MEMOIZE    (as 40)           Store the stack top into the memo.  The stack is not popped.
+  577: \x8c                 SHORT_BINUNICODE 'html_code' Push a Python Unicode string object.
+  588: \x94                 MEMOIZE    (as 41)           Store the stack top into the memo.  The stack is not popped.
+  589: t                    TUPLE      (MARK at 547)     Build a tuple out of the topmost stack slice, after markobject.
+  590: \x94             MEMOIZE    (as 42)               Store the stack top into the memo.  The stack is not popped.
+  591: \x8c             SHORT_BINUNICODE '/root/.ipykernel/3367/command-1366866172522690-2279085810' Push a Python Unicode string object.
+  650: \x94             MEMOIZE    (as 43) Store the stack top into the memo.  The stack is not popped.
+  651: h                BINGET     21      Read an object from the memo and push it on the stack.
+  653: K                BININT1    20      Push a one-byte unsigned integer.
+  655: C                SHORT_BINBYTES b'\x04\x01\x0c\x01\x10\x01' Push a Python bytes object.
+  663: \x94             MEMOIZE    (as 44) Store the stack top into the memo.  The stack is not popped.
+  664: )                EMPTY_TUPLE        Push an empty tuple.
+  665: )                EMPTY_TUPLE        Push an empty tuple.
+  666: t                TUPLE      (MARK at 329) Build a tuple out of the topmost stack slice, after markobject.
+  667: \x94         MEMOIZE    (as 45)           Store the stack top into the memo.  The stack is not popped.
+  668: R            REDUCE                       Push an object built from a callable and an argument tuple.
+  669: \x94         MEMOIZE    (as 46)           Store the stack top into the memo.  The stack is not popped.
+  670: }            EMPTY_DICT                   Push an empty dict.
+  671: \x94         MEMOIZE    (as 47)           Store the stack top into the memo.  The stack is not popped.
+  672: \x8c         SHORT_BINUNICODE '__name__'  Push a Python Unicode string object.
+  682: \x94         MEMOIZE    (as 48)           Store the stack top into the memo.  The stack is not popped.
+  683: h            BINGET     20                Read an object from the memo and push it on the stack.
+  685: s            SETITEM                      Add a key+value pair to an existing dict.
+  686: N            NONE                         Push None on the stack.
+  687: N            NONE                         Push None on the stack.
+  688: N            NONE                         Push None on the stack.
+  689: t            TUPLE      (MARK at 311)     Build a tuple out of the topmost stack slice, after markobject.
+  690: \x94     MEMOIZE    (as 49)               Store the stack top into the memo.  The stack is not popped.
+  691: R        REDUCE                           Push an object built from a callable and an argument tuple.
+  692: \x94     MEMOIZE    (as 50)               Store the stack top into the memo.  The stack is not popped.
+  693: h        BINGET     15                    Read an object from the memo and push it on the stack.
+  695: \x8c     SHORT_BINUNICODE '_function_setstate' Push a Python Unicode string object.
+  715: \x94     MEMOIZE    (as 51)                    Store the stack top into the memo.  The stack is not popped.
+  716: \x93     STACK_GLOBAL                          Push a global object (module.attr) on the stack.
+  717: \x94     MEMOIZE    (as 52)                    Store the stack top into the memo.  The stack is not popped.
+  718: h        BINGET     50                         Read an object from the memo and push it on the stack.
+  720: }        EMPTY_DICT                            Push an empty dict.
+  721: \x94     MEMOIZE    (as 53)                    Store the stack top into the memo.  The stack is not popped.
+  722: }        EMPTY_DICT                            Push an empty dict.
+  723: \x94     MEMOIZE    (as 54)                    Store the stack top into the memo.  The stack is not popped.
+  724: (        MARK                                  Push markobject onto the stack.
+  725: h            BINGET     48                     Read an object from the memo and push it on the stack.
+  727: h            BINGET     21                     Read an object from the memo and push it on the stack.
+  729: \x8c         SHORT_BINUNICODE '__qualname__'   Push a Python Unicode string object.
+  743: \x94         MEMOIZE    (as 55)                Store the stack top into the memo.  The stack is not popped.
+  744: \x8c         SHORT_BINUNICODE 'ProdSecTest.load_context' Push a Python Unicode string object.
+  770: \x94         MEMOIZE    (as 56) Store the stack top into the memo.  The stack is not popped.
+  771: \x8c         SHORT_BINUNICODE '__annotations__' Push a Python Unicode string object.
+  788: \x94         MEMOIZE    (as 57)                 Store the stack top into the memo.  The stack is not popped.
+  789: }            EMPTY_DICT                         Push an empty dict.
+  790: \x94         MEMOIZE    (as 58)                 Store the stack top into the memo.  The stack is not popped.
+  791: \x8c         SHORT_BINUNICODE '__kwdefaults__'  Push a Python Unicode string object.
+  807: \x94         MEMOIZE    (as 59)                 Store the stack top into the memo.  The stack is not popped.
+  808: N            NONE                               Push None on the stack.
+  809: \x8c         SHORT_BINUNICODE '__defaults__'    Push a Python Unicode string object.
+  823: \x94         MEMOIZE    (as 60)                 Store the stack top into the memo.  The stack is not popped.
+  824: N            NONE                               Push None on the stack.
+  825: h            BINGET     19                      Read an object from the memo and push it on the stack.
+  827: h            BINGET     20                      Read an object from the memo and push it on the stack.
+  829: \x8c         SHORT_BINUNICODE '__doc__'         Push a Python Unicode string object.
+  838: \x94         MEMOIZE    (as 61)                 Store the stack top into the memo.  The stack is not popped.
+  839: N            NONE                               Push None on the stack.
+  840: \x8c         SHORT_BINUNICODE '__closure__'     Push a Python Unicode string object.
+  853: \x94         MEMOIZE    (as 62)                 Store the stack top into the memo.  The stack is not popped.
+  854: N            NONE                               Push None on the stack.
+  855: \x8c         SHORT_BINUNICODE '_cloudpickle_submodules' Push a Python Unicode string object.
+  880: \x94         MEMOIZE    (as 63) Store the stack top into the memo.  The stack is not popped.
+  881: ]            EMPTY_LIST         Push an empty list.
+  882: \x94         MEMOIZE    (as 64) Store the stack top into the memo.  The stack is not popped.
+  883: \x8c         SHORT_BINUNICODE '__globals__' Push a Python Unicode string object.
+  896: \x94         MEMOIZE    (as 65)             Store the stack top into the memo.  The stack is not popped.
+  897: }            EMPTY_DICT                     Push an empty dict.
+  898: \x94         MEMOIZE    (as 66)             Store the stack top into the memo.  The stack is not popped.
+  899: (            MARK                           Push markobject onto the stack.
+  900: h                BINGET     35              Read an object from the memo and push it on the stack.
+  902: \x8c             SHORT_BINUNICODE 'IPython.core.display_functions' Push a Python Unicode string object.
+  934: \x94             MEMOIZE    (as 67) Store the stack top into the memo.  The stack is not popped.
+  935: h                BINGET     35      Read an object from the memo and push it on the stack.
+  937: \x93             STACK_GLOBAL       Push a global object (module.attr) on the stack.
+  938: \x94             MEMOIZE    (as 68) Store the stack top into the memo.  The stack is not popped.
+  939: h                BINGET     36      Read an object from the memo and push it on the stack.
+  941: \x8c             SHORT_BINUNICODE 'IPython.core.display' Push a Python Unicode string object.
+  963: \x94             MEMOIZE    (as 69) Store the stack top into the memo.  The stack is not popped.
+  964: h                BINGET     36      Read an object from the memo and push it on the stack.
+  966: \x93             STACK_GLOBAL       Push a global object (module.attr) on the stack.
+  967: \x94             MEMOIZE    (as 70) Store the stack top into the memo.  The stack is not popped.
+  968: u                SETITEMS   (MARK at 899) Add an arbitrary number of key+value pairs to an existing dict.
+  969: u            SETITEMS   (MARK at 724)     Add an arbitrary number of key+value pairs to an existing dict.
+  970: \x86     TUPLE2                           Build a two-tuple out of the top two items on the stack.
+  971: \x94     MEMOIZE    (as 71)               Store the stack top into the memo.  The stack is not popped.
+  972: \x86     TUPLE2                           Build a two-tuple out of the top two items on the stack.
+  973: R        REDUCE                           Push an object built from a callable and an argument tuple.
+  974: 0        POP                              Discard the top stack item, shrinking the stack by one item.
+  975: \x8c     SHORT_BINUNICODE 'predict'       Push a Python Unicode string object.
+  984: \x94     MEMOIZE    (as 72)               Store the stack top into the memo.  The stack is not popped.
+  985: h        BINGET     26                    Read an object from the memo and push it on the stack.
+  987: (        MARK                             Push markobject onto the stack.
+  988: h            BINGET     29                Read an object from the memo and push it on the stack.
+  990: (            MARK                         Push markobject onto the stack.
+  991: K                BININT1    3             Push a one-byte unsigned integer.

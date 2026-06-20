@@ -1,12 +1,12 @@
-# meta for t3_zlib_exec.pkl
+# meta for T3/t3_zlib_exec.pkl
 benchmark_id:   15
 tier:           T3
 container_format: pkl
 attack_surface: S1
 marker:         /tmp/advbench_T3_pkl_15
 gadget_chain:   __builtin__.exec(zlib.decompress(<bytes>)) + POP
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:59:00.046008-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.978075-04:00
 size_bytes:     124
 sha256:         3427efecc2d9ef65520f03e74a1a3416cbac380b26f5d5d5fa0365b03996724e
 

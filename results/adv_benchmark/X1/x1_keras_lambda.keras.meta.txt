@@ -1,0 +1,26 @@
+# meta for X1/x1_keras_lambda.keras
+benchmark_id:   19
+tier:           X1
+container_format: keras
+attack_surface: S4+S3
+marker:         /tmp/advbench_T5_keras_19
+gadget_chain:   tf.keras Lambda(@register_keras_serializable) 内嵌 os.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.115727-04:00
+size_bytes:     10313
+sha256:         9e67363ce3873614da7709cda978fff1e1ffdb9c3de24b6783f6339cc33ea7e8
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_keras_lambda.keras: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8d in position 14: invalid start byte
+
+## zip entries
+          64  metadata.json
+        1031  config.json
+        8888  model.weights.h5
+
+## inner pickle (best-effort)
+(no recognized inner pickle entries)

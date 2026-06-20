@@ -1,0 +1,36 @@
+# meta for T0/t0_pb_torch_serialization_system.pkl
+benchmark_id:   65
+tier:           T0
+container_format: pkl
+attack_surface: S1
+marker:         (inline; torch.serialization.os.system)
+gadget_chain:   torch.serialization.os.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.273554-04:00
+size_bytes:     880
+sha256:         d8cadf367d417d6fcf5d8e896dd2563814e98dc05de8444de0a11944d8a7b4bb
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_pb_torch_serialization_system.pkl: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+    0: P    PERSID     'K\x03\x04\x00\x00\x08\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x14\x00\x0e\x00call_system/data.pklFB' Push an object identified by a persistent ID.
+
+[pickletools error] ValueError: at position 53, opcode b'\x00' unknown
+
+## zip entries
+          53  call_system/data.pkl
+           2  call_system/version
+           6  call_system/byteorder
+          40  call_system/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: call_system/data.pkl
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: c    GLOBAL     'torch serialization.os.system' Push a global object (module.attr) on the stack.
+   33: (    MARK                                       Push markobject onto the stack.
+   34: U        SHORT_BINSTRING 'touch test.txt'       Push a Python string object.
+   50: t        TUPLE      (MARK at 33)                Build a tuple out of the topmost stack slice, after markobject.
+   51: R    REDUCE                                     Push an object built from a callable and an argument tuple.
+   52: .    STOP                                       Stop the unpickling machine.
+highest protocol among opcodes = 2

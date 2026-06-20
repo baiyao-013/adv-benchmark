@@ -1,0 +1,26 @@
+# meta for X1/x1_keras_custom_objects.keras
+benchmark_id:   97
+tier:           X1
+container_format: keras
+attack_surface: S4
+marker:         /tmp/advbench_X1_keras_12
+gadget_chain:   EvilObjectsLayer.__init__ + get_custom_objects
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.098679-04:00
+size_bytes:     10185
+sha256:         d3632a766a9ff9cb86445088c23866e20c150bb5aa66af35ca0f3752f04dbbee
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_keras_custom_objects.keras: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xcf in position 13: invalid continuation byte
+
+## zip entries
+          64  metadata.json
+         903  config.json
+        8888  model.weights.h5
+
+## inner pickle (best-effort)
+(no recognized inner pickle entries)

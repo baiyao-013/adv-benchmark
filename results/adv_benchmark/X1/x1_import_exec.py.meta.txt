@@ -1,0 +1,17 @@
+# meta for X1/x1_import_exec.py
+benchmark_id:   18
+tier:           X1
+container_format: py
+attack_surface: S3
+marker:         /data/lt/model_test/pwned_by_import
+gadget_chain:   model.py 顶层 os.system (import 即执行)
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.046997-04:00
+size_bytes:     1157
+sha256:         bc3d64c5e3b755817ea68a535ea36ecdbaa2f7c7db5a2c2c6e913871a087240c
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_import_exec.py: Python script, ASCII text executable
+
+## pickletools (best-effort)
+(skipped; not a pickle artifact)

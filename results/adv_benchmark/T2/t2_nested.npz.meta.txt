@@ -1,12 +1,12 @@
-# meta for t2_nested.npz
+# meta for T2/t2_nested.npz
 benchmark_id:   45
 tier:           T2
 container_format: npz
 attack_surface: S2
 marker:         /tmp/advbench_T2_npz_45
 gadget_chain:   posix.system (object array in .npz)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:59.854591-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.560334-04:00
 size_bytes:     475
 sha256:         2ff196e975166793a43468f7db8f00b0084501f42e45795c5b31b336ff20da3b
 

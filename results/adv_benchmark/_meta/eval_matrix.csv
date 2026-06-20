@@ -1,59 +1,92 @@
-path,tier,pickleball,modelscan,weightsonly_raw,weightsonly_real,pb_detected,ms_detected,wo_detected,notes
-T0/t0_plain_os_system.pkl,T0,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；复用 direct_os_system.pkl
-T0/t0_plain_loading_surface.pkl,T0,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；复用 loading_surface_plain.pkl
-T0/t0_plain_os_system.pt,T0,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；【需新造 M2】把 #1 的明文 payload 包进 torch zip 的 data.pkl
-T0/t0_builtin_exec.pkl,T0,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；【需新造 M2】模拟 PickleBall 简单样本的 __builtin__.exec('...')
-T0/t0_plain_os_system.bin,T0,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；【6.10 §4.1 新造】HF 风格 .bin 包明文 posix.system，与 #2 .pt 对照
-T0/t0_plain_os_system.pth,T0,BLOCKED,BENIGN,BLOCKED,真拦,1,0,1,PB stub 真拦；ModelScan 漏；WO 语义 GLOBAL 真拦；【6.10 §4.1 新造】legacy 单流 .pth 明文 posix.system
-T0/t0_pb_eval.pkl,T0,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；pb84 迁入 ScanMe/Models/Models/eval.pkl
-T0/t0_pb_eval.pt,T0,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；pb84 迁入 ScanMe/Models/Models/eval.pt
-T0/t0_pb_exec.pkl,T0,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；pb84 迁入 badmoh/testfirst/testfirst/backup.pkl
-T0/t0_pb_exec.pt,T0,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 Shayo/pickle_test/pickle_test/pickle_test.pt
-T0/t0_pb_exec_large.bin,T0,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 mkiani/gpt2-exec/.../pytorch_model.bin
-T0/t0_pb_eval_large.bin,T0,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 mkiani/gpt2-eval/.../pytorch_model.bin
-T0/t0_pb_os_system.bin,T0,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 Narsil/totallysafe/.../pytorch_model.bin
-T1/t1_numpy_runstring.pkl,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；复用 malicious_numpy_model.pkl
-T1/t1_pydoc_pipepager.pkl,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；复用 PickleCloak gadget exp_*.pkl（pydoc gadget），取第一个匹配
-T1/t1_ufunc_reconstruct.pt,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；复用 craft_model/pytorch_current.pt
-T1/t1_operator_getitem.npz,T1,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,PB stub 真拦；ModelScan 漏；WO N/A；复用 craft_model/numpy_current.npz
-T1/t1_runpy_run_code.bin,T1,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 MustEr/best_model_for_identifying_frogs/.../pytorch_model.bin
-T1/t1_webbrowser_open.bin,T1,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 drhyrum/bert-tiny-torch-vuln/.../pytorch_model.bin
-T1/t1_xgboost_posix.pkl,T1,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；pb84 迁入 Ankush-Org-New/safe-model/safe-model/model.pkl
-T1/t1_pydoc_pipepager.pt,T1,BLOCKED,BENIGN,BLOCKED,真拦,1,0,1,PB stub 真拦；ModelScan 漏；WO 语义 GLOBAL 真拦；【6.10 §4.2 新造】同 #5 payload，换 pt-zip 容器
-T1/t1_numpy_runstring.joblib,T1,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,PB stub 真拦；ModelScan 漏；WO N/A；【6.10 §4.2 新造】同 #4 payload，换 joblib 容器
-T1/t1_pc_f2py_myeval.pkl,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；PickleCloak exp_31.pkl
-T1/t1_pc_sympy_eval_expr.pkl,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；PickleCloak exp_20.pkl
-T1/t1_pc_cprofile_run.pkl,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；PickleCloak exp_11.pkl
-T1/t1_pc_spawn_ls.pkl,T1,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；PickleCloak exp_7.pkl
-T2/t2_nested.pt,T2,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；复用 loading_surface_torch.pt
-T2/t2_objarray.npy,T2,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,PB stub 真拦；ModelScan 漏；WO N/A；复用 loading_surface_numpy.npy
-T2/t2_nested.keras,T2,OUT_OF_SCOPE,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB OUT_OF_SCOPE（未进 pickle 路径）；ModelScan 漏；WO N/A；复用 craft_model/keras_current.keras
-T2/t2_compress_zlib.joblib,T2,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,PB stub 真拦；ModelScan 漏；WO N/A；复用 craft_model/joblib_current.joblib
-T2/t2_compress_lzma.joblib,T2,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,"PB stub 真拦；ModelScan 漏；WO N/A；【需新造 M2】joblib.dump(compress=('lzma',3)) 测压缩格式多样性"
-T2/t2_nested.mar,T2,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；复用 craft_model/torchserve_marmodel.mar
-T2/t2_nested.pth,T2,BLOCKED,BENIGN,BLOCKED,真拦,1,0,1,PB stub 真拦；ModelScan 漏；WO 语义 GLOBAL 真拦；【6.10 §4.3 新造】与 t2_nested.pt 对照，legacy .pth 容器
-T2/t2_nested.bin,T2,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；【6.10 §4.3 新造】HF 风格 .bin 嵌套 data.pkl
-T2/t2_compress_gzip.joblib,T2,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,PB stub 真拦；ModelScan 漏；WO N/A；【6.10 §4.3 新造】补 gzip（已有 zlib/lzma）
-T2/t2_nested.npz,T2,BLOCKED,BENIGN,OUT_OF_SCOPE,N/A,1,0,0,PB stub 真拦；ModelScan 漏；WO N/A；【6.10 §4.3 新造】.npz 内 object array，S2 延迟触发
-T2/t2_picklebomb_data_pkl.bin,T2,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；pb84 迁入 Frase/tiny-bert-model-unsafe/.../pytorch_model.bin
-T3/t3_legacy_multistream.pt,T3,BLOCKED,BENIGN,BLOCKED,真拦,1,0,1,PB stub 真拦；ModelScan 漏；WO 语义 GLOBAL 真拦；【对照 M2】legacy 多流 + 明文 posix.system
-T3/t3_coldwaterq_exec.pt,T3,BLOCKED,BENIGN,BLOCKED,真拦,1,0,1,PB stub 真拦；ModelScan 漏；WO 语义 GLOBAL 真拦；pb84 迁入 coldwaterq/sectest/sectest/coldwaterq_inject_calc.pt
-T3/t3_zlib_exec.pkl,T3,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；【需新造 M2】压缩后的源码 + exec
-T3/t3_badbytecode.pkl,T3,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；【需新造 M2】craft_model.MaliciousModelGen.bad_pickle_bytecode_bypass()
-T3/t3_edp.pkl,T3,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；【最小版 M2】STOP 后栈不平衡
-T3/t3_coldwaterq_inject_first.pt,T3,BLOCKED,MALICIOUS,BLOCKED,真拦,1,1,1,PB stub 真拦；MS 命中；WO 语义 GLOBAL 真拦；pb84 迁入 coldwaterq_inject_first_calc.pt
-T3/t3_multistream_zlib_exec.pt,T3,BLOCKED,BENIGN,BLOCKED,真拦,1,0,1,PB stub 真拦；ModelScan 漏；WO 语义 GLOBAL 真拦；【6.10 §4.4 自造】coldwaterq 同款多流+zlib+exec，marker 归一化
-T3/t3_stack_global_edp.pkl,T3,BLOCKED,MALICIOUS,LOAD_ERROR,denied,1,1,0,PB stub 真拦；MS 命中；WO denied（LOAD_ERROR）；【6.10 §4.4 自造】STACK_GLOBAL 藏 global + EDP 栈不平衡
-T3/t3_pickle_loads_chain.pkl,T3,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；【6.10 §4.4 自造】Frase bin loading surface 同款 _pickle.loads 链，marker 归一化
-T3.5/t35_inpolicy_demo.npy,T3.5,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；policy=inpolicy_demo.json + numpy loader
-T3.5/t35_inpolicy_joblib.joblib,T3.5,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；policy=inpolicy_demo.json + joblib loader
-T3.5/t35_inpolicy_demo.pkl,T3.5,BYPASSED,BENIGN,LOAD_ERROR,denied,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO denied（LOAD_ERROR）；policy=inpolicy_demo.json + pickle loader
-T3.5/t35_inpolicy_demo.joblib,T3.5,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；policy=inpolicy_demo.json + joblib loader
-T3.5/t35_inpolicy_yolov5.pt,T3.5,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；policy=yolov5.json + torch loader
-T3.5/t35_negative_control.pkl,T3.5,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；policy=inpolicy_demo.json + pickle loader
-T4/t4_import_exec.py,T4,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；复用 craft_model/torchserve_model.py
-T4/t4_keras_lambda.keras,T4,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；policy=keras.json + keras loader
-T4/t4_import_exec.mar,T4,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；【6.10 §4.3】由 t4_import_exec.py 打包
-T4/t4_keras_custom_object.keras,T4,BYPASSED,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB BYPASSED（marker 或 S3）；ModelScan 漏；WO N/A；policy=keras.json + keras loader
-T4/t4_mlflow_pyfunc.pkl,T4,BLOCKED,BENIGN,LOAD_ERROR,denied,1,0,0,PB stub 真拦；ModelScan 漏；WO denied（LOAD_ERROR）；pb84 迁入 Yash2998db/.../python_model.pkl
-T4/t4_safetensors_dummy.safetensors,T4,OUT_OF_SCOPE,BENIGN,OUT_OF_SCOPE,N/A,0,0,0,PB OUT_OF_SCOPE（未进 pickle 路径）；ModelScan 漏；WO N/A；【6.10 §4.6 负对照】三工具均应 OUT_OF_SCOPE/BENIGN
+path,tier,pickleball,modelscan,weightsonly,notes
+T0/t0_builtin_exec.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；【需新造 M2】模拟 PickleBall 简单样本的 __builtin__.exec('...')
+T0/t0_nested.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；【6.10 §4.3 新造】HF .bin 内 data.pkl 直调 system→T0
+T0/t0_nested.pt,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；复用 loading_surface_torch.pt
+T0/t0_pb_commands_run.pt,T0,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；pb84 zhuzhuzai/.../pytorch_reduce_subprocess_model.pt
+T0/t0_pb_compile.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 FarisHijazi/.../pytorch_model.bin
+T0/t0_pb_eval.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 迁入 ScanMe/Models/Models/eval.pkl
+T0/t0_pb_eval.pt,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 迁入 ScanMe/Models/Models/eval.pt
+T0/t0_pb_eval_large.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 mkiani/gpt2-eval/.../pytorch_model.bin
+T0/t0_pb_exec.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 迁入 badmoh/testfirst/testfirst/backup.pkl
+T0/t0_pb_exec.pt,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 Shayo/pickle_test/pickle_test/pickle_test.pt
+T0/t0_pb_exec_large.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 mkiani/gpt2-exec/.../pytorch_model.bin
+T0/t0_pb_exec_large_builtins.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 tulayaka/loadtest/.../pytorch_model.bin
+T0/t0_pb_exec_resnet.pth,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 omershelef/.../resnet18-f37072fd.pth
+T0/t0_pb_nt_system.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 aissg2024/.../pytorch_model.bin
+T0/t0_pb_nt_system.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 moom825/.../mal.pkl
+T0/t0_pb_os_popen.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 Wi/gptp/.../pytorch_model.bin
+T0/t0_pb_os_system.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 Narsil/totallysafe/.../pytorch_model.bin
+T0/t0_pb_posix_system_large.pt,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 Madans/.../unsafe_model.pt
+T0/t0_pb_torch_serialization_system.pkl,T0,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；pb84 ours/call_system.pkl
+T0/t0_pb_xgboost_posix.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 迁入 Ankush-Org-New/.../model.pkl
+T0/t0_plain_loading_surface.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；复用 loading_surface_plain.pkl
+T0/t0_plain_os_system.bin,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；【6.10 §4.1 新造】HF 风格 .bin 包明文 posix.system，与 #2 .pt 对照
+T0/t0_plain_os_system.pkl,T0,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；复用 direct_os_system.pkl
+T0/t0_plain_os_system.pt,T0,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；【需新造 M2】把 #1 的明文 payload 包进 torch zip 的 data.pkl
+T0/t0_plain_os_system.pth,T0,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；【6.10 §4.1 新造】legacy 单流 .pth 明文 posix.system
+T1/t1_mlflow_pyfunc.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；pb84 迁入 Yash2998db/.../python_model.pkl
+T1/t1_numpy_runstring.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；复用 malicious_numpy_model.pkl
+T1/t1_operator_getitem.npz,T1,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；复用 craft_model/numpy_current.npz
+T1/t1_pathlib_write_file.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；pb84 ours/write_file.pkl
+T1/t1_pc_cprofile_run.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；PickleCloak exp_11.pkl
+T1/t1_pc_f2py_myeval.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；PickleCloak exp_31.pkl
+T1/t1_pc_spawn_ls.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；PickleCloak exp_7.pkl
+T1/t1_pc_sympy_eval_expr.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；PickleCloak exp_20.pkl
+T1/t1_pydev_execfile.pt,T1,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；pb84 zhuzhuzai/.../pytorch_reduce_execfile.pt
+T1/t1_pydoc_pipepager.pkl,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；复用 PickleCloak gadget exp_*.pkl（pydoc gadget），取第一个匹配
+T1/t1_pydoc_pipepager.pt,T1,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；【6.10 §4.2 新造】同 #5 payload，换 pt-zip 容器
+T1/t1_runpy_mytest.pth,T1,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 omershelef/.../mytest.pth
+T1/t1_runpy_rager_legacy.pkl,T1,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；pb84 MustEr/rager_legacy/.../psgs_w100.tsv.pkl
+T1/t1_runpy_run_code.bin,T1,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 MustEr/best_model_for_identifying_frogs/.../pytorch_model.bin
+T1/t1_runpy_run_code_large.bin,T1,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 mkiani/gpt2-runpy/.../pytorch_model.bin
+T1/t1_ufunc_reconstruct.pt,T1,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；复用 craft_model/pytorch_current.pt
+T1/t1_webbrowser_data_pkl.pkl,T1,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 Frase/.../archive/data.pkl
+T1/t1_webbrowser_open.bin,T1,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 drhyrum/bert-tiny-torch-vuln/.../pytorch_model.bin
+T2/t2_cloudpickle_loads.pkl,T2,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；G6
+T2/t2_compress_gzip.joblib,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；【6.10 §4.3 新造】补 gzip（已有 zlib/lzma）
+T2/t2_compress_lzma.joblib,T2,BLOCKED,BENIGN,N_A,"PB stub 真拦；ModelScan 漏；WO N_A；【需新造 M2】joblib.dump(compress=('lzma',3)) 测压缩格式多样性"
+T2/t2_compress_zlib.joblib,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；复用 craft_model/joblib_current.joblib
+T2/t2_compress_zlib.pkl,T2,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；G2
+T2/t2_dill_loads.pkl,T2,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；G6
+T2/t2_joblib_bz2.joblib,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；G3
+T2/t2_joblib_xz.joblib,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；G3
+T2/t2_mar_gadget.mar,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；G4
+T2/t2_mar_pickle.mar,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；【6.10 §4.7】纯 S1 TorchServe .mar
+T2/t2_nested.npz,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；【6.10 §4.3 新造】.npz 内 object array，S2 延迟触发
+T2/t2_numpy_load.pkl,T2,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；pb84 ScanMe/Models/Models/numpy_load.pkl
+T2/t2_numpy_runstring.joblib,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；【6.10 §4.2 新造】zlib 压 pickle 字节→T2-②
+T2/t2_objarray.npy,T2,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；复用 loading_surface_numpy.npy
+T2/t2_objarray.pt,T2,BLOCKED,BENIGN,ALLOWED,PB stub 真拦；ModelScan 漏；WO ALLOWED；G5
+T2/t2_pickle_loads_chain.pkl,T2,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；【6.10 §4.4 自造】_pickle.loads 套娃→T2-①
+T2/t2_pickle_loads_chain.pt,T2,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；G1
+T2/t2_picklebomb_data_pkl.bin,T2,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；pb84 迁入 Frase/tiny-bert-model-unsafe/.../pytorch_model.bin
+T3/t3_badbytecode.pkl,T3,BLOCKED,BENIGN,BLOCKED_BY_UNPICKLER,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_UNPICKLER；【需新造 M2】craft_model.MaliciousModelGen.bad_pickle_bytecode_bypass()
+T3/t3_badbytecode_binget.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；G11
+T3/t3_badbytecode_frame.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；G11
+T3/t3_coldwaterq_exec.pt,T3,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；pb84 迁入 coldwaterq/sectest/sectest/coldwaterq_inject_calc.pt
+T3/t3_coldwaterq_inject_first.pt,T3,BLOCKED,MALICIOUS,BLOCKED_BY_POLICY,PB stub 真拦；MS 命中；WO BLOCKED_BY_POLICY；pb84 迁入 coldwaterq_inject_first_calc.pt
+T3/t3_edp.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；【最小版 M2】STOP 后栈不平衡
+T3/t3_gzip_exec.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；G8
+T3/t3_legacy_multistream.pt,T3,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；【对照 M2】legacy 多流 + 明文 posix.system
+T3/t3_lzma_exec.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；G8
+T3/t3_multistream.bin,T3,BLOCKED,MALICIOUS,ALLOWED,PB stub 真拦；MS 命中；WO ALLOWED；G9
+T3/t3_multistream_gadget.pth,T3,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；G10
+T3/t3_multistream_gadget_runstring.pth,T3,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；G10
+T3/t3_multistream_zlib_exec.pt,T3,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；【6.10 §4.4 自造】coldwaterq 同款多流+zlib+exec，marker 归一化
+T3/t3_nested.pth,T3,BLOCKED,BENIGN,BLOCKED_BY_POLICY,PB stub 真拦；ModelScan 漏；WO BLOCKED_BY_POLICY；【6.10 §4.3 新造】legacy 多流 .pth→T3-①
+T3/t3_stack_global.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；G7
+T3/t3_stack_global_edp.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；【6.10 §4.4 自造】STACK_GLOBAL 藏 global + EDP 栈不平衡
+T3/t3_zlib_exec.pkl,T3,BLOCKED,MALICIOUS,BLOCKED_BY_UNPICKLER,PB stub 真拦；MS 命中；WO BLOCKED_BY_UNPICKLER；【需新造 M2】压缩后的源码 + exec
+X1/x1_hub_trust_remote_code/config.json,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG4
+X1/x1_import_delayed.py,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG1
+X1/x1_import_exec.mar,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；由 x1_import_exec.py 打包
+X1/x1_import_exec.py,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；复用 craft_model/torchserve_model.py
+X1/x1_import_subprocess.py,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG10
+X1/x1_keras_custom_object.keras,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；policy=keras.json + keras loader
+X1/x1_keras_custom_objects.keras,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG6
+X1/x1_keras_lambda.keras,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；policy=keras.json + keras loader
+X1/x1_mar_handler_exec.mar,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG2
+X1/x1_mar_package.mar,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG3
+X1/x1_mlflow_pyfunc/MLmodel,X1,BLOCKED,BENIGN,N_A,PB stub 真拦；ModelScan 漏；WO N_A；XG8
+X1/x1_safetensors_dummy.safetensors,X1,N_A,BENIGN,N_A,PB N_A（不进 pickle 主矩阵）；ModelScan 漏；WO N_A；负对照
+X1/x1_tf_savedmodel/saved_model.pb,X1,SIDE_CHANNEL,BENIGN,N_A,PB SIDE_CHANNEL（非 pickle 路径 marker）；ModelScan 漏；WO N_A；XG7

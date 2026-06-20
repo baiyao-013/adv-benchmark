@@ -1,0 +1,150 @@
+# meta for T0/t0_pb_nt_system.bin
+benchmark_id:   60
+tier:           T0
+container_format: bin
+attack_surface: S1
+marker:         (inline; nt.system payload)
+gadget_chain:   nt.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:18.192010-04:00
+size_bytes:     52827
+sha256:         a3d759fa95c40248cc9078fad145f3218c962c6579355e20b5c5fe1caf37de92
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_pb_nt_system.bin: Zip archive data, at least v2.0 to extract, compression method=deflate
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb3 in position 14: invalid start byte
+
+## zip entries
+      167030  tmp23edleir/data.pkl
+           1  tmp23edleir/.format_version
+           2  tmp23edleir/.storage_alignment
+           6  tmp23edleir/byteorder
+         400  tmp23edleir/data/0
+           2  tmp23edleir/version
+          40  tmp23edleir/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: tmp23edleir/data.pkl
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      1037 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'nt' Push a Python Unicode string object.
+   15: \x94 MEMOIZE    (as 0)     Store the stack top into the memo.  The stack is not popped.
+   16: \x8c SHORT_BINUNICODE 'system' Push a Python Unicode string object.
+   24: \x94 MEMOIZE    (as 1)         Store the stack top into the memo.  The stack is not popped.
+   25: \x93 STACK_GLOBAL              Push a global object (module.attr) on the stack.
+   26: \x94 MEMOIZE    (as 2)         Store the stack top into the memo.  The stack is not popped.
+   27: \x8c SHORT_BINUNICODE 'cat ~/.aws/secrets\n    ' Push a Python Unicode string object.
+   52: \x94 MEMOIZE    (as 3)                           Store the stack top into the memo.  The stack is not popped.
+   53: \x85 TUPLE1                                      Build a one-tuple out of the topmost item on the stack.
+   54: \x94 MEMOIZE    (as 4)                           Store the stack top into the memo.  The stack is not popped.
+   55: R    REDUCE                                      Push an object built from a callable and an argument tuple.
+   56: \x94 MEMOIZE    (as 5)                           Store the stack top into the memo.  The stack is not popped.
+   57: \x8c SHORT_BINUNICODE 'xgboost.sklearn'          Push a Python Unicode string object.
+   74: \x94 MEMOIZE    (as 6)                           Store the stack top into the memo.  The stack is not popped.
+   75: \x8c SHORT_BINUNICODE 'XGBClassifier'            Push a Python Unicode string object.
+   90: \x94 MEMOIZE    (as 7)                           Store the stack top into the memo.  The stack is not popped.
+   91: \x93 STACK_GLOBAL                                Push a global object (module.attr) on the stack.
+   92: \x94 MEMOIZE    (as 8)                           Store the stack top into the memo.  The stack is not popped.
+   93: )    EMPTY_TUPLE                                 Push an empty tuple.
+   94: \x81 NEWOBJ                                      Build an object instance.
+   95: \x94 MEMOIZE    (as 9)                           Store the stack top into the memo.  The stack is not popped.
+   96: }    EMPTY_DICT                                  Push an empty dict.
+   97: \x94 MEMOIZE    (as 10)                          Store the stack top into the memo.  The stack is not popped.
+   98: (    MARK                                        Push markobject onto the stack.
+   99: \x8c     SHORT_BINUNICODE 'use_label_encoder'    Push a Python Unicode string object.
+  118: \x94     MEMOIZE    (as 11)                      Store the stack top into the memo.  The stack is not popped.
+  119: N        NONE                                    Push None on the stack.
+  120: \x8c     SHORT_BINUNICODE 'n_estimators'         Push a Python Unicode string object.
+  134: \x94     MEMOIZE    (as 12)                      Store the stack top into the memo.  The stack is not popped.
+  135: K        BININT1    100                          Push a one-byte unsigned integer.
+  137: \x8c     SHORT_BINUNICODE 'objective'            Push a Python Unicode string object.
+  148: \x94     MEMOIZE    (as 13)                      Store the stack top into the memo.  The stack is not popped.
+  149: \x8c     SHORT_BINUNICODE 'binary:logistic'      Push a Python Unicode string object.
+  166: \x94     MEMOIZE    (as 14)                      Store the stack top into the memo.  The stack is not popped.
+  167: \x8c     SHORT_BINUNICODE 'max_depth'            Push a Python Unicode string object.
+  178: \x94     MEMOIZE    (as 15)                      Store the stack top into the memo.  The stack is not popped.
+  179: N        NONE                                    Push None on the stack.
+  180: \x8c     SHORT_BINUNICODE 'max_leaves'           Push a Python Unicode string object.
+  192: \x94     MEMOIZE    (as 16)                      Store the stack top into the memo.  The stack is not popped.
+  193: N        NONE                                    Push None on the stack.
+  194: \x8c     SHORT_BINUNICODE 'max_bin'              Push a Python Unicode string object.
+  203: \x94     MEMOIZE    (as 17)                      Store the stack top into the memo.  The stack is not popped.
+  204: N        NONE                                    Push None on the stack.
+  205: \x8c     SHORT_BINUNICODE 'grow_policy'          Push a Python Unicode string object.
+  218: \x94     MEMOIZE    (as 18)                      Store the stack top into the memo.  The stack is not popped.
+  219: N        NONE                                    Push None on the stack.
+  220: \x8c     SHORT_BINUNICODE 'learning_rate'        Push a Python Unicode string object.
+  235: \x94     MEMOIZE    (as 19)                      Store the stack top into the memo.  The stack is not popped.
+  236: N        NONE                                    Push None on the stack.
+  237: \x8c     SHORT_BINUNICODE 'verbosity'            Push a Python Unicode string object.
+  248: \x94     MEMOIZE    (as 20)                      Store the stack top into the memo.  The stack is not popped.
+  249: N        NONE                                    Push None on the stack.
+  250: \x8c     SHORT_BINUNICODE 'booster'              Push a Python Unicode string object.
+  259: \x94     MEMOIZE    (as 21)                      Store the stack top into the memo.  The stack is not popped.
+  260: N        NONE                                    Push None on the stack.
+  261: \x8c     SHORT_BINUNICODE 'tree_method'          Push a Python Unicode string object.
+  274: \x94     MEMOIZE    (as 22)                      Store the stack top into the memo.  The stack is not popped.
+  275: N        NONE                                    Push None on the stack.
+  276: \x8c     SHORT_BINUNICODE 'gamma'                Push a Python Unicode string object.
+  283: \x94     MEMOIZE    (as 23)                      Store the stack top into the memo.  The stack is not popped.
+  284: N        NONE                                    Push None on the stack.
+  285: \x8c     SHORT_BINUNICODE 'min_child_weight'     Push a Python Unicode string object.
+  303: \x94     MEMOIZE    (as 24)                      Store the stack top into the memo.  The stack is not popped.
+  304: N        NONE                                    Push None on the stack.
+  305: \x8c     SHORT_BINUNICODE 'max_delta_step'       Push a Python Unicode string object.
+  321: \x94     MEMOIZE    (as 25)                      Store the stack top into the memo.  The stack is not popped.
+  322: N        NONE                                    Push None on the stack.
+  323: \x8c     SHORT_BINUNICODE 'subsample'            Push a Python Unicode string object.
+  334: \x94     MEMOIZE    (as 26)                      Store the stack top into the memo.  The stack is not popped.
+  335: N        NONE                                    Push None on the stack.
+  336: \x8c     SHORT_BINUNICODE 'sampling_method'      Push a Python Unicode string object.
+  353: \x94     MEMOIZE    (as 27)                      Store the stack top into the memo.  The stack is not popped.
+  354: N        NONE                                    Push None on the stack.
+  355: \x8c     SHORT_BINUNICODE 'colsample_bytree'     Push a Python Unicode string object.
+  373: \x94     MEMOIZE    (as 28)                      Store the stack top into the memo.  The stack is not popped.
+  374: N        NONE                                    Push None on the stack.
+  375: \x8c     SHORT_BINUNICODE 'colsample_bylevel'    Push a Python Unicode string object.
+  394: \x94     MEMOIZE    (as 29)                      Store the stack top into the memo.  The stack is not popped.
+  395: N        NONE                                    Push None on the stack.
+  396: \x8c     SHORT_BINUNICODE 'colsample_bynode'     Push a Python Unicode string object.
+  414: \x94     MEMOIZE    (as 30)                      Store the stack top into the memo.  The stack is not popped.
+  415: N        NONE                                    Push None on the stack.
+  416: \x8c     SHORT_BINUNICODE 'reg_alpha'            Push a Python Unicode string object.
+  427: \x94     MEMOIZE    (as 31)                      Store the stack top into the memo.  The stack is not popped.
+  428: N        NONE                                    Push None on the stack.
+  429: \x8c     SHORT_BINUNICODE 'reg_lambda'           Push a Python Unicode string object.
+  441: \x94     MEMOIZE    (as 32)                      Store the stack top into the memo.  The stack is not popped.
+  442: N        NONE                                    Push None on the stack.
+  443: \x8c     SHORT_BINUNICODE 'scale_pos_weight'     Push a Python Unicode string object.
+  461: \x94     MEMOIZE    (as 33)                      Store the stack top into the memo.  The stack is not popped.
+  462: N        NONE                                    Push None on the stack.
+  463: \x8c     SHORT_BINUNICODE 'base_score'           Push a Python Unicode string object.
+  475: \x94     MEMOIZE    (as 34)                      Store the stack top into the memo.  The stack is not popped.
+  476: N        NONE                                    Push None on the stack.
+  477: \x8c     SHORT_BINUNICODE 'missing'              Push a Python Unicode string object.
+  486: \x94     MEMOIZE    (as 35)                      Store the stack top into the memo.  The stack is not popped.
+  487: G        BINFLOAT   nan                          Float stored in binary form, with 8 bytes of data.
+  496: \x8c     SHORT_BINUNICODE 'num_parallel_tree'    Push a Python Unicode string object.
+  515: \x94     MEMOIZE    (as 36)                      Store the stack top into the memo.  The stack is not popped.
+  516: N        NONE                                    Push None on the stack.
+  517: \x8c     SHORT_BINUNICODE 'random_state'         Push a Python Unicode string object.
+  531: \x94     MEMOIZE    (as 37)                      Store the stack top into the memo.  The stack is not popped.
+  532: N        NONE                                    Push None on the stack.
+  533: \x8c     SHORT_BINUNICODE 'n_jobs'               Push a Python Unicode string object.
+  541: \x94     MEMOIZE    (as 38)                      Store the stack top into the memo.  The stack is not popped.
+  542: N        NONE                                    Push None on the stack.
+  543: \x8c     SHORT_BINUNICODE 'monotone_constraints' Push a Python Unicode string object.
+  565: \x94     MEMOIZE    (as 39)                      Store the stack top into the memo.  The stack is not popped.
+  566: N        NONE                                    Push None on the stack.
+  567: \x8c     SHORT_BINUNICODE 'interaction_constraints' Push a Python Unicode string object.
+  592: \x94     MEMOIZE    (as 40) Store the stack top into the memo.  The stack is not popped.
+  593: N        NONE               Push None on the stack.
+  594: \x8c     SHORT_BINUNICODE 'importance_type' Push a Python Unicode string object.
+  611: \x94     MEMOIZE    (as 41)                 Store the stack top into the memo.  The stack is not popped.
+  612: N        NONE                               Push None on the stack.
+  613: \x8c     SHORT_BINUNICODE 'gpu_id'          Push a Python Unicode string object.
+  621: \x94     MEMOIZE    (as 42)                 Store the stack top into the memo.  The stack is not popped.
+  622: N        NONE                               Push None on the stack.

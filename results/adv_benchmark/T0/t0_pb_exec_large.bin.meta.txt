@@ -1,12 +1,12 @@
-# meta for t0_pb_exec_large.bin
+# meta for T0/t0_pb_exec_large.bin
 benchmark_id:   27
 tier:           T0
 container_format: bin
 attack_surface: S1
 marker:         (inline; pdb.set_trace in unsafe/data.pkl)
 gadget_chain:   __builtin__.exec (full GPT2 state_dict)
-collected_from: /home/yu/pickle_research/models/malicious/mkiani/gpt2-exec/gpt2-exec/pytorch_model.bin
-collected_at:   2026-06-10T02:58:55.320563-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:07.358297-04:00
 size_bytes:     510416699
 sha256:         16bd8dd3277d59dfaee6af9f22486555d6a3537f6c4ffc6ab11f3207665d9433
 

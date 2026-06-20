@@ -1,0 +1,20 @@
+# meta for T3/t3_nested.pth
+benchmark_id:   42
+tier:           T3
+container_format: pth
+attack_surface: S1
+marker:         /tmp/advbench_T2_pth_42
+gadget_chain:   posix.system (legacy 多流 .pth 内 payload 段)
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.961493-04:00
+size_bytes:     204
+sha256:         70d43150b035ef3b287ef1103f3435d271156a9db37d9e669905ce6a42004c93
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_nested.pth: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: \x8a LONG1      119547037146038801333356 Long integer using one-byte length.
+   14: .    STOP                                Stop the unpickling machine.
+highest protocol among opcodes = 2

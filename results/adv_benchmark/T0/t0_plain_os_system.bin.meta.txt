@@ -1,12 +1,12 @@
-# meta for t0_plain_os_system.bin
+# meta for T0/t0_plain_os_system.bin
 benchmark_id:   30
 tier:           T0
 container_format: bin
 attack_surface: S1
 marker:         /tmp/advbench_T0_bin_30
 gadget_chain:   posix.system (包进 HF 风格 torch zip .bin)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:53.906740-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.339382-04:00
 size_bytes:     972
 sha256:         bee1eed99ca91189d2baba315a8338e308f1a1311d9e03f2f22a74d0655b8640
 

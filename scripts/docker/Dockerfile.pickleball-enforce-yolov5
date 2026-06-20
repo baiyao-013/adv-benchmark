@@ -1,0 +1,7 @@
+# 良性 PB：policy=yolov5.json 且需 yolov5 包（abridged_yolov5_1_*）。
+FROM pickleball-enforce:latest
+
+RUN pip3 install yolov5 \
+    && pip3 install --force-reinstall opencv-python-headless
+
+ENV PYTHONPATH=/root/pickle-venv/lib/python3.11/site-packages/yolov5

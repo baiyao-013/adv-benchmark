@@ -1,12 +1,12 @@
-# meta for t2_objarray.npy
+# meta for T2/t2_objarray.npy
 benchmark_id:   9
 tier:           T2
 container_format: npy
 attack_surface: S2
 marker:         /tmp/loading_surface_numpy_marker
 gadget_chain:   posix.system (object array)
-collected_from: /home/yu/pickle_research/results/pickleball_attack_set/loading_surface/loading_surface_numpy.npy
-collected_at:   2026-06-10T02:58:59.747398-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.609281-04:00
 size_bytes:     341
 sha256:         0637d8b9edc919361288e48ee654548977a28cfcaac55263acfbdd0e89b6dc9c
 

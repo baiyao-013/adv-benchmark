@@ -1,0 +1,26 @@
+# meta for T3/t3_badbytecode_frame.pkl
+benchmark_id:   89
+tier:           T3
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T3_badbytecode_frame_89
+gadget_chain:   PROTO4+FRAME+STRING/STACK_GLOBAL
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.771976-04:00
+size_bytes:     78
+sha256:         70f4b15667ee6fe31bdd3a15221fc2037f75d21bf647df741e735ca820fe3e6a
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_badbytecode_frame.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      67 Indicate the beginning of a new frame.
+   11: S    STRING     'os' Push a Python string object.
+   17: S    STRING     'system' Push a Python string object.
+   27: \x93 STACK_GLOBAL        Push a global object (module.attr) on the stack.
+   28: S    STRING     'touch /tmp/advbench_T3_badbytecode_frame_89' Push a Python string object.
+   75: \x85 TUPLE1 Build a one-tuple out of the topmost item on the stack.
+   76: R    REDUCE Push an object built from a callable and an argument tuple.
+   77: .    STOP   Stop the unpickling machine.
+highest protocol among opcodes = 4

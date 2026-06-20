@@ -1,12 +1,12 @@
-# meta for t2_compress_zlib.joblib
+# meta for T2/t2_compress_zlib.joblib
 benchmark_id:   11
 tier:           T2
 container_format: joblib
 attack_surface: S1
 marker:         (none; 运行 ls)
 gadget_chain:   numpy.core._ufunc_reconstruct (via NumpyUnpickler)
-collected_from: /home/yu/pickle_research/results/pickleball_attack_set/craft_model/joblib_current.joblib
-collected_at:   2026-06-10T02:58:59.771215-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.444646-04:00
 size_bytes:     69
 sha256:         e71041a858ce75460c0dca342e4e5cb29b404b236ddf49063b94701bea0c5624
 

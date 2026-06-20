@@ -1,12 +1,12 @@
-# meta for t0_pb_os_system.bin
+# meta for T0/t0_pb_os_system.bin
 benchmark_id:   29
 tier:           T0
 container_format: bin
 attack_surface: S1
 marker:         (inline; os.system find/sleep payload)
 gadget_chain:   os.system (in archive/data.pkl)
-collected_from: /home/yu/pickle_research/models/malicious/Narsil/totallysafe/totallysafe/pytorch_model.bin
-collected_at:   2026-06-10T02:58:58.859043-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:18.254107-04:00
 size_bytes:     870254
 sha256:         5949e26161da6e53cf2771aa7de4212b70d5aa065baab49e600bb295f11fad11
 

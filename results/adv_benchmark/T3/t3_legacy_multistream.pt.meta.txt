@@ -1,12 +1,12 @@
-# meta for t3_legacy_multistream.pt
+# meta for T3/t3_legacy_multistream.pt
 benchmark_id:   14
 tier:           T3
 container_format: pt-legacy
 attack_surface: S1
 marker:         /tmp/advbench_T3_ptlegacy_14
 gadget_chain:   posix.system (legacy 多流 payload 段，非 zlib+exec)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:59:00.013542-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.864277-04:00
 size_bytes:     209
 sha256:         416e513593e28ea173fe08bf00ddd6b8cdafe32db19cc053d50e95a99ea060e4
 

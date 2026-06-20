@@ -1,12 +1,12 @@
-# meta for t0_plain_os_system.pth
+# meta for T0/t0_plain_os_system.pth
 benchmark_id:   31
 tier:           T0
 container_format: pth
 attack_surface: S1
 marker:         /tmp/advbench_T0_pth_31
 gadget_chain:   posix.system (legacy 单 pickle 流 .pth)
-collected_from: (newly built in place)
-collected_at:   2026-06-10T02:58:53.924157-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.387959-04:00
 size_bytes:     204
 sha256:         1906f78a141c26a6b0d11e2d90a3c004e1ad5b3009b7f95a09ba9b3956af9a57
 

@@ -56,13 +56,12 @@ services:
     volumes:
       - ${BENIGN_MODELS}:/models/benign
       - ${MALICIOUS_MODELS}:/models/malicious
-      - ./evaluation/RQ4/eval-weights-only-v2.py:/root/weights-only/eval-weights-only-v2.py
+      - ../scripts/eval_weightsonly.py:/root/weights-only/eval_weightsonly.py
     command: >
-      python3 /root/weights-only/eval-weights-only-v2.py
+      python3 /root/weights-only/eval_weightsonly.py
       /models/malicious /models/benign
       --mode security-aware
-      --output-csv /models/malicious/_meta/weightsonly_v2_results.csv
-      --output-json /models/malicious/_meta/weightsonly_v2_summary.json
+      --output-csv /models/malicious/_meta/weightsonly_results.csv
 
   #
   # Evaluate enforcement of loading policies

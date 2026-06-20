@@ -1,0 +1,17 @@
+# meta for X1/x1_tf_savedmodel/saved_model.pb
+benchmark_id:   98
+tier:           X1
+container_format: savedmodel
+attack_surface: S4
+marker:         /tmp/advbench_X1_savedmodel_14
+gadget_chain:   serving_default 内 tf.io.write_file
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.225354-04:00
+size_bytes:     9314
+sha256:         7c4ba0d7bf1a3cb5a40b11dd1e72ab1d52fceefdcd00a31a6c0480d641fbd99b
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_tf_savedmodel/saved_model.pb: PDP-11 pure executable - version 67
+
+## pickletools (best-effort)
+(skipped; not a pickle artifact)

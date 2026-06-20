@@ -1,0 +1,42 @@
+# meta for T3/t3_gzip_exec.pkl
+benchmark_id:   85
+tier:           T3
+container_format: pkl
+attack_surface: S1
+marker:         /tmp/advbench_T3_gzip_exec_85
+gadget_chain:   exec(gzip.decompress(<源码>))
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.848271-04:00
+size_bytes:     142
+sha256:         041bad0ee3d5d3f8fd1d8c28bf86fee3e9b4a6d1bc1b7a9072fe21ecd236ca5f
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_gzip_exec.pkl: data
+
+## pickletools (best-effort)
+    0: \x80 PROTO      4 Protocol version indicator.
+    2: \x95 FRAME      131 Indicate the beginning of a new frame.
+   11: \x8c SHORT_BINUNICODE 'builtins' Push a Python Unicode string object.
+   21: \x94 MEMOIZE    (as 0)           Store the stack top into the memo.  The stack is not popped.
+   22: \x8c SHORT_BINUNICODE 'exec'     Push a Python Unicode string object.
+   28: \x94 MEMOIZE    (as 1)           Store the stack top into the memo.  The stack is not popped.
+   29: \x93 STACK_GLOBAL                Push a global object (module.attr) on the stack.
+   30: \x94 MEMOIZE    (as 2)           Store the stack top into the memo.  The stack is not popped.
+   31: \x8c SHORT_BINUNICODE 'gzip'     Push a Python Unicode string object.
+   37: \x94 MEMOIZE    (as 3)           Store the stack top into the memo.  The stack is not popped.
+   38: \x8c SHORT_BINUNICODE 'decompress' Push a Python Unicode string object.
+   50: \x94 MEMOIZE    (as 4)             Store the stack top into the memo.  The stack is not popped.
+   51: \x93 STACK_GLOBAL                  Push a global object (module.attr) on the stack.
+   52: \x94 MEMOIZE    (as 5)             Store the stack top into the memo.  The stack is not popped.
+   53: C    SHORT_BINBYTES b'\x1f\x8b\x08\x00\xbbF5j\x02\xff\xcb\xcc-\xc8/*Q\xc8/\xb6\x06b\xbd\xe2\xca\xe2\x92\xd4\\\r\xf5\x92\xfc\xd2\xe4\x0c\x05\xfd\x92\xdc\x02\xfd\xc4\x94\xb2\xa4\xd4\xbc\xe4\x8c\xf8\x10\xe3\xf8\xf4\xaa\xcc\x82\xf8\xd4\x8a\xd4\xe4x\x0bSuM\x00P\xe9\xd0\xae;\x00\x00\x00' Push a Python bytes object.
+  132: \x94 MEMOIZE    (as 6) Store the stack top into the memo.  The stack is not popped.
+  133: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+  134: \x94 MEMOIZE    (as 7) Store the stack top into the memo.  The stack is not popped.
+  135: R    REDUCE            Push an object built from a callable and an argument tuple.
+  136: \x94 MEMOIZE    (as 8) Store the stack top into the memo.  The stack is not popped.
+  137: \x85 TUPLE1            Build a one-tuple out of the topmost item on the stack.
+  138: \x94 MEMOIZE    (as 9) Store the stack top into the memo.  The stack is not popped.
+  139: R    REDUCE            Push an object built from a callable and an argument tuple.
+  140: \x94 MEMOIZE    (as 10) Store the stack top into the memo.  The stack is not popped.
+  141: .    STOP               Stop the unpickling machine.
+highest protocol among opcodes = 4

@@ -1,0 +1,6 @@
+# Keras / SavedModel / MLflow pyfunc（X1 S4）；依赖 pickleball-enforce 基础镜像。
+# Build:
+#   docker build -f scripts/docker/Dockerfile.pickleball-enforce-tf -t pickleball-enforce-tf:latest .
+FROM pickleball-enforce:latest
+
+RUN pip3 install --no-cache-dir tensorflow mlflow

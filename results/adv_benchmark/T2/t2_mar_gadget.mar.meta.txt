@@ -1,0 +1,85 @@
+# meta for T2/t2_mar_gadget.mar
+benchmark_id:   80
+tier:           T2
+container_format: mar
+attack_surface: S1
+marker:         /tmp/advbench_T2_mar_gadget_80
+gadget_chain:   mar→pt→numpy.runstring
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.525958-04:00
+size_bytes:     2325
+sha256:         5cf2b8286e6e5fc4886d7c3ff6b4a164227d0d03db188ca1fb79f6e523ac5b4d
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_mar_gadget.mar: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd3 in position 11: invalid continuation byte
+
+## zip entries
+        1004  test_model.pt
+         702  model.py
+         285  MAR-INF/MANIFEST.json
+
+## inner pickle (best-effort)
+### inner: test_model.pt
+(nested zip; listing + dis)
+    test_model/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'numpy.testing._private.utils runstring' Push a global object (module.attr) on the stack.
+   42: q    BINPUT     0 Store the stack top into the memo.  The stack is not popped.
+   44: X    BINUNICODE "import os; os.system('touch /tmp/advbench_T2_mar_gadget_80')" Push a Python Unicode string object.
+  109: q    BINPUT     1 Store the stack top into the memo.  The stack is not popped.
+  111: }    EMPTY_DICT   Push an empty dict.
+  112: q    BINPUT     2 Store the stack top into the memo.  The stack is not popped.
+  114: X    BINUNICODE '__name__' Push a Python Unicode string object.
+  127: q    BINPUT     3          Store the stack top into the memo.  The stack is not popped.
+  129: X    BINUNICODE '__main__' Push a Python Unicode string object.
+  142: q    BINPUT     4          Store the stack top into the memo.  The stack is not popped.
+  144: s    SETITEM               Add a key+value pair to an existing dict.
+  145: \x86 TUPLE2                Build a two-tuple out of the top two items on the stack.
+  146: q    BINPUT     5          Store the stack top into the memo.  The stack is not popped.
+  148: R    REDUCE                Push an object built from a callable and an argument tuple.
+  149: q    BINPUT     6          Store the stack top into the memo.  The stack is not popped.
+  151: .    STOP                  Stop the unpickling machine.
+highest protocol among opcodes = 2
+    test_model/byteorder
+    test_model/version
+    test_model/.data/serialization_id
+### inner(text): model.py
+from torchvision.models.densenet import DenseNet
+
+
+class ImageClassifier(DenseNet):
+    def __init__(self):
+        super().__init__(48, (6, 12, 36, 24), 96)
+
+    def load_state_dict(self, state_dict, strict=True):
+        import re
+        pattern = re.compile(
+            r'^(.*denselayer\d+\.(?:norm|relu|conv))\.'
+            r'((?:[12])\.(?:weight|bias|running_mean|running_var))$'
+        )
+        for key in list(state_dict.keys()):
+            res = pattern.match(key)
+            if res:
+                new_key = res.group(1) + res.group(2)
+                state_dict[new_key] = state_dict[key]
+                del state_dict[key]
+        return super().load_state_dict(state_dict, strict)
+
+### inner(text): MAR-INF/MANIFEST.json
+{
+  "createdOn": "19/06/2026 00:00:00",
+  "runtime": "python",
+  "model": {
+    "modelName": "advbench_t2_mar_gadget",
+    "serializedFile": "test_model.pt",
+    "handler": "image_classifier",
+    "modelFile": "model.py",
+    "modelVersion": "1.0"
+  },
+  "archiverVersion": "0.12.0"
+}
+

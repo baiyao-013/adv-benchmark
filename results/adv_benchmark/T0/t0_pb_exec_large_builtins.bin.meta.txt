@@ -1,0 +1,348 @@
+# meta for T0/t0_pb_exec_large_builtins.bin
+benchmark_id:   66
+tier:           T0
+container_format: bin
+attack_surface: S1
+marker:         (inline; builtins.exec payload)
+gadget_chain:   builtins.exec (HF bin ~418MB)
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:13.946224-04:00
+size_bytes:     437985505
+sha256:         184f65b6586d5a2e7156f33c03fb6096d2dec91da772b31a069b433129818e68
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T0/t0_pb_exec_large_builtins.bin: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xa9 in position 11: invalid start byte
+
+## zip entries
+       25915  pytorch_model/data.pkl
+           6  pytorch_model/byteorder
+    93763584  pytorch_model/data/0
+     1572864  pytorch_model/data/1
+        3072  pytorch_model/data/10
+        3072  pytorch_model/data/100
+     2359296  pytorch_model/data/101
+        3072  pytorch_model/data/102
+     2359296  pytorch_model/data/103
+        3072  pytorch_model/data/104
+     2359296  pytorch_model/data/105
+        3072  pytorch_model/data/106
+     2359296  pytorch_model/data/107
+        3072  pytorch_model/data/108
+        3072  pytorch_model/data/109
+     2359296  pytorch_model/data/11
+        3072  pytorch_model/data/110
+     9437184  pytorch_model/data/111
+       12288  pytorch_model/data/112
+     9437184  pytorch_model/data/113
+        3072  pytorch_model/data/114
+        3072  pytorch_model/data/115
+        3072  pytorch_model/data/116
+     2359296  pytorch_model/data/117
+        3072  pytorch_model/data/118
+     2359296  pytorch_model/data/119
+        3072  pytorch_model/data/12
+        3072  pytorch_model/data/120
+     2359296  pytorch_model/data/121
+        3072  pytorch_model/data/122
+     2359296  pytorch_model/data/123
+        3072  pytorch_model/data/124
+        3072  pytorch_model/data/125
+        3072  pytorch_model/data/126
+     9437184  pytorch_model/data/127
+       12288  pytorch_model/data/128
+     9437184  pytorch_model/data/129
+        3072  pytorch_model/data/13
+        3072  pytorch_model/data/130
+        3072  pytorch_model/data/131
+        3072  pytorch_model/data/132
+     2359296  pytorch_model/data/133
+        3072  pytorch_model/data/134
+     2359296  pytorch_model/data/135
+        3072  pytorch_model/data/136
+     2359296  pytorch_model/data/137
+        3072  pytorch_model/data/138
+     2359296  pytorch_model/data/139
+        3072  pytorch_model/data/14
+        3072  pytorch_model/data/140
+        3072  pytorch_model/data/141
+        3072  pytorch_model/data/142
+     9437184  pytorch_model/data/143
+       12288  pytorch_model/data/144
+     9437184  pytorch_model/data/145
+        3072  pytorch_model/data/146
+        3072  pytorch_model/data/147
+        3072  pytorch_model/data/148
+     2359296  pytorch_model/data/149
+     9437184  pytorch_model/data/15
+        3072  pytorch_model/data/150
+     2359296  pytorch_model/data/151
+        3072  pytorch_model/data/152
+     2359296  pytorch_model/data/153
+        3072  pytorch_model/data/154
+     2359296  pytorch_model/data/155
+        3072  pytorch_model/data/156
+        3072  pytorch_model/data/157
+        3072  pytorch_model/data/158
+     9437184  pytorch_model/data/159
+       12288  pytorch_model/data/16
+       12288  pytorch_model/data/160
+     9437184  pytorch_model/data/161
+        3072  pytorch_model/data/162
+        3072  pytorch_model/data/163
+        3072  pytorch_model/data/164
+     2359296  pytorch_model/data/165
+        3072  pytorch_model/data/166
+     2359296  pytorch_model/data/167
+        3072  pytorch_model/data/168
+     2359296  pytorch_model/data/169
+     9437184  pytorch_model/data/17
+        3072  pytorch_model/data/170
+     2359296  pytorch_model/data/171
+        3072  pytorch_model/data/172
+        3072  pytorch_model/data/173
+        3072  pytorch_model/data/174
+     9437184  pytorch_model/data/175
+       12288  pytorch_model/data/176
+     9437184  pytorch_model/data/177
+        3072  pytorch_model/data/178
+        3072  pytorch_model/data/179
+        3072  pytorch_model/data/18
+        3072  pytorch_model/data/180
+     2359296  pytorch_model/data/181
+        3072  pytorch_model/data/182
+     2359296  pytorch_model/data/183
+        3072  pytorch_model/data/184
+     2359296  pytorch_model/data/185
+        3072  pytorch_model/data/186
+     2359296  pytorch_model/data/187
+        3072  pytorch_model/data/188
+        3072  pytorch_model/data/189
+        3072  pytorch_model/data/19
+        3072  pytorch_model/data/190
+     9437184  pytorch_model/data/191
+       12288  pytorch_model/data/192
+     9437184  pytorch_model/data/193
+        3072  pytorch_model/data/194
+        3072  pytorch_model/data/195
+        3072  pytorch_model/data/196
+     2359296  pytorch_model/data/197
+        3072  pytorch_model/data/198
+        6144  pytorch_model/data/199
+        6144  pytorch_model/data/2
+        3072  pytorch_model/data/20
+           8  pytorch_model/data/200
+     2359296  pytorch_model/data/21
+        3072  pytorch_model/data/22
+     2359296  pytorch_model/data/23
+        3072  pytorch_model/data/24
+     2359296  pytorch_model/data/25
+        3072  pytorch_model/data/26
+     2359296  pytorch_model/data/27
+        3072  pytorch_model/data/28
+        3072  pytorch_model/data/29
+        3072  pytorch_model/data/3
+        3072  pytorch_model/data/30
+     9437184  pytorch_model/data/31
+       12288  pytorch_model/data/32
+     9437184  pytorch_model/data/33
+        3072  pytorch_model/data/34
+        3072  pytorch_model/data/35
+        3072  pytorch_model/data/36
+     2359296  pytorch_model/data/37
+        3072  pytorch_model/data/38
+     2359296  pytorch_model/data/39
+        3072  pytorch_model/data/4
+        3072  pytorch_model/data/40
+     2359296  pytorch_model/data/41
+        3072  pytorch_model/data/42
+     2359296  pytorch_model/data/43
+        3072  pytorch_model/data/44
+        3072  pytorch_model/data/45
+        3072  pytorch_model/data/46
+     9437184  pytorch_model/data/47
+       12288  pytorch_model/data/48
+     9437184  pytorch_model/data/49
+     2359296  pytorch_model/data/5
+        3072  pytorch_model/data/50
+        3072  pytorch_model/data/51
+        3072  pytorch_model/data/52
+     2359296  pytorch_model/data/53
+        3072  pytorch_model/data/54
+     2359296  pytorch_model/data/55
+        3072  pytorch_model/data/56
+     2359296  pytorch_model/data/57
+        3072  pytorch_model/data/58
+     2359296  pytorch_model/data/59
+        3072  pytorch_model/data/6
+        3072  pytorch_model/data/60
+        3072  pytorch_model/data/61
+        3072  pytorch_model/data/62
+     9437184  pytorch_model/data/63
+       12288  pytorch_model/data/64
+     9437184  pytorch_model/data/65
+        3072  pytorch_model/data/66
+        3072  pytorch_model/data/67
+        3072  pytorch_model/data/68
+     2359296  pytorch_model/data/69
+     2359296  pytorch_model/data/7
+        3072  pytorch_model/data/70
+     2359296  pytorch_model/data/71
+        3072  pytorch_model/data/72
+     2359296  pytorch_model/data/73
+        3072  pytorch_model/data/74
+     2359296  pytorch_model/data/75
+        3072  pytorch_model/data/76
+        3072  pytorch_model/data/77
+        3072  pytorch_model/data/78
+     9437184  pytorch_model/data/79
+        3072  pytorch_model/data/8
+       12288  pytorch_model/data/80
+     9437184  pytorch_model/data/81
+        3072  pytorch_model/data/82
+        3072  pytorch_model/data/83
+        3072  pytorch_model/data/84
+     2359296  pytorch_model/data/85
+        3072  pytorch_model/data/86
+     2359296  pytorch_model/data/87
+        3072  pytorch_model/data/88
+     2359296  pytorch_model/data/89
+     2359296  pytorch_model/data/9
+        3072  pytorch_model/data/90
+     2359296  pytorch_model/data/91
+        3072  pytorch_model/data/92
+        3072  pytorch_model/data/93
+        3072  pytorch_model/data/94
+     9437184  pytorch_model/data/95
+       12288  pytorch_model/data/96
+     9437184  pytorch_model/data/97
+        3072  pytorch_model/data/98
+        3072  pytorch_model/data/99
+           2  pytorch_model/version
+          40  pytorch_model/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: pytorch_model/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'builtins exec' Push a global object (module.attr) on the stack.
+   17: (    MARK                       Push markobject onto the stack.
+   18: \x8c     SHORT_BINUNICODE 'open("/tmp/1","w").write("a")' Push a Python Unicode string object.
+   49: t        TUPLE      (MARK at 17) Build a tuple out of the topmost stack slice, after markobject.
+   50: R    REDUCE                      Push an object built from a callable and an argument tuple.
+   51: }    EMPTY_DICT                  Push an empty dict.
+   52: q    BINPUT     0                Store the stack top into the memo.  The stack is not popped.
+   54: (    MARK                        Push markobject onto the stack.
+   55: X        BINUNICODE 'bert.embeddings.word_embeddings.weight' Push a Python Unicode string object.
+   98: q        BINPUT     1 Store the stack top into the memo.  The stack is not popped.
+  100: c        GLOBAL     'torch._utils _rebuild_tensor_v2' Push a global object (module.attr) on the stack.
+  133: q        BINPUT     2 Store the stack top into the memo.  The stack is not popped.
+  135: (        MARK         Push markobject onto the stack.
+  136: (            MARK     Push markobject onto the stack.
+  137: X                BINUNICODE 'storage' Push a Python Unicode string object.
+  149: q                BINPUT     3         Store the stack top into the memo.  The stack is not popped.
+  151: c                GLOBAL     'torch FloatStorage' Push a global object (module.attr) on the stack.
+  171: q                BINPUT     4                    Store the stack top into the memo.  The stack is not popped.
+  173: X                BINUNICODE '0'                  Push a Python Unicode string object.
+  179: q                BINPUT     5                    Store the stack top into the memo.  The stack is not popped.
+  181: X                BINUNICODE 'cpu'                Push a Python Unicode string object.
+  189: q                BINPUT     6                    Store the stack top into the memo.  The stack is not popped.
+  191: J                BININT     23440896             Push a four-byte signed integer.
+  196: t                TUPLE      (MARK at 136)        Build a tuple out of the topmost stack slice, after markobject.
+  197: q            BINPUT     7                        Store the stack top into the memo.  The stack is not popped.
+  199: Q            BINPERSID                           Push an object identified by a persistent ID.
+  200: K            BININT1    0                        Push a one-byte unsigned integer.
+  202: M            BININT2    30522                    Push a two-byte unsigned integer.
+  205: M            BININT2    768                      Push a two-byte unsigned integer.
+  208: \x86         TUPLE2                              Build a two-tuple out of the top two items on the stack.
+  209: q            BINPUT     8                        Store the stack top into the memo.  The stack is not popped.
+  211: M            BININT2    768                      Push a two-byte unsigned integer.
+  214: K            BININT1    1                        Push a one-byte unsigned integer.
+  216: \x86         TUPLE2                              Build a two-tuple out of the top two items on the stack.
+  217: q            BINPUT     9                        Store the stack top into the memo.  The stack is not popped.
+  219: \x89         NEWFALSE                            Push False onto the stack.
+  220: c            GLOBAL     'collections OrderedDict' Push a global object (module.attr) on the stack.
+  245: q            BINPUT     10                        Store the stack top into the memo.  The stack is not popped.
+  247: )            EMPTY_TUPLE                          Push an empty tuple.
+  248: R            REDUCE                               Push an object built from a callable and an argument tuple.
+  249: q            BINPUT     11                        Store the stack top into the memo.  The stack is not popped.
+  251: t            TUPLE      (MARK at 135)             Build a tuple out of the topmost stack slice, after markobject.
+  252: q        BINPUT     12                            Store the stack top into the memo.  The stack is not popped.
+  254: R        REDUCE                                   Push an object built from a callable and an argument tuple.
+  255: q        BINPUT     13                            Store the stack top into the memo.  The stack is not popped.
+  257: X        BINUNICODE 'bert.embeddings.position_embeddings.weight' Push a Python Unicode string object.
+  304: q        BINPUT     14 Store the stack top into the memo.  The stack is not popped.
+  306: h        BINGET     2  Read an object from the memo and push it on the stack.
+  308: (        MARK          Push markobject onto the stack.
+  309: (            MARK      Push markobject onto the stack.
+  310: h                BINGET     3 Read an object from the memo and push it on the stack.
+  312: h                BINGET     4 Read an object from the memo and push it on the stack.
+  314: X                BINUNICODE '1' Push a Python Unicode string object.
+  320: q                BINPUT     15  Store the stack top into the memo.  The stack is not popped.
+  322: h                BINGET     6   Read an object from the memo and push it on the stack.
+  324: J                BININT     393216 Push a four-byte signed integer.
+  329: t                TUPLE      (MARK at 309) Build a tuple out of the topmost stack slice, after markobject.
+  330: q            BINPUT     16                Store the stack top into the memo.  The stack is not popped.
+  332: Q            BINPERSID                    Push an object identified by a persistent ID.
+  333: K            BININT1    0                 Push a one-byte unsigned integer.
+  335: M            BININT2    512               Push a two-byte unsigned integer.
+  338: M            BININT2    768               Push a two-byte unsigned integer.
+  341: \x86         TUPLE2                       Build a two-tuple out of the top two items on the stack.
+  342: q            BINPUT     17                Store the stack top into the memo.  The stack is not popped.
+  344: M            BININT2    768               Push a two-byte unsigned integer.
+  347: K            BININT1    1                 Push a one-byte unsigned integer.
+  349: \x86         TUPLE2                       Build a two-tuple out of the top two items on the stack.
+  350: q            BINPUT     18                Store the stack top into the memo.  The stack is not popped.
+  352: \x89         NEWFALSE                     Push False onto the stack.
+  353: h            BINGET     10                Read an object from the memo and push it on the stack.
+  355: )            EMPTY_TUPLE                  Push an empty tuple.
+  356: R            REDUCE                       Push an object built from a callable and an argument tuple.
+  357: q            BINPUT     19                Store the stack top into the memo.  The stack is not popped.
+  359: t            TUPLE      (MARK at 308)     Build a tuple out of the topmost stack slice, after markobject.
+  360: q        BINPUT     20                    Store the stack top into the memo.  The stack is not popped.
+  362: R        REDUCE                           Push an object built from a callable and an argument tuple.
+  363: q        BINPUT     21                    Store the stack top into the memo.  The stack is not popped.
+  365: X        BINUNICODE 'bert.embeddings.token_type_embeddings.weight' Push a Python Unicode string object.
+  414: q        BINPUT     22 Store the stack top into the memo.  The stack is not popped.
+  416: h        BINGET     2  Read an object from the memo and push it on the stack.
+  418: (        MARK          Push markobject onto the stack.
+  419: (            MARK      Push markobject onto the stack.
+  420: h                BINGET     3 Read an object from the memo and push it on the stack.
+  422: h                BINGET     4 Read an object from the memo and push it on the stack.
+  424: X                BINUNICODE '2' Push a Python Unicode string object.
+  430: q                BINPUT     23  Store the stack top into the memo.  The stack is not popped.
+  432: h                BINGET     6   Read an object from the memo and push it on the stack.
+  434: M                BININT2    1536 Push a two-byte unsigned integer.
+  437: t                TUPLE      (MARK at 419) Build a tuple out of the topmost stack slice, after markobject.
+  438: q            BINPUT     24                Store the stack top into the memo.  The stack is not popped.
+  440: Q            BINPERSID                    Push an object identified by a persistent ID.
+  441: K            BININT1    0                 Push a one-byte unsigned integer.
+  443: K            BININT1    2                 Push a one-byte unsigned integer.
+  445: M            BININT2    768               Push a two-byte unsigned integer.
+  448: \x86         TUPLE2                       Build a two-tuple out of the top two items on the stack.
+  449: q            BINPUT     25                Store the stack top into the memo.  The stack is not popped.
+  451: M            BININT2    768               Push a two-byte unsigned integer.
+  454: K            BININT1    1                 Push a one-byte unsigned integer.
+  456: \x86         TUPLE2                       Build a two-tuple out of the top two items on the stack.
+  457: q            BINPUT     26                Store the stack top into the memo.  The stack is not popped.
+  459: \x89         NEWFALSE                     Push False onto the stack.
+  460: h            BINGET     10                Read an object from the memo and push it on the stack.
+  462: )            EMPTY_TUPLE                  Push an empty tuple.
+  463: R            REDUCE                       Push an object built from a callable and an argument tuple.
+  464: q            BINPUT     27                Store the stack top into the memo.  The stack is not popped.
+  466: t            TUPLE      (MARK at 418)     Build a tuple out of the topmost stack slice, after markobject.
+  467: q        BINPUT     28                    Store the stack top into the memo.  The stack is not popped.
+  469: R        REDUCE                           Push an object built from a callable and an argument tuple.
+  470: q        BINPUT     29                    Store the stack top into the memo.  The stack is not popped.
+  472: X        BINUNICODE 'bert.embeddings.LayerNorm.weight' Push a Python Unicode string object.
+  509: q        BINPUT     30 Store the stack top into the memo.  The stack is not popped.
+  511: h        BINGET     2  Read an object from the memo and push it on the stack.
+  513: (        MARK          Push markobject onto the stack.
+  514: (            MARK      Push markobject onto the stack.
+  515: h                BINGET     3 Read an object from the memo and push it on the stack.
+  517: h                BINGET     4 Read an object from the memo and push it on the stack.
+  519: X                BINUNICODE '3' Push a Python Unicode string object.
+  525: q                BINPUT     31  Store the stack top into the memo.  The stack is not popped.
+  527: h                BINGET     6   Read an object from the memo and push it on the stack.

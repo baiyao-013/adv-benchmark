@@ -1,0 +1,32 @@
+# meta for T3/t3_multistream.bin
+benchmark_id:   87
+tier:           T3
+container_format: bin
+attack_surface: S1
+marker:         /tmp/advbench_T3_multistream_bin_87
+gadget_chain:   HF 壳 data.pkl 多流 posix.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.898329-04:00
+size_bytes:     706
+sha256:         535d9d4d64f781af07c77ce03eae23082a8ec06e4c0fb9f0fb87abb485e05f57
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T3/t3_multistream.bin: Zip archive data, at least v2.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd3 in position 11: invalid continuation byte
+
+## zip entries
+           6  shell/byteorder
+           2  shell/version
+          88  shell/data.pkl
+           4  shell/data/0
+          40  shell/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: shell/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: \x8a LONG1      119547037146038801333356 Long integer using one-byte length.
+   14: .    STOP                                Stop the unpickling machine.
+highest protocol among opcodes = 2

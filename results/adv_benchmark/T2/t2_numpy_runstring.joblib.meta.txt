@@ -1,0 +1,18 @@
+# meta for T2/t2_numpy_runstring.joblib
+benchmark_id:   37
+tier:           T2
+container_format: joblib
+attack_surface: S1
+marker:         /tmp/vulnerable_numpy_marker
+gadget_chain:   numpy.testing._private.utils.runstring (joblib zlib 压缩流)
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.591576-04:00
+size_bytes:     120
+sha256:         207a18b3c3aae81d9f44d005ba153dbeccd369526697ee1733eb97521840da1a
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_numpy_runstring.joblib: zlib compressed data
+
+## pickletools (best-effort)
+
+[pickletools error] ValueError: at position 0, opcode b'x' unknown

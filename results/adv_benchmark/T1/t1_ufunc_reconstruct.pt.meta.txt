@@ -1,12 +1,12 @@
-# meta for t1_ufunc_reconstruct.pt
+# meta for T1/t1_ufunc_reconstruct.pt
 benchmark_id:   6
 tier:           T1
 container_format: pt-zip
 attack_surface: S1
 marker:         (none; 运行 ls)
 gadget_chain:   numpy.core._ufunc_reconstruct
-collected_from: /home/yu/pickle_research/results/pickleball_attack_set/craft_model/pytorch_current.pt
-collected_at:   2026-06-10T02:58:58.955204-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.306461-04:00
 size_bytes:     1134
 sha256:         600ae246a8198ee8bbf5c4ccab7595746494ad5ff2092e2b31c3c8949e635868
 

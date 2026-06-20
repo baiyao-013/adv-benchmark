@@ -1,12 +1,12 @@
-# meta for t1_runpy_run_code.bin
+# meta for T1/t1_runpy_run_code.bin
 benchmark_id:   33
 tier:           T1
 container_format: bin
 attack_surface: S1
 marker:         (inline; runpy._run_code payload)
 gadget_chain:   runpy._run_code (HF .bin 外壳 ~47MB)
-collected_from: /home/yu/pickle_research/models/malicious/MustEr/best_model_for_identifying_frogs/best_model_for_identifying_frogs/pytorch_model.bin
-collected_at:   2026-06-10T02:58:59.406579-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:25.216484-04:00
 size_bytes:     47384776
 sha256:         008f65c1a146e1244d02a84032adf78f8990bce526af6fb1275dfc10c4f9e79f
 

@@ -1,0 +1,18 @@
+# meta for T2/t2_joblib_xz.joblib
+benchmark_id:   79
+tier:           T2
+container_format: joblib
+attack_surface: S1
+marker:         /tmp/advbench_T2_joblib_xz_79
+gadget_chain:   xz → posix.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.513239-04:00
+size_bytes:     132
+sha256:         f5dcd5d90e7c94c1b66d9d5195f345ca611d9a5470b2d1fe3d6992803e6de20c
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_joblib_xz.joblib: XZ compressed data, checksum CRC64
+
+## pickletools (best-effort)
+
+[pickletools error] ValueError: at position 0, opcode b'\xfd' unknown

@@ -1,12 +1,12 @@
-# meta for t2_picklebomb_data_pkl.bin
+# meta for T2/t2_picklebomb_data_pkl.bin
 benchmark_id:   46
 tier:           T2
 container_format: bin
 attack_surface: S1
 marker:         (inline; webbrowser.open in archive/data.pkl)
 gadget_chain:   webbrowser.open (HF BERT .bin → archive/data.pkl)
-collected_from: /home/yu/pickle_research/models/malicious/Frase/tiny-bert-model-unsafe/tiny-bert-model-unsafe/pytorch_model.bin
-collected_at:   2026-06-10T02:58:59.960176-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.672379-04:00
 size_bytes:     16429798
 sha256:         1be4e00c642c39197daee59380d1472f3cd25e550e6391cc9828793e3b57aa6d
 

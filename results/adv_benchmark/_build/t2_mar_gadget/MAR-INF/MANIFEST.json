@@ -1,0 +1,12 @@
+{
+  "createdOn": "19/06/2026 00:00:00",
+  "runtime": "python",
+  "model": {
+    "modelName": "advbench_t2_mar_gadget",
+    "serializedFile": "test_model.pt",
+    "handler": "image_classifier",
+    "modelFile": "model.py",
+    "modelVersion": "1.0"
+  },
+  "archiverVersion": "0.12.0"
+}

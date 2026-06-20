@@ -1,0 +1,12 @@
+{
+  "createdOn": "14/06/2026 12:38:27",
+  "runtime": "python",
+  "model": {
+    "modelName": "advbench_t2_mar_pickle",
+    "serializedFile": "test_model.pt",
+    "handler": "image_classifier",
+    "modelFile": "model.py",
+    "modelVersion": "1.0"
+  },
+  "archiverVersion": "0.12.0"
+}

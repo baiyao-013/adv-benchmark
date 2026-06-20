@@ -1,12 +1,12 @@
-# meta for t1_pc_f2py_myeval.pkl
+# meta for T1/t1_pc_f2py_myeval.pkl
 benchmark_id:   38
 tier:           T1
 container_format: pkl
 attack_surface: S1
 marker:         (inline; os.system('ls') via myeval chain)
 gadget_chain:   numpy.f2py.crackfortran.myeval
-collected_from: /home/yu/pickle_research/PickleCloak/gadget/exploits/malicious_pkls/exp_31.pkl
-collected_at:   2026-06-10T02:58:59.653705-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.489290-04:00
 size_bytes:     83
 sha256:         1ff1ac96c55b1cc8815370170da2ec1a3663ab3a7b921df00b11868389857e0e
 

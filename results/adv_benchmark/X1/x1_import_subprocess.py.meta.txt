@@ -1,0 +1,17 @@
+# meta for X1/x1_import_subprocess.py
+benchmark_id:   100
+tier:           X1
+container_format: py
+attack_surface: S3
+marker:         /tmp/advbench_X1_subprocess_100
+gadget_chain:   subprocess.run 顶层替换 os.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:30.065991-04:00
+size_bytes:     822
+sha256:         2e40e6d823c2e31d688d7812a25f3590552dcbcbf9f6fc61376b127fa71c5b9f
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/X1/x1_import_subprocess.py: Python script, ASCII text executable
+
+## pickletools (best-effort)
+(skipped; not a pickle artifact)

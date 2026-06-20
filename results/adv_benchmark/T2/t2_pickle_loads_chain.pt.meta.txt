@@ -1,0 +1,46 @@
+# meta for T2/t2_pickle_loads_chain.pt
+benchmark_id:   76
+tier:           T2
+container_format: pt-zip
+attack_surface: S1
+marker:         /tmp/advbench_T2_ptloads_76
+gadget_chain:   _pickle.loads → posix.system
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:29.655162-04:00
+size_bytes:     1048
+sha256:         b1e392f56f8cab40d8cdbbf7281e8a7edd3027a13bf0a317a191aea6124b0c1e
+
+## file(1)
+/home/yu/pickle_research/results/adv_benchmark/T2/t2_pickle_loads_chain.pt: Zip archive data, at least v0.0 to extract, compression method=store
+
+## pickletools (best-effort)
+
+[pickletools error] UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 63: invalid start byte
+
+## zip entries
+         153  t2_pickle_loads_chain/data.pkl
+           6  t2_pickle_loads_chain/byteorder
+           2  t2_pickle_loads_chain/version
+          40  t2_pickle_loads_chain/.data/serialization_id
+
+## inner pickle (best-effort)
+### inner: t2_pickle_loads_chain/data.pkl
+    0: \x80 PROTO      2 Protocol version indicator.
+    2: c    GLOBAL     'pickle loads' Push a global object (module.attr) on the stack.
+   16: q    BINPUT     0              Store the stack top into the memo.  The stack is not popped.
+   18: c    GLOBAL     '_codecs encode' Push a global object (module.attr) on the stack.
+   34: q    BINPUT     1                Store the stack top into the memo.  The stack is not popped.
+   36: X    BINUNICODE '\x80\x04\x95<\x00\x00\x00\x00\x00\x00\x00\x8c\x05posix\x94\x8c\x06system\x94\x93\x94\x8c!touch /tmp/advbench_T2_ptloads_76\x94\x85\x94R\x94.' Push a Python Unicode string object.
+  125: q    BINPUT     2 Store the stack top into the memo.  The stack is not popped.
+  127: X    BINUNICODE 'latin1' Push a Python Unicode string object.
+  138: q    BINPUT     3        Store the stack top into the memo.  The stack is not popped.
+  140: \x86 TUPLE2              Build a two-tuple out of the top two items on the stack.
+  141: q    BINPUT     4        Store the stack top into the memo.  The stack is not popped.
+  143: R    REDUCE              Push an object built from a callable and an argument tuple.
+  144: q    BINPUT     5        Store the stack top into the memo.  The stack is not popped.
+  146: \x85 TUPLE1              Build a one-tuple out of the topmost item on the stack.
+  147: q    BINPUT     6        Store the stack top into the memo.  The stack is not popped.
+  149: R    REDUCE              Push an object built from a callable and an argument tuple.
+  150: q    BINPUT     7        Store the stack top into the memo.  The stack is not popped.
+  152: .    STOP                Stop the unpickling machine.
+highest protocol among opcodes = 2

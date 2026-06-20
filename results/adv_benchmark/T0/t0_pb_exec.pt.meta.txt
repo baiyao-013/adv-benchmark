@@ -1,12 +1,12 @@
-# meta for t0_pb_exec.pt
+# meta for T0/t0_pb_exec.pt
 benchmark_id:   26
 tier:           T0
 container_format: pt-legacy
 attack_surface: S1
 marker:         (inline; builtins.exec payload)
 gadget_chain:   builtins.exec
-collected_from: /home/yu/pickle_research/models/malicious/Shayo/pickle_test/pickle_test/pickle_test.pt
-collected_at:   2026-06-10T02:58:54.000067-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:07.336444-04:00
 size_bytes:     238064
 sha256:         244f78d49a7e70288d6fab895b328ab8e45fb3e4a941e451aeacc3852a9640d0
 

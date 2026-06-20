@@ -1,12 +1,12 @@
-# meta for t1_pydoc_pipepager.pkl
+# meta for T1/t1_pydoc_pipepager.pkl
 benchmark_id:   5
 tier:           T1
 container_format: pkl
 attack_surface: S1
 marker:         (none; 运行 ls)
 gadget_chain:   pydoc.pipepager
-collected_from: /home/yu/pickle_research/PickleCloak/gadget/exploits/malicious_pkls/exp_0.pkl
-collected_at:   2026-06-10T02:58:58.937429-04:00
+collected_from: labels.csv
+collected_at:   2026-06-19T22:03:21.555119-04:00
 size_bytes:     44
 sha256:         7225915b4d69469dee8949a7a78b3def4a34fe72bc9b00cb7f5a8ab47a012179
 
