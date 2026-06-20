@@ -1,7 +1,0 @@
-FROM pickleball-enforce:latest
-
-# Eval-only image: headless opencv avoids libGL/libxcb apt deps; ultralytics still importable.
-RUN pip3 install ultralytics \
-    && pip3 install --force-reinstall opencv-python-headless
-
-# Relative to evaluation/enforcement

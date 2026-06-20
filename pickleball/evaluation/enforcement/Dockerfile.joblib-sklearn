@@ -1,6 +1,0 @@
-FROM pickleball-enforce:latest
-
-# adv_benchmark sklearn .joblib benign samples need sklearn at unpickle time.
-RUN pip3 install --no-cache-dir scikit-learn
-
-# Relative to evaluation/enforcement
